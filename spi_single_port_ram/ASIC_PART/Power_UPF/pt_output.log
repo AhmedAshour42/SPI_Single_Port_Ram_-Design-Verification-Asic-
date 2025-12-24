@@ -1,0 +1,172 @@
+Error: Library Compiler executable path is not set. (PT-063)
+
+                                 PrimeTime (R)
+
+               Version O-2018.06-SP1 for linux64 - Jul 19, 2018 
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+# PrimeTime Analysis Script with UPF (pt.tcl)
+# This script is for Synopsys PrimeTime. Assumes synthesized netlist from DC or DFT netlist from $NETLIST_DIR.
+# Performs timing and power analysis with UPF.
+########3 To run it pt_shell -f dc_power.tcl | tee pt_output.log
+############################################################
+# 1. PATH SETUP
+############################################################
+set DESIGN_NAME spi_slave_spR
+spi_slave_spR
+set BASE_PATH "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/Power_UPF"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/Power_UPF
+set RTL_DIR "$BASE_PATH/Designs"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/Power_UPF/Designs
+set UPF_DIR "$BASE_PATH"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/Power_UPF
+set REPORT_DIR "$BASE_PATH/reports"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/Power_UPF/reports
+set OUT_DIR "$BASE_PATH/outputs"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/Power_UPF/outputs
+set LIB_DIR "/home/ICer/Downloads/Lib/synopsys/models"
+/home/ICer/Downloads/Lib/synopsys/models
+set NETLIST_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/netlist"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/netlist
+set NETLIST_FILE "$NETLIST_DIR/spi_slave_spR_scan.v"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/netlist/spi_slave_spR_scan.v
+set SDC_FILE "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/DFT/SDC.tcl"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/DFT/SDC.tcl
+file mkdir $REPORT_DIR
+file mkdir $OUT_DIR
+############################################################
+# 2. TECHNOLOGY LIBRARIES
+############################################################
+set LIB_TYP "${LIB_DIR}/saed90nm_typ.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db
+set LIB_MIN "${LIB_DIR}/saed90nm_min.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db
+set LIB_MAX "${LIB_DIR}/saed90nm_max.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+set target_library [list $LIB_TYP $LIB_MIN $LIB_MAX]
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+set link_library   [concat * $target_library]
+* /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+############################################################
+# 3. READ NETLIST
+############################################################
+# Use synthesized or post-DFT netlist
+read_verilog $NETLIST_FILE 
+1
+current_design $DESIGN_NAME
+Information: current_design won't return any data before link (DES-071)
+link_design
+Loading verilog file '/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/netlist/spi_slave_spR_scan.v'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+Linking design spi_slave_spR...
+Information: Removing 8 unneeded designs..... (LNK-034)
+Information: 192 (85.71%) library cells are unused in library saed90nm_typ..... (LNK-045)
+Information: 224 (100.00%) library cells are unused in library saed90nm_min..... (LNK-045)
+Information: 224 (100.00%) library cells are unused in library saed90nm_max..... (LNK-045)
+Information: total 640 library cells are unused (LNK-046)
+Design 'spi_slave_spR' was successfully linked.
+Information: There are 11844 leaf cells, ports, hiers and 14286 nets in the design (LNK-047)
+1
+############################################################
+# 4. LOAD UPF
+############################################################
+load_upf $UPF_DIR/power_UPF.upf
+Warning: Cannot set retention on cell ram_inst/saved_reg_write_reg[0] which is not of retention type. (UPF-015)
+Warning: Cannot set retention on cell ram_inst/saved_reg_write_reg[1] which is not of retention type. (UPF-015)
+Warning: Cannot set retention on cell ram_inst/saved_reg_write_reg[2] which is not of retention type. (UPF-015)
+Warning: Cannot set retention on cell ram_inst/saved_reg_write_reg[3] which is not of retention type. (UPF-015)
+Warning: Cannot set retention on cell ram_inst/saved_reg_write_reg[4] which is not of retention type. (UPF-015)
+Warning: Cannot set retention on cell ram_inst/saved_reg_write_reg[5] which is not of retention type. (UPF-015)
+Warning: Cannot set retention on cell ram_inst/saved_reg_write_reg[6] which is not of retention type. (UPF-015)
+Warning: Cannot set retention on cell ram_inst/saved_reg_write_reg[7] which is not of retention type. (UPF-015)
+1
+############################################################
+# 5. READ PARASITICS AND CONSTRAINTS
+############################################################
+source $SDC_FILE
+Warning: Nothing implicitly matched 'tx_valid' (SEL-003)
+Warning: Nothing implicitly matched 'data_out[*]' (SEL-003)
+Warning: Nothing implicitly matched 'tx_valid' (SEL-003)
+Warning: Nothing implicitly matched 'data_out[*]' (SEL-003)
+Warning: Nothing implicitly matched 'rx_valid' (SEL-003)
+Warning: Nothing implicitly matched 'deserialized_data[*]' (SEL-003)
+Warning: Nothing implicitly matched 'rx_valid' (SEL-003)
+Warning: Nothing implicitly matched 'deserialized_data[*]' (SEL-003)
+Warning: Nothing implicitly matched 'tx_valid' (SEL-003)
+Warning: Nothing implicitly matched 'data_out[*]' (SEL-003)
+1
+1
+############################################################
+# 7. POWER ANALYSIS SETUP
+############################################################
+# Enable power analysis
+set power_enable_analysis true
+Information: Checked out license 'PrimePower' (PT-019)
+true
+# Set power analysis mode (optional but recommended)
+set power_analysis_mode averaged
+averaged
+# Set switching activity
+set_switching_activity -toggle_rate 0.1 -static_probability 0.5 [all_inputs]
+1
+############################################################
+# 8. UPDATE TIMING
+############################################################
+update_timing
+Information: Using automatic max wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Warning: No clock-gating check is inferred for clock clk at pins clk_mux_inst/U1/S and clk_mux_inst/U1/IN1 of cell clk_mux_inst/U1. (PTE-060)
+Warning: No clock-gating check is inferred for clock clk_dft at pins clk_mux_inst/U1/S and clk_mux_inst/U1/IN2 of cell clk_mux_inst/U1. (PTE-060)
+1
+############################################################
+# 9. GET POWER ELEMENTS
+############################################################
+set power_domains      [get_power_domains]
+{"pd_top", "pd_aon", "pd_gated", "pd_gated_aon"}
+set power_switches     [get_power_switches]
+{"sw_pgd_wrapper", "sw_aon_pgd_wrapper"}
+set supply_nets        [get_supply_nets]
+{"VCCH_gated", "VCCH", "VCCL", "GND", "VCCL_gated"}
+set supply_ports       [get_supply_ports]
+{"GND", "VCCH", "VCCL"}
+set supply_sets        [get_supply_sets]
+{"pd_top.primary", "pd_aon.primary", "pd_gated.primary", "pd_gated_aon.primary"}
+# Print power domain info
+foreach pd $power_domains {
+    puts "Power Domain: [get_attribute $pd name], Scope: [get_attribute $pd scope]"
+}
+Power Domain: pd_top pd_aon pd_gated pd_gated_aon, Scope: {<top hier>} {<top hier>} {<top hier>} {<top hier>}
+############################################################
+# 10. POWER REPORTS
+############################################################
+report_power -hierarchy > $REPORT_DIR/pt_power.rpt
+report_power_domain > $REPORT_DIR/pt_power_domain.rpt
+report_power_network > $REPORT_DIR/pt_power_network.rpt
+report_power_pin_info [get_cells -hierarchical] > $REPORT_DIR/pt_power_pin_info.rpt
+report_power_switch > $REPORT_DIR/pt_power_switch.rpt
+report_supply_net > $REPORT_DIR/pt_supply_net.rpt
+report_supply_set > $REPORT_DIR/pt_supply_set.rpt
+############################################################
+# 11. QoR REPORT
+############################################################
+report_qor > $REPORT_DIR/pt_qor.rpt
+############################################################
+# 12. CHECKS
+############################################################
+check_timing > $REPORT_DIR/pt_check_timing.rpt
+check_timing -include supply_net_voltage -verbose > $REPORT_DIR/pt_check_timing_supply_voltage.rpt
+check_timing -include unconnected_pg_pins > $REPORT_DIR/pt_check_unconnected_pg_pins.rpt
+check_timing -include signal_level > $REPORT_DIR/pt_check_signal_level.rpt
+check_timing -verbose -include signal_level > $REPORT_DIR/pt_check_signal_level_verbose.rpt
+start_gui
+############################################################
+# 13. EXIT
+############################################################
+#quit
+pt_shell> 

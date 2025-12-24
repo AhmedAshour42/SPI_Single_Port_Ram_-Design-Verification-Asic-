@@ -1,0 +1,681 @@
+Command: vcs -full64 -sverilog -debug_access+all -debug_pp -kdb -lca -timescale=1ns/1ps \
+-Mdir=csrc -l compile.log -cm line+cond+fsm+branch+tgl -ntb_opts uvm-1.2 +incdir+/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2 \
++UVM_NO_RELNOTES +UVM_CONFIG_DB_TRACE +UVM_PHASE_TRACE -P /home/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/novas.tab \
+/home/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a +define+FSDB \
++fsdb+autoflush +fsdb+parallel=on +fsdb+on +fsdb+compress=misc +fsdb+region +fsdb+presignal \
++fsdb+glitch=on +fsdb+disable_toggle=off +fsdb+start=0ns +fsdb+uvm +fsdb+uvm+struct \
++fsdb+uvm+event +fsdb+uvm+phase +fsdb+mda +fsdb+maxsize=2G +fsdb+buffersize=256 +vcs+initreg+random \
++vcs+flush+all -o simv_debug -f file_list.f +v2k -ucli -R
+                         Chronologic VCS (TM)
+        Version O-2018.09-1_Full64 -- Wed Oct  1 05:07:36 2025
+               Copyright (c) 1991-2018 by Synopsys Inc.
+                         ALL RIGHTS RESERVED
+
+This program is proprietary and confidential information of Synopsys Inc.
+and may be used and disclosed only as authorized in a license agreement
+controlling such use and disclosure.
+
+
+Warning-[LCA_FEATURES_ENABLED] Usage warning
+  LCA features enabled by '-lca' argument on the command line.  For more 
+  information regarding list of LCA features please refer to Chapter "LCA 
+  features" in the VCS/VCS-MX Release Notes
+
+Parsing design file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_version_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_global_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_message_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_phase_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_object_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_printer_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_tlm_defines.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm_imps.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_tlm_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_sequence_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_callback_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_reg_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/macros/uvm_deprecated_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dpi/uvm_hdl.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dpi/uvm_svcmd_dpi.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dpi/uvm_regex.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dpi/uvm_dpi.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_coreservice.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_version.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_object_globals.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_misc.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_object.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_pool.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_queue.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_factory.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_registry.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_spell_chkr.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_specializations.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_config_db.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_printer.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_comparer.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_packer.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_links.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_tr_database.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_tr_stream.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_recorder.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_event_callback.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_event.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_barrier.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_callback.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_callback.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_report_message.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_report_catcher.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_report_server.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_report_handler.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_report_object.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_transaction.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_domain.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_bottomup_phase.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_topdown_phase.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_task_phase.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_common_phases.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_runtime_phases.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_component.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_root.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_component.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_objection.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_heartbeat.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_globals.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_cmdline_processor.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_traversal.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dap/uvm_set_get_dap_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dap/uvm_simple_lock_dap.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dap/uvm_get_to_lock_dap.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dap/uvm_dap.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dap/uvm_set_before_get_dap.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/dap/uvm_dap.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm_ifs.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_sqr_ifs.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_port_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm_imps.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_imps.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_ports.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_exports.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_analysis_port.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm_fifo_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm_fifos.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm_req_rsp.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_sqr_connections.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm1/uvm_tlm.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_pair.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_policies.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_in_order_comparator.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_algorithmic_comparator.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_random_stimulus.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_subscriber.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_monitor.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_driver.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_push_driver.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_scoreboard.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_agent.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_env.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_test.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/comps/uvm_comps.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_sequence_item.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_sequencer_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_sequencer_analysis_fifo.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_sequencer_param_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_sequencer.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_push_sequencer.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_sequence_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_sequence.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_sequence_library.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_sequence_builtin.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/seq/uvm_seq.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2_defines.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2_time.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2_generic_payload.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2_ifs.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2_imps.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2_ports.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2_exports.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2_sockets_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2_sockets.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/tlm2/uvm_tlm2.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_item.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_adapter.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_predictor.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_sequence.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_cbs.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_backdoor.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_field.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_vreg_field.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_indirect.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_fifo.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_file.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_mem_mam.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_vreg.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_mem.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_map.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_block.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/sequences/uvm_reg_hw_reset_seq.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/sequences/uvm_reg_bit_bash_seq.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/sequences/uvm_mem_walk_seq.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/sequences/uvm_mem_access_seq.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/sequences/uvm_reg_access_seq.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/sequences/uvm_reg_mem_shared_access_seq.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/sequences/uvm_reg_mem_built_in_seq.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/sequences/uvm_reg_mem_hdl_paths_seq.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/snps_uvm_reg_bank.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/reg/uvm_reg_model.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_pkg.sv'.
+Parsing design file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/msglog.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_msglog_report_server.sv'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_vcs_recorder.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_vcs_tr_database.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_vcs_tr_stream.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_vcs_tr_database.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_vcs_recorder.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_vcs_record_interface.sv'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/vcs/uvm_custom_install_vcs_recorder.sv'.
+Parsing design file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_recorder.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_pli_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_recorder.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_tr_database.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_tr_stream.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_tr_database.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_recorder.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_reg_map_recording.sv'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_message_catcher.svh'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_pli_base.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_message_catcher.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_factory.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/./dpi/uvm_verdi_dpi.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_reg_recording.sv'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/verdi_trans_recorder_dpi.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_verdi_pli.svh'.
+Back to file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'.
+Parsing design file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/verdi/uvm_custom_install_verdi_recorder.sv'
+Parsing design file 'DEserializer.v'
+Parsing design file 'serializer.v'
+Parsing design file 'slave_ram.v'
+Parsing design file 'spi_slave_wrapper.v'
+Parsing design file 'Wrapper.v'
+Parsing design file 'packages.sv'
+Parsing included file '/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/uvm_macros.svh'.
+Back to file 'packages.sv'.
+Parsing included file 'sequense_item.sv'.
+Back to file 'packages.sv'.
+Parsing included file 'sequencer.sv'.
+Back to file 'packages.sv'.
+Parsing included file 'driver.sv'.
+Back to file 'packages.sv'.
+Parsing included file 'monitor.sv'.
+Back to file 'packages.sv'.
+Parsing included file 'agent.sv'.
+Back to file 'packages.sv'.
+Parsing included file 'env.sv'.
+Back to file 'packages.sv'.
+Parsing included file 'sequence.sv'.
+Back to file 'packages.sv'.
+Parsing included file 'test.sv'.
+Back to file 'packages.sv'.
+Parsing design file 'top.sv'
+Parsing included file 'interface.sv'.
+Back to file 'top.sv'.
+Top Level Modules:
+       uvm_custom_install_recording
+       uvm_custom_install_verdi_recording
+       top
+TimeScale is 1 ns / 1 ps
+VCS Coverage Metrics Release O-2018.09-1_Full64 Copyright (c) 1991-2018 by Synopsys Inc.
+***** Warning: +memcbk/-debug_access will not enable toggle coverage on MDAs.  Please use -cm_tgl mda to enable it.
+Starting vcs inline pass...
+10 modules and 0 UDP read.
+recompiling package vcs_paramclassrepository
+recompiling module uvm_custom_install_verdi_recording
+Both modules done.
+	However, due to incremental compilation, only 2 modules need to be compiled. 
+rm -f _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+ld -shared  -Bsymbolic  -o .//../simv_debug.daidir//_csrc0.so objs/amcQw_d.o 
+rm -f _csrc0.so
+if [ -x ../simv_debug ]; then chmod -x ../simv_debug; fi
+g++  -o ../simv_debug    -Wl,-rpath-link=./ -Wl,-rpath='$ORIGIN'/simv_debug.daidir/ \
+-Wl,-rpath=./simv_debug.daidir/ -Wl,-rpath='$ORIGIN'/simv_debug.daidir//scsim.db.dir \
+-rdynamic  -Wl,-rpath=/home/synopsys/vcs-mx/O-2018.09-1/linux64/lib -L/home/synopsys/vcs-mx/O-2018.09-1/linux64/lib \
+uvm_dpi.o uvm_verdi_dpi.o     _114802_archive_1.so _prev_archive_1.so _csrc0.so  \
+SIM_l.o  _csrc0.so    rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o \
+-lzerosoft_rt_stubs -lvirsim -lerrorinf -lsnpsmalloc -lvfs /home/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a \
+-lvcsnew -lsimprofile -lreader_common /home/synopsys/vcs-mx/O-2018.09-1/linux64/lib/libBA.a \
+-luclinative /home/synopsys/vcs-mx/O-2018.09-1/linux64/lib/vcs_tls.o   -Wl,-whole-archive \
+-lvcsucli -Wl,-no-whole-archive       ./../simv_debug.daidir/vc_hdrs.o  _vcs_pli_stub_.o \
+/home/synopsys/vcs-mx/O-2018.09-1/linux64/lib/vcs_save_restore_new.o /home/synopsys/verdi/Verdi_O-2018.09-SP2/share/PLI/VCS/LINUX64/pli.a \
+-ldl -lm  -lc -lpthread -ldl 
+../simv_debug up to date
+Command: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/./simv_debug -lca -a compile.log -cm_runsilent -cm line+cond+fsm+branch+tgl +UVM_NO_RELNOTES +UVM_CONFIG_DB_TRACE +UVM_PHASE_TRACE +define+FSDB +fsdb+autoflush +fsdb+parallel=on +fsdb+on +fsdb+compress=misc +fsdb+region +fsdb+presignal +fsdb+glitch=on +fsdb+disable_toggle=off +fsdb+start=0ns +fsdb+uvm +fsdb+uvm+struct +fsdb+uvm+event +fsdb+uvm+phase +fsdb+mda +fsdb+maxsize=2G +fsdb+buffersize=256 +vcs+initreg+random +vcs+flush+all +v2k -ucli
+Chronologic VCS simulator copyright 1991-2018
+Contains Synopsys proprietary information.
+Compiler version O-2018.09-1_Full64; Runtime version O-2018.09-1_Full64;  Oct  1 05:07 2025
+
+dump -file wave.fsdb -type fsdb
+ *Verdi* Loading libsscore_vcs201809.so
+*Verdi* : FSDB_GATE & FSDB_RTL is disabled because region dumping is set.
+FSDB Dumper for VCS, Release Verdi_O-2018.09-SP2, Linux x86_64/64bit, 02/21/2019
+(C) 1996 - 2019 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'wave.fsdb'
+*Verdi* : Enable dumping region information.
+FSDB0
+run
+ *Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : Enable +mda dumping.
+*Verdi* : End of traversing.
+*Verdi* : Begin traversing the MDAs under scope (top), layer (0).
+*Verdi* : Enable +mda and +packedmda dumping.
+*Verdi* : End of traversing the MDAs.
+*Verdi* : Flush all FSDB Files at 0 ps.
+UVM_INFO top.sv(30) @ 0.00ns: reporter [TOP] FSDB Dumping Enabled
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/SET] Configuration '*.vif' (type virtual interface slave_interface) set by  = (virtual interface slave_interface) '{clk:'h0, rst_n:'hx, data_out:'hxx, tx_valid:'hx, SS_n:'hx, MOSI:'hx, MISO:'h1, deserialized_data:'h1e2, rx_valid:'h0}
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.recording_detail' (type logic signed[4095:0]) read by uvm_test_top = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.recording_detail' (type int) read by uvm_test_top = null (failed lookup)
+UVM_INFO @ 0.00ns: reporter [RNTST] Running test test...
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'common' (id=185) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'common' (id=185) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.build' (id=188) Scheduled from phase common
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'common.build' (id=188) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.recording_detail' (type int) read by uvm_test_top.env = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.vif' (type virtual interface slave_interface) read by uvm_test_top = (virtual interface slave_interface) '{clk:'h0, rst_n:'hx, data_out:'hxx, tx_valid:'hx, SS_n:'hx, MOSI:'hx, MISO:'h1, deserialized_data:'h1e2, rx_valid:'h0}
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/SET] Configuration 'uvm_test_top.env.agt.vif' (type virtual interface slave_interface) set by uvm_test_top = (virtual interface slave_interface) '{clk:'h0, rst_n:'hx, data_out:'hxx, tx_valid:'hx, SS_n:'hx, MOSI:'hx, MISO:'h1, deserialized_data:'h1e2, rx_valid:'h0}
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.recording_detail' (type int) read by uvm_test_top.env.v_seqr = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.rsp_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.rsp_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.rsp_export.recording_detail' (type int) read by uvm_test_top.env.v_seqr.rsp_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.rsp_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.rsp_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.recording_detail' (type int) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_export.recording_detail' (type int) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_peek_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_peek_export.recording_detail' (type int) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_peek_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_ap.recording_detail' (type int) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_ap.recording_detail' (type int) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.analysis_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.analysis_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.analysis_export.recording_detail' (type int) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.analysis_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.analysis_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.sqr_rsp_analysis_fifo.analysis_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.req_fifo = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.recording_detail' (type int) read by uvm_test_top.env.v_seqr.req_fifo = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.put_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.req_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.put_export.recording_detail' (type int) read by uvm_test_top.env.v_seqr.req_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.put_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.req_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.get_peek_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.req_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.get_peek_export.recording_detail' (type int) read by uvm_test_top.env.v_seqr.req_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.get_peek_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.req_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.put_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.req_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.put_ap.recording_detail' (type int) read by uvm_test_top.env.v_seqr.req_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.put_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.req_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.get_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.req_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.get_ap.recording_detail' (type int) read by uvm_test_top.env.v_seqr.req_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.req_fifo.get_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.req_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.seq_item_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.seq_item_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.seq_item_export.recording_detail' (type int) read by uvm_test_top.env.v_seqr.seq_item_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.seq_item_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr.seq_item_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.recording_detail' (type int) read by uvm_test_top.env.agt = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/SET] Configuration 'uvm_test_top.env.agt.is_active' (type enum uvm_pkg::uvm_active_passive_enum) set by uvm_test_top.env = (enum uvm_pkg::uvm_active_passive_enum) UVM_ACTIVE
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.rsp_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.rsp_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.rsp_export.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.rsp_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.rsp_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.rsp_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_export.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_peek_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_peek_export.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_peek_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_ap.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_ap.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.analysis_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.analysis_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.analysis_export.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.analysis_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.analysis_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.sqr_rsp_analysis_fifo.analysis_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.req_fifo = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.req_fifo = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.put_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.req_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.put_export.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.req_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.put_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.req_fifo.put_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.get_peek_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.req_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.get_peek_export.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.req_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.get_peek_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.req_fifo.get_peek_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.put_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.req_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.put_ap.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.req_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.put_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.req_fifo.put_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.get_ap.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.req_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.get_ap.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.req_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.req_fifo.get_ap.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.req_fifo.get_ap = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.seq_item_export.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.seq_item_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.seq_item_export.recording_detail' (type int) read by uvm_test_top.env.agt.sequencer.seq_item_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.seq_item_export.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer.seq_item_export = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.driver.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.driver = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.driver.recording_detail' (type int) read by uvm_test_top.env.agt.driver = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.driver.seq_item_port.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.driver.seq_item_port = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.driver.seq_item_port.recording_detail' (type int) read by uvm_test_top.env.agt.driver.seq_item_port = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.driver.seq_item_port.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.driver.seq_item_port = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.driver.rsp_port.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.driver.rsp_port = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.driver.rsp_port.recording_detail' (type int) read by uvm_test_top.env.agt.driver.rsp_port = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.driver.rsp_port.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.driver.rsp_port = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.monitor.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.monitor = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.monitor.recording_detail' (type int) read by uvm_test_top.env.agt.monitor = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.monitor.item_collect_port.recording_detail' (type logic signed[4095:0]) read by uvm_test_top.env.agt.monitor.item_collect_port = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.monitor.item_collect_port.recording_detail' (type int) read by uvm_test_top.env.agt.monitor.item_collect_port = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.monitor.item_collect_port.check_connection_relationships' (type logic signed[4095:0]) read by uvm_test_top.env.agt.monitor.item_collect_port = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.driver.vif' (type virtual interface slave_interface) read by uvm_test_top.env.agt.driver = (virtual interface slave_interface) '{clk:'h0, rst_n:'hx, data_out:'hxx, tx_valid:'hx, SS_n:'hx, MOSI:'hx, MISO:'h1, deserialized_data:'h1e2, rx_valid:'h0}
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.monitor.vif' (type virtual interface slave_interface) read by uvm_test_top.env.agt.monitor = (virtual interface slave_interface) '{clk:'h0, rst_n:'hx, data_out:'hxx, tx_valid:'hx, SS_n:'hx, MOSI:'hx, MISO:'h1, deserialized_data:'h1e2, rx_valid:'h0}
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.default_sequence' (type string) read by uvm_test_top.env.agt.sequencer = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.count' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.max_random_count' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.max_random_depth' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.agt.sequencer.pound_zero_count' (type logic signed[4095:0]) read by uvm_test_top.env.agt.sequencer = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.default_sequence' (type string) read by uvm_test_top.env.v_seqr = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.count' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.max_random_count' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.max_random_depth' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_resource_db.svh(121) @ 0.00ns: reporter [CFGDB/GET] Configuration 'uvm_test_top.env.v_seqr.pound_zero_count' (type logic signed[4095:0]) read by uvm_test_top.env.v_seqr = null (failed lookup)
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'common.build' (id=188) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.connect' (id=191) Scheduled from phase common.build
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'common.connect' (id=191) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'common.connect' (id=191) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.end_of_elaboration' (id=194) Scheduled from phase common.connect
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'common.end_of_elaboration' (id=194) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'common.end_of_elaboration' (id=194) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.start_of_simulation' (id=197) Scheduled from phase common.end_of_elaboration
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'common.start_of_simulation' (id=197) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'common.start_of_simulation' (id=197) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.run' (id=200) Scheduled from phase common.start_of_simulation
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm' (id=220) Scheduled from phase common.start_of_simulation
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'common.run' (id=200) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm' (id=220) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm' (id=220) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched' (id=222) Scheduled from phase uvm
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched' (id=222) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched' (id=222) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_reset' (id=225) Scheduled from phase uvm.uvm_sched
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_reset' (id=225) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_reset' (id=225) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_reset' (id=225) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.reset' (id=234) Scheduled from phase uvm.uvm_sched.pre_reset
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.reset' (id=234) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.reset' (id=234) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.reset' (id=234) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_reset' (id=243) Scheduled from phase uvm.uvm_sched.reset
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_reset' (id=243) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_reset' (id=243) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_reset' (id=243) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_configure' (id=252) Scheduled from phase uvm.uvm_sched.post_reset
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_configure' (id=252) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_configure' (id=252) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_configure' (id=252) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.configure' (id=261) Scheduled from phase uvm.uvm_sched.pre_configure
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.configure' (id=261) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.configure' (id=261) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.configure' (id=261) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_configure' (id=270) Scheduled from phase uvm.uvm_sched.configure
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_configure' (id=270) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_configure' (id=270) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_configure' (id=270) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_main' (id=279) Scheduled from phase uvm.uvm_sched.post_configure
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_main' (id=279) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_main' (id=279) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_main' (id=279) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.main' (id=288) Scheduled from phase uvm.uvm_sched.pre_main
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.main' (id=288) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.main' (id=288) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.main' (id=288) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_main' (id=297) Scheduled from phase uvm.uvm_sched.main
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_main' (id=297) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_main' (id=297) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_main' (id=297) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.pre_shutdown' (id=306) Scheduled from phase uvm.uvm_sched.post_main
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.pre_shutdown' (id=306) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.pre_shutdown' (id=306) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.pre_shutdown' (id=306) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.shutdown' (id=315) Scheduled from phase uvm.uvm_sched.pre_shutdown
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.shutdown' (id=315) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.shutdown' (id=315) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 0.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.shutdown' (id=315) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 0.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched.post_shutdown' (id=324) Scheduled from phase uvm.uvm_sched.shutdown
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 0.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched.post_shutdown' (id=324) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1443) @ 0.00ns: reporter [PH/TRC/SKIP] Phase 'uvm.uvm_sched.post_shutdown' (id=324) No objections raised, skipping phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 286.00ns: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 286.00ns: reporter [PH/TRC/DONE] Phase 'common.run' (id=200) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 286.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched.post_shutdown' (id=324) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 286.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.extract' (id=209) Scheduled from phase common.run
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 286.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_sched_end' (id=223) Scheduled from phase uvm.uvm_sched.post_shutdown
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 286.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_sched_end' (id=223) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 286.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_sched_end' (id=223) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 286.00ns: reporter [PH/TRC/SCHEDULED] Phase 'uvm.uvm_end' (id=221) Scheduled from phase uvm.uvm_sched_end
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 286.00ns: reporter [PH/TRC/STRT] Phase 'uvm.uvm_end' (id=221) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 286.00ns: reporter [PH/TRC/DONE] Phase 'uvm.uvm_end' (id=221) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 286.00ns: reporter [PH/TRC/STRT] Phase 'common.extract' (id=209) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 286.00ns: reporter [PH/TRC/DONE] Phase 'common.extract' (id=209) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 286.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.check' (id=212) Scheduled from phase common.extract
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 286.00ns: reporter [PH/TRC/STRT] Phase 'common.check' (id=212) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 286.00ns: reporter [PH/TRC/DONE] Phase 'common.check' (id=212) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 286.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.report' (id=215) Scheduled from phase common.check
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 286.00ns: reporter [PH/TRC/STRT] Phase 'common.report' (id=215) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 286.00ns: reporter [PH/TRC/DONE] Phase 'common.report' (id=215) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 286.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.final' (id=218) Scheduled from phase common.report
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 286.00ns: reporter [PH/TRC/STRT] Phase 'common.final' (id=218) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 286.00ns: reporter [PH/TRC/DONE] Phase 'common.final' (id=218) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1659) @ 286.00ns: reporter [PH/TRC/SCHEDULED] Phase 'common.common_end' (id=186) Scheduled from phase common.final
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1349) @ 286.00ns: reporter [PH/TRC/STRT] Phase 'common.common_end' (id=186) Starting phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_phase.svh(1624) @ 286.00ns: reporter [PH/TRC/DONE] Phase 'common.common_end' (id=186) Completed phase
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_report_catcher.svh(705) @ 286.00ns: reporter [UVM/REPORT/CATCHER] 
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+UVM_INFO /home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_report_server.svh(894) @ 286.00ns: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :  209
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[CFGDB/GET]   110
+[CFGDB/SET]     3
+[PH/TRC/DONE]    27
+[PH/TRC/SCHEDULED]    26
+[PH/TRC/SKIP]    12
+[PH/TRC/STRT]    27
+[RNTST]     1
+[TEST_DONE]     1
+[TOP]     1
+[UVM/REPORT/CATCHER]     1
+
+$finish called from file "/home/synopsys/vcs-mx/O-2018.09-1/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time   286.00ns
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 286000 ps
+CPU Time:      0.760 seconds;       Data structure size:   0.5Mb
+Wed Oct  1 05:08:10 2025
+CPU time: 12.054 seconds to compile + .372 seconds to elab + .637 seconds to link + .811 seconds in simulation

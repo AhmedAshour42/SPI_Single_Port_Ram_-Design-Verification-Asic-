@@ -1,0 +1,49 @@
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   auto
+Signal Integrity Analysis:                 disabled
+Timing Window Analysis:                    disabled
+Advanced Waveform Propagation:             disabled
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     disabled
+Advanced Receiver Model:                   disabled
+************************************************************
+Information: Corner default: no PVT mismatches. (PVT-032)
+****************************************
+Report : cell
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 22:19:27 2025
+****************************************
+
+Attributes
+    b - black-box (unknown)
+    h - hierarchical
+    n - noncombinational
+    u - contains unmapped logic
+    E - extracted timing model
+    Q - Quick timing model
+    U - Unbound (missing)
+    s - user size_only
+    S - implicit size_only
+    d - user dont_touch
+    D - derived dont_touch
+    o - synthetic operator
+
+
+Cell                      Reference       Library          Attributes
+--------------------------------------------------------------------------------
+MUX_dft_clk               MUX_dft_1                        h
+MUX_dft_rst               MUX_dft_0                        h
+U1                        MUX21X1         saed90nm_max     
+U2                        MUX21X1         saed90nm_max     
+U3                        INVX0           saed90nm_max     
+U4                        INVX0           saed90nm_max     
+U5                        INVX0           saed90nm_max     
+U6                        INVX0           saed90nm_max     
+serializer_inst           serializer_test_1                h
+spi_slave_inst            spi_slave_wrapper_test_1         h
+--------------------------------------------------------------------------------
+Total 10 cells
+
+1

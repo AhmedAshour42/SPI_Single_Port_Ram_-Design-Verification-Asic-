@@ -1,0 +1,84 @@
+simSetSimulator "-vcssv" -exec "simv_debug" -args \
+           "-lca -a compile.log -cm_runsilent -cm line+cond+fsm+branch+tgl +UVM_NO_RELNOTES +UVM_CONFIG_DB_TRACE +UVM_PHASE_TRACE +define+FSDB +vcs+initreg+random +vcs+flush+all +v2k -ucli"
+debImport "-dbdir" "simv_debug.daidir"
+debLoadSimResult \
+           /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/wave.fsdb
+wvCreateWindow
+srcHBSelect "top.uut.spi_slave_inst" -win $_nTrace1
+srcSetScope -win $_nTrace1 "top.uut.spi_slave_inst" -delim "."
+srcHBSelect "top.uut.spi_slave_inst" -win $_nTrace1
+srcDeselectAll -win $_nTrace1
+srcSelect -win $_nTrace1 -range {3 10 4 11 1 1}
+srcAddSelectedToWave -clipboard -win $_nTrace1
+wvDrop -win $_nWave2
+wvSetCursor -win $_nWave2 2575.810363 -snap {("G1" 2)}
+wvSetCursor -win $_nWave2 1749.076469 -snap {("G1" 5)}
+wvZoomAll -win $_nWave2
+wvSetCursor -win $_nWave2 7836.711060 -snap {("G1" 6)}
+wvSetCursor -win $_nWave2 9380.660104 -snap {("G1" 4)}
+wvSetCursor -win $_nWave2 17615.055009 -snap {("G1" 4)}
+wvSetCursor -win $_nWave2 20047.944412 -snap {("G1" 2)}
+wvSelectGroup -win $_nWave2 {G2}
+srcHBSelect "top.uut.serializer_inst" -win $_nTrace1
+srcSetScope -win $_nTrace1 "top.uut.serializer_inst" -delim "."
+srcHBSelect "top.uut.serializer_inst" -win $_nTrace1
+srcDeselectAll -win $_nTrace1
+srcSelect -signal "data_out" -line 4 -pos 1 -win $_nTrace1
+srcDeselectAll -win $_nTrace1
+srcSelect -signal "MISO" -line 6 -pos 1 -win $_nTrace1
+srcDeselectAll -win $_nTrace1
+srcSelect -win $_nTrace1 -range {4 9 10 12 1 4}
+srcAddSelectedToWave -clipboard -win $_nTrace1
+wvDrop -win $_nWave2
+wvSetPosition -win $_nWave2 {("G1" 7)}
+wvSetPosition -win $_nWave2 {("G1" 8)}
+wvSetPosition -win $_nWave2 {("G1" 9)}
+wvSetPosition -win $_nWave2 {("G1" 10)}
+wvSetPosition -win $_nWave2 {("G2" 0)}
+wvMoveSelected -win $_nWave2
+wvSetPosition -win $_nWave2 {("G2" 4)}
+wvSetPosition -win $_nWave2 {("G2" 4)}
+wvSetCursor -win $_nWave2 7883.497394 -snap {("G2" 2)}
+wvZoomAll -win $_nWave2
+wvSelectSignal -win $_nWave2 {( "G2" 1 )} 
+wvSelectSignal -win $_nWave2 {( "G2" 1 )} 
+wvSetCursor -win $_nWave2 6596.873191 -snap {("G2" 0)}
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollUp -win $_nWave2 1
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvScrollDown -win $_nWave2 0
+wvZoomAll -win $_nWave2
+wvSetCursor -win $_nWave2 16234.858135 -snap {("G1" 4)}
+wvZoomAll -win $_nWave2
+wvSetCursor -win $_nWave2 20235.089751 -snap {("G1" 2)}
+wvSetCursor -win $_nWave2 22270.295310 -snap {("G1" 1)}
+wvSetCursor -win $_nWave2 37850.144760 -snap {("G1" 5)}
+wvSetCursor -win $_nWave2 29077.707006 -snap {("G1" 4)}
+wvSetCursor -win $_nWave2 20164.910249 -snap {("G1" 2)}
+wvZoomAll -win $_nWave2
+wvOpenEventSequence -win $_nWave2 -signal all
+wvScrollDown -win $_nWave2 5
+wvSetCursor -win $_nWave2 36306.195715 -snap {("G2" 2)}
+wvTpfCloseForm -win $_nWave2
+wvCloseEventSequence -win $_nWaveEvtSeq0
+wvGetSignalClose -win $_nWave2
+wvCloseWindow -win $_nWave2
+srcDeselectAll -win $_nTrace1
+srcSelect -signal "rst_n" -line 3 -pos 1 -win $_nTrace1
+srcDeselectAll -win $_nTrace1
+srcSelect -win $_nTrace1 -range {2 8 1 1 2 1}
+wvCreateWindow
+srcAddSelectedToWave -clipboard -win $_nTrace1
+wvDrop -win $_nWave4
+wvSetCursor -win $_nWave4 1600.092646 -snap {("G1" 4)}
+wvZoom -win $_nWave4 27271.770894 27767.621274
+wvSetCursor -win $_nWave4 27508.642095 -snap {("G1" 4)}
+wvZoomAll -win $_nWave4
+wvSetCursor -win $_nWave4 12936.421540 -snap {("G2" 0)}
+wvSetCursor -win $_nWave4 38809.264621 -snap {("G1" 2)}
+wvSetCursor -win $_nWave4 38902.837290 -snap {("G1" 1)}
+wvSetCursor -win $_nWave4 34996.178344 -snap {("G1" 3)}
+debExit

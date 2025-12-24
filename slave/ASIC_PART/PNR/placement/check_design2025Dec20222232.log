@@ -1,0 +1,38 @@
+****************************************
+Report : Data Mismatches
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 22:22:32 2025
+****************************************
+No mismatches exist on the design.
+1
+****************************************
+Report : SCANDEF check
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 22:22:32 2025
+****************************************
+  Checking between SCANDEF file and design:
+
+  Total PARTITION group count: 1
+  Total SCANCHAINS checked: 3
+  VALIDATED :  3
+  FAILED    :  0
+
+  Chain name     Status    #cells    #bits     PARTITION      Scan in        Scan out
+  1              V         10        10        scan_clk_3_3   SI             serializer_inst/LOCKUP/D
+  2              V         8         8         scan_clk_3_3   test_si2       spi_slave_inst/deserializer_inst/data_out_reg[8]/SI
+  3              V         8         8         scan_clk_3_3   test_si3       spi_slave_inst/deserializer_inst/data_out_reg[9]/SI
+1
+Information: There are no relative placement groups in the design. (NDMUI-173)
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   auto
+Signal Integrity Analysis:                 disabled
+Timing Window Analysis:                    disabled
+Advanced Waveform Propagation:             disabled
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     disabled
+Advanced Receiver Model:                   disabled
+************************************************************
+1
+1

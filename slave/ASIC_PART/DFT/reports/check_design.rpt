@@ -1,0 +1,46 @@
+ 
+****************************************
+check_design summary:
+Version:     O-2018.06-SP1
+Date:        Sat Dec 20 21:00:54 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      4
+    Unconnected ports (LINT-28)                                     4
+
+Cells                                                               3
+    Cells do not drive (LINT-1)                                     2
+    Hier pins without driver and load (LINT-60)                     1
+--------------------------------------------------------------------------------
+
+Warning: In design 'serializer', cell 'C59' does not drive any nets. (LINT-1)
+Warning: In design 'DEserializer', cell 'C237' does not drive any nets. (LINT-1)
+Warning: In design 'golden_wrapper', port 'SI' is not connected to any nets. (LINT-28)
+Warning: In design 'golden_wrapper', port 'SE' is not connected to any nets. (LINT-28)
+Warning: In design 'golden_wrapper', port 'SO' is not connected to any nets. (LINT-28)
+Warning: In design 'DEserializer', port 'SI' is not connected to any nets. (LINT-28)
+Warning: In design 'spi_slave_wrapper', input pin 'SI' of hierarchical cell 'deserializer_inst' has no internal loads and is not connected to any nets. (LINT-60)
+1
+ 
+****************************************
+check_design summary:
+Version:     O-2018.06-SP1
+Date:        Sat Dec 20 21:00:54 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      4
+    Unconnected ports (LINT-28)                                     4
+
+Cells                                                               3
+    Cells do not drive (LINT-1)                                     2
+    Hier pins without driver and load (LINT-60)                     1
+--------------------------------------------------------------------------------
+
+Information: Use the 'check_design' command for 
+	 more information about warnings. (LINT-98)
+
+1

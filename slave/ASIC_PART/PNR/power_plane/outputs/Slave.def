@@ -1,0 +1,1710 @@
+# 
+# IC Compiler II write_def
+# Release      : O-2018.06-SP1
+# User Name    : ICer
+# Date         : Sat Dec 20 22:19:57 2025
+# 
+VERSION 5.7 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN golden_wrapper ;
+UNITS DISTANCE MICRONS 1000 ;
+PROPERTYDEFINITIONS
+COMPONENTPIN ACCESS_DIRECTION STRING ;
+END PROPERTYDEFINITIONS
+DIEAREA ( 0 0 ) ( 0 106240 ) ( 106880 106240 ) ( 106880 0 ) ;
+ROW unit_row_1 unit 20000 20000 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_2 unit 20000 22880 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_3 unit 20000 25760 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_4 unit 20000 28640 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_5 unit 20000 31520 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_6 unit 20000 34400 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_7 unit 20000 37280 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_8 unit 20000 40160 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_9 unit 20000 43040 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_10 unit 20000 45920 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_11 unit 20000 48800 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_12 unit 20000 51680 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_13 unit 20000 54560 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_14 unit 20000 57440 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_15 unit 20000 60320 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_16 unit 20000 63200 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_17 unit 20000 66080 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_18 unit 20000 68960 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_19 unit 20000 71840 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_20 unit 20000 74720 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_21 unit 20000 77600 FS DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_22 unit 20000 80480 N DO 209 BY 1 STEP 320 0 ;
+ROW unit_row_23 unit 20000 83360 FS DO 209 BY 1 STEP 320 0 ;
+TRACKS Y 140 DO 332 STEP 320 LAYER M1 ;
+TRACKS X 140 DO 334 STEP 320 LAYER M1 ;
+TRACKS Y 140 DO 332 STEP 320 LAYER M2 ;
+TRACKS X 140 DO 334 STEP 320 LAYER M2 ;
+TRACKS Y 160 DO 166 STEP 640 LAYER M3 ;
+TRACKS X 160 DO 167 STEP 640 LAYER M3 ;
+TRACKS Y 160 DO 166 STEP 640 LAYER M4 ;
+TRACKS X 160 DO 167 STEP 640 LAYER M4 ;
+TRACKS Y 800 DO 83 STEP 1280 LAYER M5 ;
+TRACKS X 800 DO 83 STEP 1280 LAYER M5 ;
+TRACKS Y 800 DO 83 STEP 1280 LAYER M6 ;
+TRACKS X 800 DO 83 STEP 1280 LAYER M6 ;
+TRACKS Y 2080 DO 41 STEP 2560 LAYER M7 ;
+TRACKS X 2080 DO 41 STEP 2560 LAYER M7 ;
+TRACKS Y 800 DO 28 STEP 3840 LAYER M8 ;
+TRACKS X 800 DO 28 STEP 3840 LAYER M8 ;
+TRACKS Y 4640 DO 20 STEP 5120 LAYER M9 ;
+TRACKS X 4640 DO 20 STEP 5120 LAYER M9 ;
+VIAS 18 ;
+ - VIA23C_1_16 + VIARULE VIA23C
+   + CUTSIZE 140 140
+   + LAYERS M2 VIA2 M3
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 1 16
+   + PATTERN 1_R4F ;
+ - VIA34C_1_16 + VIARULE VIA34C
+   + CUTSIZE 140 140
+   + LAYERS M3 VIA3 M4
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 1 16
+   + PATTERN 1_R4F ;
+ - VIA45C_1_16 + VIARULE VIA45C
+   + CUTSIZE 140 140
+   + LAYERS M4 VIA4 M5
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 1 16
+   + PATTERN 1_R4F ;
+ - VIA56C_1_16 + VIARULE VIA56C
+   + CUTSIZE 140 140
+   + LAYERS M5 VIA5 M6
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 1 16
+   + PATTERN 1_R4F ;
+ - VIA67C_1_16 + VIARULE VIA67C
+   + CUTSIZE 140 140
+   + LAYERS M6 VIA6 M7
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 1 16
+   + PATTERN 1_R4F ;
+ - VIA67C_10_2 + VIARULE VIA67C
+   + CUTSIZE 140 140
+   + LAYERS M6 VIA6 M7
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 10 2
+   + PATTERN A_C ;
+ - VIA67C_10_10 + VIARULE VIA67C
+   + CUTSIZE 140 140
+   + LAYERS M6 VIA6 M7
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 10 10
+   + PATTERN A_R2FC ;
+ - VIA78C_1_2 + VIARULE VIA78C
+   + CUTSIZE 140 140
+   + LAYERS M7 VIA7 M8
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 1 2
+   + PATTERN 1_C ;
+ - VIA78C_1_16 + VIARULE VIA78C
+   + CUTSIZE 140 140
+   + LAYERS M7 VIA7 M8
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 1 16
+   + PATTERN 1_R4F ;
+ - VIA78C_3_10 + VIARULE VIA78C
+   + CUTSIZE 140 140
+   + LAYERS M7 VIA7 M8
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 3 10
+   + PATTERN 3_R2FC ;
+ - VIA78C_10_16 + VIARULE VIA78C
+   + CUTSIZE 140 140
+   + LAYERS M7 VIA7 M8
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 10 16
+   + PATTERN A_R4F ;
+ - VIA78C_26_10 + VIARULE VIA78C
+   + CUTSIZE 140 140
+   + LAYERS M7 VIA7 M8
+   + CUTSPACING 160 160
+   + ENCLOSURE 10 50 50 10
+   + ROWCOL 26 10
+   + PATTERN 1A_R2FC ;
+ - VIA89C_1_7 + VIARULE VIA89C
+   + CUTSIZE 360 360
+   + LAYERS M8 VIA8 M9
+   + CUTSPACING 340 340
+   + ENCLOSURE 45 80 80 45
+   + ROWCOL 1 7
+   + PATTERN 1_FE ;
+ - VIA89C_7_7 + VIARULE VIA89C
+   + CUTSIZE 360 360
+   + LAYERS M8 VIA8 M9
+   + CUTSPACING 340 340
+   + ENCLOSURE 45 80 80 45
+   + ROWCOL 7 7
+   + PATTERN 7_FE ;
+ - VIA89C_7_11 + VIARULE VIA89C
+   + CUTSIZE 360 360
+   + LAYERS M8 VIA8 M9
+   + CUTSPACING 340 340
+   + ENCLOSURE 45 80 80 45
+   + ROWCOL 7 11
+   + PATTERN 7_R2FE ;
+ - VIA89C_11_7 + VIARULE VIA89C
+   + CUTSIZE 360 360
+   + LAYERS M8 VIA8 M9
+   + CUTSPACING 340 340
+   + ENCLOSURE 45 80 80 45
+   + ROWCOL 11 7
+   + PATTERN B_FE ;
+ - VIA89C_11_11 + VIARULE VIA89C
+   + CUTSIZE 360 360
+   + LAYERS M8 VIA8 M9
+   + CUTSPACING 340 340
+   + ENCLOSURE 45 80 80 45
+   + ROWCOL 11 11
+   + PATTERN B_R2FE ;
+ - VIA12B_1_16 + VIARULE VIA12B
+   + CUTSIZE 140 140
+   + LAYERS M1 VIA1 M2
+   + CUTSPACING 160 160
+   + ENCLOSURE 50 10 50 10
+   + ROWCOL 1 16
+   + PATTERN 1_R4F ;
+END VIAS
+COMPONENTS 157 ;
+ - U1 MUX21X1 + UNPLACED ;
+ - U2 MUX21X1 + UNPLACED ;
+ - U3 INVX0 + UNPLACED ;
+ - U4 INVX0 + UNPLACED ;
+ - U5 INVX0 + UNPLACED ;
+ - U6 INVX0 + UNPLACED ;
+ - MUX_dft_clk/U1 MUX21X1 + UNPLACED ;
+ - MUX_dft_rst/U1 MUX21X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/counter_reg\[0\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/counter_reg\[3\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[0\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[1\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[2\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[3\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[4\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[5\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[6\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[7\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[8\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/data_out_reg\[9\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/counter_reg\[2\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/Done_reg SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/counter_reg\[1\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/enable_read_address_reg SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/enable_hold_address_reg SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/enable_read_data_reg SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/enable_write_data_reg SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U54 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U55 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U56 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U57 AND2X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U58 NAND4X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U60 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U61 OAI21X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U62 NAND4X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U63 OAI21X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U64 NAND4X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U65 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U66 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/enable_Idle_reg SDFFASX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U23 AND4X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U24 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U25 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U26 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U27 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U28 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U29 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U30 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U31 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U32 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U33 NBUFFX2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U34 AO22X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U35 AO22X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U36 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U37 NBUFFX2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U38 NBUFFX2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U39 NBUFFX4 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U40 NBUFFX2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U41 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U42 OA21X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U43 DELLN1X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U44 DELLN1X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U45 DELLN1X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U46 NBUFFX4 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U47 NBUFFX2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U48 DELLN1X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U49 DELLN1X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U50 DELLN1X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U51 NBUFFX4 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U52 NBUFFX2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U53 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U59 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U67 NAND2X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U68 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U69 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U70 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U71 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U72 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U73 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U74 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U75 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U76 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U77 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U78 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U79 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U80 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U81 OA21X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U82 NAND2X0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U83 OA21X1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U84 DELLN1X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U85 DELLN1X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/LOCKUP LATCHX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/LOCKUP1 LATCHX1 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U86 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U87 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U88 DELLN2X2 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U89 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U90 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U91 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U92 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U93 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U94 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U95 INVX0 + UNPLACED ;
+ - spi_slave_inst/deserializer_inst/U96 INVX0 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/current_state_reg\[0\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/current_state_reg\[2\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/current_state_reg\[1\] SDFFARX1 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U15 AO21X1 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U16 NAND4X0 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U17 AO22X1 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U18 AO22X1 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U19 AO21X1 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U20 NOR3X0 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U6 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U7 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U8 AND2X1 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U9 OAI21X1 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U10 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U11 NOR2X0 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U12 INVX0 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U13 INVX0 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U14 DELLN1X2 + UNPLACED ;
+ - spi_slave_inst/slave_ram_inst/U21 DELLN1X2 + UNPLACED ;
+ - serializer_inst/counter_reg\[0\] SDFFARX1 + UNPLACED ;
+ - serializer_inst/counter_reg\[2\] SDFFARX1 + UNPLACED ;
+ - serializer_inst/counter_reg\[3\] SDFFARX1 + UNPLACED ;
+ - serializer_inst/MISO_reg SDFFARX1 + UNPLACED ;
+ - serializer_inst/counter_reg\[1\] SDFFARX1 + UNPLACED ;
+ - serializer_inst/U13 AND2X1 + UNPLACED ;
+ - serializer_inst/U14 NOR4X0 + UNPLACED ;
+ - serializer_inst/U15 OAI21X1 + UNPLACED ;
+ - serializer_inst/U16 NAND4X0 + UNPLACED ;
+ - serializer_inst/U17 AOI21X1 + UNPLACED ;
+ - serializer_inst/U18 XNOR2X1 + UNPLACED ;
+ - serializer_inst/U8 INVX0 + UNPLACED ;
+ - serializer_inst/U9 INVX0 + UNPLACED ;
+ - serializer_inst/U10 INVX0 + UNPLACED ;
+ - serializer_inst/U11 NOR2X0 + UNPLACED ;
+ - serializer_inst/U12 INVX0 + UNPLACED ;
+ - serializer_inst/U19 NOR2X0 + UNPLACED ;
+ - serializer_inst/U20 NOR2X0 + UNPLACED ;
+ - serializer_inst/U21 INVX0 + UNPLACED ;
+ - serializer_inst/U22 INVX0 + UNPLACED ;
+ - serializer_inst/U23 DELLN1X2 + UNPLACED ;
+ - serializer_inst/U24 DELLN1X2 + UNPLACED ;
+ - serializer_inst/U25 DELLN1X2 + UNPLACED ;
+ - serializer_inst/U26 AO22X1 + UNPLACED ;
+ - serializer_inst/U27 AO22X1 + UNPLACED ;
+ - serializer_inst/U28 AO22X1 + UNPLACED ;
+ - serializer_inst/U29 AO22X1 + UNPLACED ;
+ - serializer_inst/U30 AO22X1 + UNPLACED ;
+ - serializer_inst/U31 AO22X1 + UNPLACED ;
+ - serializer_inst/U32 AO22X1 + UNPLACED ;
+ - serializer_inst/LOCKUP LATCHX1 + UNPLACED ;
+ - serializer_inst/U33 INVX0 + UNPLACED ;
+ - serializer_inst/U34 INVX0 + UNPLACED ;
+ - serializer_inst/U35 INVX0 + UNPLACED ;
+END COMPONENTS
+PINS 35 ;
+ - clk + NET clk + DIRECTION INPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 55760 0 ) N ;
+ - rst_n + NET rst_n + DIRECTION INPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 86480 0 ) N ;
+ - data_out[7] + NET data_out[7] + DIRECTION INPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 76240 0 ) N ;
+ - data_out[6] + NET data_out[6] + DIRECTION INPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 64720 0 ) N ;
+ - data_out[5] + NET data_out[5] + DIRECTION INPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 53200 0 ) N ;
+ - data_out[4] + NET data_out[4] + DIRECTION INPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 42960 0 ) N ;
+ - data_out[3] + NET data_out[3] + DIRECTION INPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 31440 0 ) N ;
+ - data_out[2] + NET data_out[2] + DIRECTION INPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 19920 0 ) N ;
+ - data_out[1] + NET data_out[1] + DIRECTION INPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 9680 0 ) N ;
+ - data_out[0] + NET data_out[0] + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 105880 96080 ) N ;
+ - tx_valid + NET tx_valid + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 105880 83280 ) N ;
+ - SS_n + NET SS_n + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 105880 70480 ) N ;
+ - MOSI + NET MOSI + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 105880 57680 ) N ;
+ - rx_valid + NET rx_valid + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 105880 44880 ) N ;
+ - deserialized_data[9] + NET deserialized_data[9] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 105880 32080 ) N ;
+ - deserialized_data[8] + NET deserialized_data[8] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 105880 19280 ) N ;
+ - deserialized_data[7] + NET deserialized_data[7] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 105880 6480 ) N ;
+ - deserialized_data[6] + NET deserialized_data[6] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 96720 105240 ) N ;
+ - deserialized_data[5] + NET deserialized_data[5] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 85200 105240 ) N ;
+ - deserialized_data[4] + NET deserialized_data[4] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 72400 105240 ) N ;
+ - deserialized_data[3] + NET deserialized_data[3] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 59600 105240 ) N ;
+ - deserialized_data[2] + NET deserialized_data[2] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 46800 105240 ) N ;
+ - deserialized_data[1] + NET deserialized_data[1] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 35280 105240 ) N ;
+ - deserialized_data[0] + NET deserialized_data[0] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 22480 105240 ) N ;
+ - MISO + NET MISO + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M5 ( 0 0 ) ( 160 1000 )
+   + PLACED ( 9680 105240 ) N ;
+ - SI + NET SI + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 0 96080 ) N ;
+ - SE + NET SE + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 0 83280 ) N ;
+ - scan_clk + NET scan_clk + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 0 70480 ) N ;
+ - scan_rst + NET scan_rst + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 0 57680 ) N ;
+ - test_mode + NET test_mode + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 0 44880 ) N ;
+ - SO + NET SO + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 0 32080 ) N ;
+ - test_si2 + NET test_si2 + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 0 19280 ) N ;
+ - test_si3 + NET test_si3 + DIRECTION INPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 1000 160 )
+   + PLACED ( 0 6480 ) N ;
+ - VDD + NET VDD + SPECIAL + DIRECTION INPUT + USE POWER ;
+ - VSS + NET VSS + SPECIAL + DIRECTION INPUT + USE GROUND ;
+END PINS
+PINPROPERTIES 33 ;
+ - PIN clk
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN rst_n
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN data_out[7]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN data_out[6]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN data_out[5]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN data_out[4]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN data_out[3]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN data_out[2]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN data_out[1]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN data_out[0]
+   + PROPERTY ACCESS_DIRECTION "0 right" ;
+ - PIN tx_valid
+   + PROPERTY ACCESS_DIRECTION "0 right" ;
+ - PIN SS_n
+   + PROPERTY ACCESS_DIRECTION "0 right" ;
+ - PIN MOSI
+   + PROPERTY ACCESS_DIRECTION "0 right" ;
+ - PIN rx_valid
+   + PROPERTY ACCESS_DIRECTION "0 right" ;
+ - PIN deserialized_data[9]
+   + PROPERTY ACCESS_DIRECTION "0 right" ;
+ - PIN deserialized_data[8]
+   + PROPERTY ACCESS_DIRECTION "0 right" ;
+ - PIN deserialized_data[7]
+   + PROPERTY ACCESS_DIRECTION "0 right" ;
+ - PIN deserialized_data[6]
+   + PROPERTY ACCESS_DIRECTION "0 top" ;
+ - PIN deserialized_data[5]
+   + PROPERTY ACCESS_DIRECTION "0 top" ;
+ - PIN deserialized_data[4]
+   + PROPERTY ACCESS_DIRECTION "0 top" ;
+ - PIN deserialized_data[3]
+   + PROPERTY ACCESS_DIRECTION "0 top" ;
+ - PIN deserialized_data[2]
+   + PROPERTY ACCESS_DIRECTION "0 top" ;
+ - PIN deserialized_data[1]
+   + PROPERTY ACCESS_DIRECTION "0 top" ;
+ - PIN deserialized_data[0]
+   + PROPERTY ACCESS_DIRECTION "0 top" ;
+ - PIN MISO
+   + PROPERTY ACCESS_DIRECTION "0 top" ;
+ - PIN SI
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN SE
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN scan_clk
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN scan_rst
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN test_mode
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN SO
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN test_si2
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN test_si3
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+END PINPROPERTIES
+SPECIALNETS 2 ;
+ - VDD
+   ( PIN VDD )
+   ( * VDD )
+   + ROUTED M9 8000 + SHAPE RING ( -2000 -6000 ) ( * 112240 )
+   NEW M8 8000 + SHAPE RING ( -6000 108240 ) ( 112880 * )
+   NEW M9 8000 + SHAPE RING ( 108880 -6000 ) ( * 112240 )
+   NEW M8 8000 + SHAPE RING ( -6000 -2000 ) ( 112880 * )
+   NEW M8 160 + SHAPE RING ( -2000 108240 ) VIA89C_11_11 DO 1 BY 2 STEP 0 -110240
+   NEW M8 160 + SHAPE RING ( 108880 108240 ) VIA89C_11_11 DO 1 BY 2 STEP 0 -110240
+   NEW M9 5000 + SHAPE STRIPE ( 51000 -6000 ) ( * 112240 )
+   NEW M9 5000 + SHAPE STRIPE ( 81000 -6000 ) ( * 112240 )
+   NEW M8 5000 + SHAPE STRIPE ( -6000 26000 ) ( 112880 * )
+   NEW M8 5000 + SHAPE STRIPE ( -6000 56000 ) ( 112880 * )
+   NEW M8 160 + SHAPE STRIPE ( 51000 26000 ) VIA89C_7_7 DO 1 BY 2 STEP 0 30000
+   NEW M8 160 + SHAPE STRIPE ( 81000 26000 ) VIA89C_7_7 DO 1 BY 2 STEP 0 30000
+   NEW M8 160 + SHAPE STRIPE ( 51000 -2000 ) VIA89C_11_7 DO 1 BY 2 STEP 0 110240
+   NEW M8 160 + SHAPE STRIPE ( 81000 -2000 ) VIA89C_11_7 DO 1 BY 2 STEP 0 110240
+   NEW M8 160 + SHAPE STRIPE ( -2000 26000 ) VIA89C_7_11 DO 2 BY 1 STEP 110880 0
+   NEW M8 160 + SHAPE STRIPE ( -2000 56000 ) VIA89C_7_11 DO 2 BY 1 STEP 110880 0
+   NEW M7 3000 + SHAPE STRIPE ( 51000 -6000 ) ( * 112240 )
+   NEW M7 3000 + SHAPE STRIPE ( 81000 -6000 ) ( * 112240 )
+   NEW M6 3000 + SHAPE STRIPE ( 49500 26000 ) ( 82500 * )
+   NEW M6 3000 + SHAPE STRIPE ( 49500 56000 ) ( 82500 * )
+   NEW M6 160 + SHAPE STRIPE ( 51000 26000 ) VIA67C_10_10 DO 1 BY 2 STEP 0 30000
+   NEW M6 160 + SHAPE STRIPE ( 81000 26000 ) VIA67C_10_10 DO 1 BY 2 STEP 0 30000
+   NEW M6 160 + SHAPE STRIPE ( 78965 26000 ) VIA67C_10_2 DO 2 BY 1 STEP 4065 0
+   NEW M7 160 + SHAPE STRIPE ( 81000 26000 ) VIA78C_10_16
+   NEW M6 160 + SHAPE STRIPE ( 48965 26000 ) VIA67C_10_2 DO 2 BY 1 STEP 4065 0
+   NEW M7 160 + SHAPE STRIPE ( 51000 26000 ) VIA78C_10_16
+   NEW M6 160 + SHAPE STRIPE ( 78965 56000 ) VIA67C_10_2 DO 2 BY 1 STEP 4065 0
+   NEW M7 160 + SHAPE STRIPE ( 81000 56000 ) VIA78C_10_16
+   NEW M6 160 + SHAPE STRIPE ( 48965 56000 ) VIA67C_10_2 DO 2 BY 1 STEP 4065 0
+   NEW M7 160 + SHAPE STRIPE ( 51000 56000 ) VIA78C_10_16
+   NEW M7 160 + SHAPE STRIPE ( 51000 54010 ) VIA78C_3_10 DO 1 BY 2 STEP 0 3975
+   NEW M7 160 + SHAPE STRIPE ( 51000 24010 ) VIA78C_3_10 DO 1 BY 2 STEP 0 3975
+   NEW M7 160 + SHAPE STRIPE ( 51000 -2000 ) VIA78C_26_10 DO 1 BY 2 STEP 0 110240
+   NEW M7 160 + SHAPE STRIPE ( 81000 54010 ) VIA78C_3_10 DO 1 BY 2 STEP 0 3975
+   NEW M7 160 + SHAPE STRIPE ( 81000 24010 ) VIA78C_3_10 DO 1 BY 2 STEP 0 3975
+   NEW M7 160 + SHAPE STRIPE ( 81000 -2000 ) VIA78C_26_10 DO 1 BY 2 STEP 0 110240
+   NEW M1 160 + SHAPE IOWIRE ( 20000 20000 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 25760 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 31520 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 37280 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 43040 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 48800 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 54560 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 60320 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 66080 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 71840 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 77600 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 83360 ) ( 86880 * )
+   NEW M1 140 + SHAPE IOWIRE ( 81000 20000 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 51000 20000 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 81000 25760 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 51000 25760 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 81000 31520 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 51000 31520 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 81000 37280 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 51000 37280 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 81000 43040 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 51000 43040 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 81000 48800 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 51000 48800 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 81000 54560 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 51000 54560 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 81000 60320 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 51000 60320 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 81000 66080 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 51000 66080 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 81000 71840 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 81000 77600 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 51000 77600 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 81000 83360 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 51000 83360 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   + USE POWER ;
+ - VSS
+   ( PIN VSS )
+   ( * VSS )
+   + ROUTED M9 8000 + SHAPE RING ( 14000 10000 ) ( * 96240 )
+   NEW M8 8000 + SHAPE RING ( 10000 92240 ) ( 96880 * )
+   NEW M9 8000 + SHAPE RING ( 92880 10000 ) ( * 96240 )
+   NEW M8 8000 + SHAPE RING ( 10000 14000 ) ( 96880 * )
+   NEW M8 160 + SHAPE RING ( 14000 92240 ) VIA89C_11_11 DO 1 BY 2 STEP 0 -78240
+   NEW M8 160 + SHAPE RING ( 92880 92240 ) VIA89C_11_11 DO 1 BY 2 STEP 0 -78240
+   NEW M9 5000 + SHAPE STRIPE ( 36000 10000 ) ( * 96240 )
+   NEW M9 5000 + SHAPE STRIPE ( 66000 10000 ) ( * 96240 )
+   NEW M8 5000 + SHAPE STRIPE ( 10000 41000 ) ( 96880 * )
+   NEW M8 5000 + SHAPE STRIPE ( 10000 71000 ) ( 96880 * )
+   NEW M8 160 + SHAPE STRIPE ( 36000 41000 ) VIA89C_7_7 DO 1 BY 2 STEP 0 30000
+   NEW M8 160 + SHAPE STRIPE ( 66000 41000 ) VIA89C_7_7 DO 1 BY 2 STEP 0 30000
+   NEW M8 160 + SHAPE STRIPE ( 36000 14000 ) VIA89C_11_7 DO 1 BY 2 STEP 0 78240
+   NEW M8 160 + SHAPE STRIPE ( 66000 14000 ) VIA89C_11_7 DO 1 BY 2 STEP 0 78240
+   NEW M8 160 + SHAPE STRIPE ( 14000 41000 ) VIA89C_7_11 DO 2 BY 1 STEP 78880 0
+   NEW M8 160 + SHAPE STRIPE ( 14000 71000 ) VIA89C_7_11 DO 2 BY 1 STEP 78880 0
+   NEW M7 3000 + SHAPE STRIPE ( 36000 10000 ) ( * 96240 )
+   NEW M7 3000 + SHAPE STRIPE ( 66000 10000 ) ( * 96240 )
+   NEW M6 3000 + SHAPE STRIPE ( 34500 41000 ) ( 67500 * )
+   NEW M6 3000 + SHAPE STRIPE ( 34500 71000 ) ( 67500 * )
+   NEW M6 160 + SHAPE STRIPE ( 36000 41000 ) VIA67C_10_10 DO 1 BY 2 STEP 0 30000
+   NEW M6 160 + SHAPE STRIPE ( 66000 41000 ) VIA67C_10_10 DO 1 BY 2 STEP 0 30000
+   NEW M6 160 + SHAPE STRIPE ( 63965 41000 ) VIA67C_10_2 DO 2 BY 1 STEP 4065 0
+   NEW M7 160 + SHAPE STRIPE ( 66000 41000 ) VIA78C_10_16
+   NEW M6 160 + SHAPE STRIPE ( 33965 41000 ) VIA67C_10_2 DO 2 BY 1 STEP 4065 0
+   NEW M7 160 + SHAPE STRIPE ( 36000 41000 ) VIA78C_10_16
+   NEW M6 160 + SHAPE STRIPE ( 63965 71000 ) VIA67C_10_2 DO 2 BY 1 STEP 4065 0
+   NEW M7 160 + SHAPE STRIPE ( 66000 71000 ) VIA78C_10_16
+   NEW M6 160 + SHAPE STRIPE ( 33965 71000 ) VIA67C_10_2 DO 2 BY 1 STEP 4065 0
+   NEW M7 160 + SHAPE STRIPE ( 36000 71000 ) VIA78C_10_16
+   NEW M7 160 + SHAPE STRIPE ( 36000 69010 ) VIA78C_3_10 DO 1 BY 2 STEP 0 3975
+   NEW M7 160 + SHAPE STRIPE ( 36000 39010 ) VIA78C_3_10 DO 1 BY 2 STEP 0 3975
+   NEW M7 160 + SHAPE STRIPE ( 36000 14000 ) VIA78C_26_10 DO 1 BY 2 STEP 0 78240
+   NEW M7 160 + SHAPE STRIPE ( 66000 69010 ) VIA78C_3_10 DO 1 BY 2 STEP 0 3975
+   NEW M7 160 + SHAPE STRIPE ( 66000 39010 ) VIA78C_3_10 DO 1 BY 2 STEP 0 3975
+   NEW M7 160 + SHAPE STRIPE ( 66000 14000 ) VIA78C_26_10 DO 1 BY 2 STEP 0 78240
+   NEW M1 160 + SHAPE IOWIRE ( 20000 22880 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 28640 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 34400 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 40160 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 45920 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 51680 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 57440 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 63200 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 68960 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 74720 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 80480 ) ( 86880 * )
+   NEW M1 160 + SHAPE IOWIRE ( 20000 86240 ) ( 86880 * )
+   NEW M1 140 + SHAPE IOWIRE ( 66000 22880 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 36000 22880 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 66000 28640 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 36000 28640 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 66000 34400 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 36000 34400 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 66000 40160 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 36000 40160 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 66000 45920 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 36000 45920 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 66000 51680 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 36000 51680 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 36000 57440 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16
+   NEW M1 140 + SHAPE IOWIRE ( 66000 63200 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 36000 63200 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 66000 68960 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16
+   NEW M7 160 + SHAPE IOWIRE ( 64030 68960 ) VIA78C_1_2 DO 2 BY 1 STEP 3935 0
+   NEW M1 140 + SHAPE IOWIRE ( 36000 68960 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16
+   NEW M7 160 + SHAPE IOWIRE ( 34030 68960 ) VIA78C_1_2 DO 2 BY 1 STEP 3935 0
+   NEW M1 140 + SHAPE IOWIRE ( 66000 74720 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 36000 74720 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 66000 80480 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 36000 80480 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 66000 86240 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   NEW M1 140 + SHAPE IOWIRE ( 36000 86240 ) VIA12B_1_16 VIA23C_1_16 VIA34C_1_16 VIA45C_1_16 VIA56C_1_16 VIA67C_1_16 VIA78C_1_16 VIA89C_1_7
+   + USE GROUND ;
+END SPECIALNETS
+NETS 201 ;
+ - clk
+   ( PIN clk )
+   ( MUX_dft_clk/U1 IN1 )
+   + USE SIGNAL ;
+ - rst_n
+   ( PIN rst_n )
+   ( MUX_dft_rst/U1 IN1 )
+   + USE SIGNAL ;
+ - data_out[7]
+   ( PIN data_out[7] )
+   ( serializer_inst/U26 IN1 )
+   + USE SIGNAL ;
+ - data_out[6]
+   ( PIN data_out[6] )
+   ( serializer_inst/U26 IN3 )
+   + USE SIGNAL ;
+ - data_out[5]
+   ( PIN data_out[5] )
+   ( serializer_inst/U27 IN1 )
+   + USE SIGNAL ;
+ - data_out[4]
+   ( PIN data_out[4] )
+   ( serializer_inst/U27 IN3 )
+   + USE SIGNAL ;
+ - data_out[3]
+   ( PIN data_out[3] )
+   ( serializer_inst/U29 IN1 )
+   + USE SIGNAL ;
+ - data_out[2]
+   ( PIN data_out[2] )
+   ( serializer_inst/U29 IN3 )
+   + USE SIGNAL ;
+ - data_out[1]
+   ( PIN data_out[1] )
+   ( serializer_inst/U30 IN1 )
+   + USE SIGNAL ;
+ - data_out[0]
+   ( PIN data_out[0] )
+   ( serializer_inst/U30 IN3 )
+   + USE SIGNAL ;
+ - tx_valid
+   ( PIN tx_valid )
+   ( serializer_inst/U12 INP )
+   + USE SIGNAL ;
+ - SS_n
+   ( PIN SS_n )
+   ( spi_slave_inst/deserializer_inst/U78 IN2 )
+   ( spi_slave_inst/deserializer_inst/U72 INP )
+   ( spi_slave_inst/deserializer_inst/U33 INP )
+   + USE SIGNAL ;
+ - MOSI
+   ( PIN MOSI )
+   ( spi_slave_inst/deserializer_inst/U80 IN1 )
+   ( spi_slave_inst/deserializer_inst/U79 IN2 )
+   ( spi_slave_inst/deserializer_inst/U35 IN1 )
+   ( spi_slave_inst/deserializer_inst/U34 IN4 )
+   ( spi_slave_inst/deserializer_inst/U55 IN4 )
+   + USE SIGNAL ;
+ - rx_valid
+   ( PIN rx_valid )
+   ( spi_slave_inst/slave_ram_inst/U15 Q )
+   + USE SIGNAL ;
+ - deserialized_data[9]
+   ( PIN deserialized_data[9] )
+   ( U1 Q )
+   + USE SIGNAL ;
+ - deserialized_data[8]
+   ( PIN deserialized_data[8] )
+   ( U2 Q )
+   + USE SIGNAL ;
+ - deserialized_data[7]
+   ( PIN deserialized_data[7] )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[7\] Q )
+   ( spi_slave_inst/deserializer_inst/U26 IN3 )
+   ( spi_slave_inst/deserializer_inst/U25 IN1 )
+   + USE SIGNAL ;
+ - deserialized_data[6]
+   ( PIN deserialized_data[6] )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[6\] Q )
+   ( spi_slave_inst/deserializer_inst/U27 IN3 )
+   ( spi_slave_inst/deserializer_inst/U26 IN1 )
+   + USE SIGNAL ;
+ - deserialized_data[5]
+   ( PIN deserialized_data[5] )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[5\] Q )
+   ( spi_slave_inst/deserializer_inst/U28 IN3 )
+   ( spi_slave_inst/deserializer_inst/U27 IN1 )
+   + USE SIGNAL ;
+ - deserialized_data[4]
+   ( PIN deserialized_data[4] )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[4\] Q )
+   ( spi_slave_inst/deserializer_inst/U29 IN3 )
+   ( spi_slave_inst/deserializer_inst/U28 IN1 )
+   + USE SIGNAL ;
+ - deserialized_data[3]
+   ( PIN deserialized_data[3] )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[3\] Q )
+   ( spi_slave_inst/deserializer_inst/U30 IN3 )
+   ( spi_slave_inst/deserializer_inst/U29 IN1 )
+   + USE SIGNAL ;
+ - deserialized_data[2]
+   ( PIN deserialized_data[2] )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[2\] Q )
+   ( spi_slave_inst/deserializer_inst/U31 IN3 )
+   ( spi_slave_inst/deserializer_inst/U30 IN1 )
+   + USE SIGNAL ;
+ - deserialized_data[1]
+   ( PIN deserialized_data[1] )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[1\] Q )
+   ( spi_slave_inst/deserializer_inst/U32 IN3 )
+   ( spi_slave_inst/deserializer_inst/U31 IN1 )
+   + USE SIGNAL ;
+ - deserialized_data[0]
+   ( PIN deserialized_data[0] )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[0\] Q )
+   ( spi_slave_inst/deserializer_inst/U79 IN1 )
+   ( spi_slave_inst/deserializer_inst/U74 IN1 )
+   ( spi_slave_inst/deserializer_inst/U35 IN3 )
+   ( spi_slave_inst/deserializer_inst/U32 IN1 )
+   + USE SIGNAL ;
+ - MISO
+   ( PIN MISO )
+   ( serializer_inst/MISO_reg Q )
+   ( serializer_inst/LOCKUP D )
+   + USE SIGNAL ;
+ - SI
+   ( PIN SI )
+   ( serializer_inst/counter_reg\[0\] SI )
+   + USE SIGNAL ;
+ - SE
+   ( PIN SE )
+   ( U3 INP )
+   + USE SIGNAL ;
+ - scan_clk
+   ( PIN scan_clk )
+   ( MUX_dft_clk/U1 IN2 )
+   + USE SIGNAL ;
+ - scan_rst
+   ( PIN scan_rst )
+   ( MUX_dft_rst/U1 IN2 )
+   + USE SIGNAL ;
+ - test_mode
+   ( PIN test_mode )
+   ( MUX_dft_rst/U1 S )
+   ( MUX_dft_clk/U1 S )
+   + USE SIGNAL ;
+ - SO
+   ( PIN SO )
+   ( serializer_inst/LOCKUP Q )
+   + USE SIGNAL ;
+ - test_si2
+   ( PIN test_si2 )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[0\] SI )
+   + USE SIGNAL ;
+ - test_si3
+   ( PIN test_si3 )
+   ( spi_slave_inst/deserializer_inst/enable_Idle_reg SI )
+   + USE SIGNAL ;
+ - n12
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[9\] Q )
+   ( spi_slave_inst/deserializer_inst/LOCKUP1 D )
+   ( spi_slave_inst/deserializer_inst/U24 IN3 )
+   ( U1 IN1 )
+   + USE SIGNAL ;
+ - n13
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[8\] Q )
+   ( spi_slave_inst/deserializer_inst/LOCKUP D )
+   ( spi_slave_inst/deserializer_inst/U25 IN3 )
+   ( spi_slave_inst/deserializer_inst/U24 IN1 )
+   ( U2 IN1 )
+   + USE SIGNAL ;
+ - CLK_MUX
+   ( MUX_dft_clk/U1 Q )
+   ( serializer_inst/U33 INP )
+   ( serializer_inst/counter_reg\[1\] CLK )
+   ( serializer_inst/MISO_reg CLK )
+   ( serializer_inst/counter_reg\[3\] CLK )
+   ( serializer_inst/counter_reg\[2\] CLK )
+   ( serializer_inst/counter_reg\[0\] CLK )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[1\] CLK )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[2\] CLK )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[0\] CLK )
+   ( spi_slave_inst/deserializer_inst/U87 INP )
+   ( spi_slave_inst/deserializer_inst/U86 INP )
+   ( spi_slave_inst/deserializer_inst/enable_Idle_reg CLK )
+   ( spi_slave_inst/deserializer_inst/enable_write_data_reg CLK )
+   ( spi_slave_inst/deserializer_inst/enable_read_data_reg CLK )
+   ( spi_slave_inst/deserializer_inst/enable_hold_address_reg CLK )
+   ( spi_slave_inst/deserializer_inst/enable_read_address_reg CLK )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[1\] CLK )
+   ( spi_slave_inst/deserializer_inst/Done_reg CLK )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[2\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[9\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[8\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[7\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[6\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[5\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[4\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[3\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[2\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[1\] CLK )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[0\] CLK )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[3\] CLK )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[0\] CLK )
+   + USE SIGNAL ;
+ - RST_MUX
+   ( MUX_dft_rst/U1 Q )
+   ( serializer_inst/U25 INP )
+   ( serializer_inst/U24 INP )
+   ( serializer_inst/U23 INP )
+   ( spi_slave_inst/slave_ram_inst/U21 INP )
+   ( spi_slave_inst/slave_ram_inst/U14 INP )
+   ( spi_slave_inst/deserializer_inst/U85 INP )
+   ( spi_slave_inst/deserializer_inst/U84 INP )
+   + USE SIGNAL ;
+ - n2
+   ( spi_slave_inst/deserializer_inst/LOCKUP1 Q )
+   ( U1 IN2 )
+   + USE SIGNAL ;
+ - n5
+   ( spi_slave_inst/deserializer_inst/LOCKUP Q )
+   ( U2 IN2 )
+   + USE SIGNAL ;
+ - n9
+   ( spi_slave_inst/deserializer_inst/counter_reg\[3\] QN )
+   ( spi_slave_inst/deserializer_inst/U58 IN4 )
+   ( serializer_inst/MISO_reg SI )
+   + USE SIGNAL ;
+ - n10
+   ( serializer_inst/counter_reg\[3\] QN )
+   ( spi_slave_inst/deserializer_inst/Done_reg SI )
+   + USE SIGNAL ;
+ - n14
+   ( U3 ZN )
+   ( U6 INP )
+   ( U5 INP )
+   ( U4 INP )
+   + USE SIGNAL ;
+ - n15
+   ( U4 ZN )
+   ( U2 S )
+   ( U1 S )
+   + USE SIGNAL ;
+ - n16
+   ( U5 ZN )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[1\] SE )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[2\] SE )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[0\] SE )
+   ( spi_slave_inst/deserializer_inst/U88 INP )
+   + USE SIGNAL ;
+ - n17
+   ( U6 ZN )
+   ( serializer_inst/U34 INP )
+   ( serializer_inst/counter_reg\[1\] SE )
+   ( serializer_inst/MISO_reg SE )
+   + USE SIGNAL ;
+ - spi_slave_inst/enable_Idle
+   ( spi_slave_inst/deserializer_inst/enable_Idle_reg Q )
+   ( spi_slave_inst/deserializer_inst/enable_hold_address_reg SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/enable_hold_address
+   ( spi_slave_inst/deserializer_inst/enable_hold_address_reg Q )
+   ( spi_slave_inst/deserializer_inst/U56 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U13 INP )
+   ( spi_slave_inst/slave_ram_inst/U11 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U19 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/enable_write_data
+   ( spi_slave_inst/deserializer_inst/enable_write_data_reg Q )
+   ( spi_slave_inst/deserializer_inst/U55 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U12 INP )
+   ( spi_slave_inst/slave_ram_inst/U7 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/enable_read_address
+   ( spi_slave_inst/deserializer_inst/enable_read_address_reg Q )
+   ( spi_slave_inst/deserializer_inst/U54 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U7 IN2 )
+   ( spi_slave_inst/slave_ram_inst/U19 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/enable_read_data
+   ( spi_slave_inst/deserializer_inst/enable_read_data_reg Q )
+   ( spi_slave_inst/deserializer_inst/U34 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U16 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/Done
+   ( spi_slave_inst/deserializer_inst/Done_reg Q )
+   ( spi_slave_inst/deserializer_inst/U60 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U10 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U9 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U15 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/n3
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[2\] QN )
+   ( spi_slave_inst/slave_ram_inst/U9 IN2 )
+   ( spi_slave_inst/slave_ram_inst/U16 IN3 )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[9\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/n4
+   ( spi_slave_inst/deserializer_inst/enable_write_data_reg QN )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[0\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n23
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[0\] QN )
+   ( spi_slave_inst/deserializer_inst/U80 IN2 )
+   ( spi_slave_inst/deserializer_inst/U73 IN1 )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[1\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n30
+   ( spi_slave_inst/deserializer_inst/counter_reg\[2\] QN )
+   ( spi_slave_inst/deserializer_inst/U23 IN4 )
+   ( spi_slave_inst/deserializer_inst/U62 IN4 )
+   ( spi_slave_inst/deserializer_inst/U61 IN2 )
+   ( spi_slave_inst/deserializer_inst/U58 IN3 )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[3\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n32
+   ( spi_slave_inst/deserializer_inst/counter_reg\[1\] QN )
+   ( spi_slave_inst/deserializer_inst/U23 IN3 )
+   ( spi_slave_inst/deserializer_inst/U64 IN4 )
+   ( spi_slave_inst/deserializer_inst/U63 IN2 )
+   ( spi_slave_inst/deserializer_inst/U58 IN2 )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[2\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n34
+   ( spi_slave_inst/deserializer_inst/U78 QN )
+   ( spi_slave_inst/deserializer_inst/U40 INP )
+   ( spi_slave_inst/deserializer_inst/U39 INP )
+   ( spi_slave_inst/deserializer_inst/U38 INP )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n35
+   ( spi_slave_inst/deserializer_inst/U57 Q )
+   ( spi_slave_inst/deserializer_inst/U71 IN1 )
+   ( spi_slave_inst/deserializer_inst/U34 IN2 )
+   ( spi_slave_inst/deserializer_inst/U56 IN2 )
+   ( spi_slave_inst/deserializer_inst/U55 IN2 )
+   ( spi_slave_inst/deserializer_inst/U54 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n36
+   ( spi_slave_inst/deserializer_inst/U73 QN )
+   ( spi_slave_inst/deserializer_inst/U34 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n37
+   ( spi_slave_inst/deserializer_inst/U80 QN )
+   ( spi_slave_inst/deserializer_inst/U54 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n38
+   ( spi_slave_inst/deserializer_inst/U71 QN )
+   ( spi_slave_inst/deserializer_inst/U53 INP )
+   ( spi_slave_inst/deserializer_inst/U56 IN4 )
+   ( spi_slave_inst/deserializer_inst/U54 IN4 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n39
+   ( spi_slave_inst/deserializer_inst/U74 QN )
+   ( spi_slave_inst/deserializer_inst/U55 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n40
+   ( spi_slave_inst/deserializer_inst/U79 QN )
+   ( spi_slave_inst/deserializer_inst/U56 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n41
+   ( spi_slave_inst/deserializer_inst/U58 QN )
+   ( spi_slave_inst/deserializer_inst/U57 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n42
+   ( spi_slave_inst/deserializer_inst/U83 Q )
+   ( spi_slave_inst/deserializer_inst/U78 IN1 )
+   ( spi_slave_inst/deserializer_inst/U67 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n43
+   ( spi_slave_inst/deserializer_inst/U23 Q )
+   ( spi_slave_inst/deserializer_inst/U70 IN1 )
+   ( spi_slave_inst/deserializer_inst/U60 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n44
+   ( spi_slave_inst/deserializer_inst/U42 Q )
+   ( spi_slave_inst/deserializer_inst/U77 INP )
+   ( spi_slave_inst/deserializer_inst/U61 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n45
+   ( spi_slave_inst/deserializer_inst/U62 QN )
+   ( spi_slave_inst/deserializer_inst/U61 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n46
+   ( spi_slave_inst/deserializer_inst/U70 QN )
+   ( spi_slave_inst/deserializer_inst/U59 INP )
+   ( spi_slave_inst/deserializer_inst/U66 IN4 )
+   ( spi_slave_inst/deserializer_inst/U64 IN1 )
+   ( spi_slave_inst/deserializer_inst/U62 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n47
+   ( spi_slave_inst/deserializer_inst/U67 QN )
+   ( spi_slave_inst/deserializer_inst/U81 IN3 )
+   ( spi_slave_inst/deserializer_inst/U42 IN3 )
+   ( spi_slave_inst/deserializer_inst/U41 INP )
+   ( spi_slave_inst/deserializer_inst/U64 IN3 )
+   ( spi_slave_inst/deserializer_inst/U62 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n48
+   ( spi_slave_inst/deserializer_inst/U81 Q )
+   ( spi_slave_inst/deserializer_inst/U63 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n49
+   ( spi_slave_inst/deserializer_inst/U64 QN )
+   ( spi_slave_inst/deserializer_inst/U63 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n50
+   ( spi_slave_inst/deserializer_inst/U76 QN )
+   ( spi_slave_inst/deserializer_inst/U65 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n51
+   ( spi_slave_inst/deserializer_inst/U82 QN )
+   ( spi_slave_inst/deserializer_inst/U76 IN1 )
+   ( spi_slave_inst/deserializer_inst/U69 INP )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n52
+   ( spi_slave_inst/deserializer_inst/U75 QN )
+   ( spi_slave_inst/deserializer_inst/U66 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n53
+   ( spi_slave_inst/deserializer_inst/U24 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[9\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n54
+   ( spi_slave_inst/deserializer_inst/U25 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[8\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n55
+   ( spi_slave_inst/deserializer_inst/U26 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[7\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n56
+   ( spi_slave_inst/deserializer_inst/U27 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[6\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n57
+   ( spi_slave_inst/deserializer_inst/U28 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[5\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n58
+   ( spi_slave_inst/deserializer_inst/U29 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[4\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n59
+   ( spi_slave_inst/deserializer_inst/U30 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[3\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n60
+   ( spi_slave_inst/deserializer_inst/U31 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[2\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n61
+   ( spi_slave_inst/deserializer_inst/U32 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[1\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n62
+   ( spi_slave_inst/deserializer_inst/U34 Q )
+   ( spi_slave_inst/deserializer_inst/enable_read_data_reg D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n63
+   ( spi_slave_inst/deserializer_inst/U54 Q )
+   ( spi_slave_inst/deserializer_inst/enable_read_address_reg D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n64
+   ( spi_slave_inst/deserializer_inst/U55 Q )
+   ( spi_slave_inst/deserializer_inst/enable_write_data_reg D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n65
+   ( spi_slave_inst/deserializer_inst/U56 Q )
+   ( spi_slave_inst/deserializer_inst/enable_hold_address_reg D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n66
+   ( spi_slave_inst/deserializer_inst/U35 Q )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[0\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n67
+   ( spi_slave_inst/deserializer_inst/U60 Q )
+   ( spi_slave_inst/deserializer_inst/Done_reg D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n68
+   ( spi_slave_inst/deserializer_inst/U61 QN )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[2\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n69
+   ( spi_slave_inst/deserializer_inst/U63 QN )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[1\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n70
+   ( spi_slave_inst/deserializer_inst/U65 Q )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[3\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n71
+   ( spi_slave_inst/deserializer_inst/U66 Q )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[0\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n1
+   ( spi_slave_inst/deserializer_inst/U33 Z )
+   ( spi_slave_inst/deserializer_inst/U71 IN2 )
+   ( spi_slave_inst/deserializer_inst/U70 IN2 )
+   ( spi_slave_inst/deserializer_inst/enable_Idle_reg D )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n2
+   ( spi_slave_inst/deserializer_inst/U36 ZN )
+   ( spi_slave_inst/deserializer_inst/U28 IN4 )
+   ( spi_slave_inst/deserializer_inst/U27 IN4 )
+   ( spi_slave_inst/deserializer_inst/U26 IN4 )
+   ( spi_slave_inst/deserializer_inst/U25 IN4 )
+   ( spi_slave_inst/deserializer_inst/U24 IN4 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n24
+   ( spi_slave_inst/deserializer_inst/U37 Z )
+   ( spi_slave_inst/deserializer_inst/U81 IN1 )
+   ( spi_slave_inst/deserializer_inst/U75 IN1 )
+   ( spi_slave_inst/deserializer_inst/U66 IN2 )
+   ( spi_slave_inst/deserializer_inst/U64 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n26
+   ( spi_slave_inst/deserializer_inst/U38 Z )
+   ( spi_slave_inst/deserializer_inst/U68 INP )
+   ( spi_slave_inst/deserializer_inst/U36 INP )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n27
+   ( spi_slave_inst/deserializer_inst/U39 Z )
+   ( spi_slave_inst/deserializer_inst/U32 IN2 )
+   ( spi_slave_inst/deserializer_inst/U30 IN2 )
+   ( spi_slave_inst/deserializer_inst/U28 IN2 )
+   ( spi_slave_inst/deserializer_inst/U26 IN2 )
+   ( spi_slave_inst/deserializer_inst/U24 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n28
+   ( spi_slave_inst/deserializer_inst/U40 Z )
+   ( spi_slave_inst/deserializer_inst/U35 IN2 )
+   ( spi_slave_inst/deserializer_inst/U31 IN2 )
+   ( spi_slave_inst/deserializer_inst/U29 IN2 )
+   ( spi_slave_inst/deserializer_inst/U27 IN2 )
+   ( spi_slave_inst/deserializer_inst/U25 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n29
+   ( spi_slave_inst/deserializer_inst/U43 Z )
+   ( spi_slave_inst/deserializer_inst/enable_write_data_reg RSTB )
+   ( spi_slave_inst/deserializer_inst/enable_read_data_reg RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n31
+   ( spi_slave_inst/deserializer_inst/U44 Z )
+   ( spi_slave_inst/deserializer_inst/enable_hold_address_reg RSTB )
+   ( spi_slave_inst/deserializer_inst/enable_read_address_reg RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n33
+   ( spi_slave_inst/deserializer_inst/U45 Z )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[1\] RSTB )
+   ( spi_slave_inst/deserializer_inst/Done_reg RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n72
+   ( spi_slave_inst/deserializer_inst/U46 Z )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[2\] RSTB )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[9\] RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n73
+   ( spi_slave_inst/deserializer_inst/U47 Z )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[8\] RSTB )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[7\] RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n74
+   ( spi_slave_inst/deserializer_inst/U48 Z )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[6\] RSTB )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[5\] RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n75
+   ( spi_slave_inst/deserializer_inst/U49 Z )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[4\] RSTB )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[3\] RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n76
+   ( spi_slave_inst/deserializer_inst/U50 Z )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[2\] RSTB )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[1\] RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n77
+   ( spi_slave_inst/deserializer_inst/U51 Z )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[0\] RSTB )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[3\] RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n78
+   ( spi_slave_inst/deserializer_inst/U52 Z )
+   ( spi_slave_inst/deserializer_inst/enable_Idle_reg SETB )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[0\] RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n79
+   ( spi_slave_inst/deserializer_inst/U84 Z )
+   ( spi_slave_inst/deserializer_inst/U52 INP )
+   ( spi_slave_inst/deserializer_inst/U51 INP )
+   ( spi_slave_inst/deserializer_inst/U50 INP )
+   ( spi_slave_inst/deserializer_inst/U49 INP )
+   ( spi_slave_inst/deserializer_inst/U48 INP )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n80
+   ( spi_slave_inst/deserializer_inst/U85 Z )
+   ( spi_slave_inst/deserializer_inst/U47 INP )
+   ( spi_slave_inst/deserializer_inst/U46 INP )
+   ( spi_slave_inst/deserializer_inst/U45 INP )
+   ( spi_slave_inst/deserializer_inst/U44 INP )
+   ( spi_slave_inst/deserializer_inst/U43 INP )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n81
+   ( spi_slave_inst/deserializer_inst/U77 ZN )
+   ( spi_slave_inst/deserializer_inst/U65 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n82
+   ( spi_slave_inst/deserializer_inst/U69 ZN )
+   ( spi_slave_inst/deserializer_inst/U42 IN2 )
+   ( spi_slave_inst/deserializer_inst/U62 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n83
+   ( spi_slave_inst/deserializer_inst/U53 ZN )
+   ( spi_slave_inst/deserializer_inst/U74 IN2 )
+   ( spi_slave_inst/deserializer_inst/U73 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n84
+   ( spi_slave_inst/deserializer_inst/U59 ZN )
+   ( spi_slave_inst/deserializer_inst/U81 IN2 )
+   ( spi_slave_inst/deserializer_inst/U76 IN2 )
+   ( spi_slave_inst/deserializer_inst/U42 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n85
+   ( spi_slave_inst/deserializer_inst/U41 ZN )
+   ( spi_slave_inst/deserializer_inst/U75 IN2 )
+   ( spi_slave_inst/deserializer_inst/U66 IN1 )
+   ( spi_slave_inst/deserializer_inst/U60 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n86
+   ( spi_slave_inst/deserializer_inst/U68 ZN )
+   ( spi_slave_inst/deserializer_inst/U35 IN4 )
+   ( spi_slave_inst/deserializer_inst/U32 IN4 )
+   ( spi_slave_inst/deserializer_inst/U31 IN4 )
+   ( spi_slave_inst/deserializer_inst/U30 IN4 )
+   ( spi_slave_inst/deserializer_inst/U29 IN4 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n87
+   ( spi_slave_inst/deserializer_inst/U72 ZN )
+   ( spi_slave_inst/deserializer_inst/U67 IN2 )
+   ( spi_slave_inst/deserializer_inst/U60 IN4 )
+   ( spi_slave_inst/deserializer_inst/U57 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n88
+   ( spi_slave_inst/deserializer_inst/U86 ZN )
+   ( spi_slave_inst/deserializer_inst/LOCKUP1 CLK )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n89
+   ( spi_slave_inst/deserializer_inst/U87 ZN )
+   ( spi_slave_inst/deserializer_inst/LOCKUP CLK )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n93
+   ( spi_slave_inst/deserializer_inst/enable_read_data_reg QN )
+   ( spi_slave_inst/deserializer_inst/enable_write_data_reg SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n94
+   ( spi_slave_inst/deserializer_inst/enable_read_address_reg QN )
+   ( spi_slave_inst/deserializer_inst/enable_read_data_reg SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n95
+   ( spi_slave_inst/deserializer_inst/enable_hold_address_reg QN )
+   ( spi_slave_inst/deserializer_inst/enable_read_address_reg SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n97
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[7\] QN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[8\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n98
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[6\] QN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[7\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n99
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[5\] QN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[6\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n100
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[4\] QN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[5\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n101
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[3\] QN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[4\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n102
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[2\] QN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[3\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n103
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[1\] QN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[2\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n104
+   ( spi_slave_inst/deserializer_inst/counter_reg\[0\] QN )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[1\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n105
+   ( spi_slave_inst/deserializer_inst/Done_reg QN )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[0\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n110
+   ( spi_slave_inst/deserializer_inst/U89 ZN )
+   ( spi_slave_inst/deserializer_inst/U95 INP )
+   ( spi_slave_inst/deserializer_inst/U94 INP )
+   ( spi_slave_inst/deserializer_inst/U92 INP )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n111
+   ( spi_slave_inst/deserializer_inst/U90 ZN )
+   ( spi_slave_inst/deserializer_inst/U96 INP )
+   ( spi_slave_inst/deserializer_inst/U93 INP )
+   ( spi_slave_inst/deserializer_inst/U91 INP )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n112
+   ( spi_slave_inst/deserializer_inst/U91 ZN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[5\] SE )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[4\] SE )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[2\] SE )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n113
+   ( spi_slave_inst/deserializer_inst/U92 ZN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[1\] SE )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[0\] SE )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[0\] SE )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n114
+   ( spi_slave_inst/deserializer_inst/U88 Z )
+   ( spi_slave_inst/deserializer_inst/U90 INP )
+   ( spi_slave_inst/deserializer_inst/U89 INP )
+   ( spi_slave_inst/deserializer_inst/enable_Idle_reg SE )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[9\] SE )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n115
+   ( spi_slave_inst/deserializer_inst/U93 ZN )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[8\] SE )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[6\] SE )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[3\] SE )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n116
+   ( spi_slave_inst/deserializer_inst/U94 ZN )
+   ( spi_slave_inst/deserializer_inst/enable_write_data_reg SE )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[2\] SE )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[3\] SE )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n117
+   ( spi_slave_inst/deserializer_inst/U95 ZN )
+   ( spi_slave_inst/deserializer_inst/enable_hold_address_reg SE )
+   ( spi_slave_inst/deserializer_inst/Done_reg SE )
+   ( spi_slave_inst/deserializer_inst/data_out_reg\[7\] SE )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/n118
+   ( spi_slave_inst/deserializer_inst/U96 ZN )
+   ( spi_slave_inst/deserializer_inst/enable_read_data_reg SE )
+   ( spi_slave_inst/deserializer_inst/enable_read_address_reg SE )
+   ( spi_slave_inst/deserializer_inst/counter_reg\[1\] SE )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/counter[3]
+   ( spi_slave_inst/deserializer_inst/counter_reg\[3\] Q )
+   ( spi_slave_inst/deserializer_inst/U83 IN3 )
+   ( spi_slave_inst/deserializer_inst/U23 IN2 )
+   ( spi_slave_inst/deserializer_inst/U65 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/counter[2]
+   ( spi_slave_inst/deserializer_inst/counter_reg\[2\] Q )
+   ( spi_slave_inst/deserializer_inst/U83 IN2 )
+   ( spi_slave_inst/deserializer_inst/U65 IN4 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/counter[1]
+   ( spi_slave_inst/deserializer_inst/counter_reg\[1\] Q )
+   ( spi_slave_inst/deserializer_inst/U83 IN1 )
+   ( spi_slave_inst/deserializer_inst/U82 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/deserializer_inst/counter[0]
+   ( spi_slave_inst/deserializer_inst/counter_reg\[0\] Q )
+   ( spi_slave_inst/deserializer_inst/U82 IN2 )
+   ( spi_slave_inst/deserializer_inst/U37 INP )
+   ( spi_slave_inst/deserializer_inst/U23 IN1 )
+   ( spi_slave_inst/deserializer_inst/U58 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n8
+   ( spi_slave_inst/slave_ram_inst/U6 QN )
+   ( spi_slave_inst/slave_ram_inst/U8 IN2 )
+   ( spi_slave_inst/slave_ram_inst/U15 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n10
+   ( spi_slave_inst/slave_ram_inst/U16 QN )
+   ( spi_slave_inst/slave_ram_inst/U9 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n11
+   ( spi_slave_inst/slave_ram_inst/U7 QN )
+   ( spi_slave_inst/slave_ram_inst/U11 IN2 )
+   ( spi_slave_inst/slave_ram_inst/U16 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n12
+   ( spi_slave_inst/slave_ram_inst/U10 QN )
+   ( spi_slave_inst/slave_ram_inst/U18 IN2 )
+   ( spi_slave_inst/slave_ram_inst/U17 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n13
+   ( spi_slave_inst/slave_ram_inst/U11 QN )
+   ( spi_slave_inst/slave_ram_inst/U17 IN3 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n14
+   ( spi_slave_inst/slave_ram_inst/U20 QN )
+   ( spi_slave_inst/slave_ram_inst/U18 IN3 )
+   ( spi_slave_inst/slave_ram_inst/U17 IN4 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n15
+   ( spi_slave_inst/slave_ram_inst/U19 Q )
+   ( spi_slave_inst/slave_ram_inst/U18 IN4 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n16
+   ( spi_slave_inst/slave_ram_inst/U8 Q )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[2\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n17
+   ( spi_slave_inst/slave_ram_inst/U17 Q )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[1\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n18
+   ( spi_slave_inst/slave_ram_inst/U18 Q )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[0\] D )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n5
+   ( spi_slave_inst/slave_ram_inst/U9 QN )
+   ( spi_slave_inst/slave_ram_inst/U8 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n6
+   ( spi_slave_inst/slave_ram_inst/U14 Z )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[1\] RSTB )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[2\] RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n7
+   ( spi_slave_inst/slave_ram_inst/U21 Z )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[0\] RSTB )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n9
+   ( spi_slave_inst/slave_ram_inst/U13 ZN )
+   ( spi_slave_inst/slave_ram_inst/U16 IN4 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n19
+   ( spi_slave_inst/slave_ram_inst/U12 ZN )
+   ( spi_slave_inst/slave_ram_inst/U19 IN2 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n21
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[1\] QN )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[2\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/n22
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[0\] QN )
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[1\] SI )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/current_state[2]
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[2\] Q )
+   ( spi_slave_inst/slave_ram_inst/U10 IN2 )
+   ( spi_slave_inst/slave_ram_inst/U20 IN2 )
+   ( spi_slave_inst/slave_ram_inst/U15 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/current_state[1]
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[1\] Q )
+   ( spi_slave_inst/slave_ram_inst/U6 IN2 )
+   ( spi_slave_inst/slave_ram_inst/U20 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U17 IN1 )
+   + USE SIGNAL ;
+ - spi_slave_inst/slave_ram_inst/current_state[0]
+   ( spi_slave_inst/slave_ram_inst/current_state_reg\[0\] Q )
+   ( spi_slave_inst/slave_ram_inst/U6 IN1 )
+   ( spi_slave_inst/slave_ram_inst/U20 IN3 )
+   ( spi_slave_inst/slave_ram_inst/U18 IN1 )
+   + USE SIGNAL ;
+ - serializer_inst/N15
+   ( serializer_inst/U32 Q )
+   ( serializer_inst/U13 IN1 )
+   + USE SIGNAL ;
+ - serializer_inst/N25
+   ( serializer_inst/U19 QN )
+   ( serializer_inst/U17 IN3 )
+   ( serializer_inst/counter_reg\[0\] D )
+   + USE SIGNAL ;
+ - serializer_inst/N26
+   ( serializer_inst/U20 QN )
+   ( serializer_inst/counter_reg\[1\] D )
+   + USE SIGNAL ;
+ - serializer_inst/N27
+   ( serializer_inst/U15 QN )
+   ( serializer_inst/counter_reg\[2\] D )
+   + USE SIGNAL ;
+ - serializer_inst/N28
+   ( serializer_inst/U14 QN )
+   ( serializer_inst/counter_reg\[3\] D )
+   + USE SIGNAL ;
+ - serializer_inst/N29
+   ( serializer_inst/U13 Q )
+   ( serializer_inst/MISO_reg D )
+   + USE SIGNAL ;
+ - serializer_inst/n9
+   ( serializer_inst/counter_reg\[2\] QN )
+   ( serializer_inst/U16 IN4 )
+   ( serializer_inst/U15 IN1 )
+   ( serializer_inst/U14 IN1 )
+   ( serializer_inst/counter_reg\[3\] SI )
+   + USE SIGNAL ;
+ - serializer_inst/n10
+   ( serializer_inst/counter_reg\[1\] QN )
+   ( serializer_inst/U31 IN2 )
+   ( serializer_inst/U28 IN1 )
+   ( serializer_inst/U22 INP )
+   ( serializer_inst/U17 IN1 )
+   ( serializer_inst/U14 IN2 )
+   + USE SIGNAL ;
+ - serializer_inst/n11
+   ( serializer_inst/counter_reg\[0\] QN )
+   ( serializer_inst/U30 IN2 )
+   ( serializer_inst/U29 IN2 )
+   ( serializer_inst/U8 INP )
+   + USE SIGNAL ;
+ - serializer_inst/n13
+   ( serializer_inst/U11 QN )
+   ( serializer_inst/U10 INP )
+   ( serializer_inst/U17 IN2 )
+   ( serializer_inst/U16 IN1 )
+   ( serializer_inst/U13 IN2 )
+   + USE SIGNAL ;
+ - serializer_inst/n14
+   ( serializer_inst/U17 QN )
+   ( serializer_inst/U15 IN2 )
+   + USE SIGNAL ;
+ - serializer_inst/n15
+   ( serializer_inst/U16 QN )
+   ( serializer_inst/U15 IN3 )
+   + USE SIGNAL ;
+ - serializer_inst/n16
+   ( serializer_inst/U18 Q )
+   ( serializer_inst/U20 IN1 )
+   + USE SIGNAL ;
+ - serializer_inst/n1
+   ( serializer_inst/U8 ZN )
+   ( serializer_inst/U30 IN4 )
+   ( serializer_inst/U29 IN4 )
+   ( serializer_inst/U27 IN4 )
+   ( serializer_inst/U26 IN4 )
+   ( serializer_inst/U9 INP )
+   + USE SIGNAL ;
+ - serializer_inst/n2
+   ( serializer_inst/U9 ZN )
+   ( serializer_inst/U27 IN2 )
+   ( serializer_inst/U26 IN2 )
+   ( serializer_inst/U14 IN3 )
+   + USE SIGNAL ;
+ - serializer_inst/n8
+   ( serializer_inst/U23 Z )
+   ( serializer_inst/counter_reg\[1\] RSTB )
+   ( serializer_inst/MISO_reg RSTB )
+   + USE SIGNAL ;
+ - serializer_inst/n12
+   ( serializer_inst/U24 Z )
+   ( serializer_inst/counter_reg\[3\] RSTB )
+   ( serializer_inst/counter_reg\[2\] RSTB )
+   + USE SIGNAL ;
+ - serializer_inst/n17
+   ( serializer_inst/U25 Z )
+   ( serializer_inst/counter_reg\[0\] RSTB )
+   + USE SIGNAL ;
+ - serializer_inst/n18
+   ( serializer_inst/U27 Q )
+   ( serializer_inst/U28 IN3 )
+   + USE SIGNAL ;
+ - serializer_inst/n19
+   ( serializer_inst/U26 Q )
+   ( serializer_inst/U28 IN2 )
+   + USE SIGNAL ;
+ - serializer_inst/n20
+   ( serializer_inst/U30 Q )
+   ( serializer_inst/U31 IN3 )
+   + USE SIGNAL ;
+ - serializer_inst/n21
+   ( serializer_inst/U29 Q )
+   ( serializer_inst/U31 IN1 )
+   + USE SIGNAL ;
+ - serializer_inst/n22
+   ( serializer_inst/U31 Q )
+   ( serializer_inst/U32 IN3 )
+   + USE SIGNAL ;
+ - serializer_inst/n23
+   ( serializer_inst/U28 Q )
+   ( serializer_inst/U32 IN2 )
+   + USE SIGNAL ;
+ - serializer_inst/n24
+   ( serializer_inst/U22 ZN )
+   ( serializer_inst/U31 IN4 )
+   ( serializer_inst/U28 IN4 )
+   + USE SIGNAL ;
+ - serializer_inst/n25
+   ( serializer_inst/U21 ZN )
+   ( serializer_inst/U32 IN1 )
+   + USE SIGNAL ;
+ - serializer_inst/n26
+   ( serializer_inst/counter_reg\[2\] Q )
+   ( serializer_inst/U32 IN4 )
+   ( serializer_inst/U21 INP )
+   + USE SIGNAL ;
+ - serializer_inst/n27
+   ( serializer_inst/U10 ZN )
+   ( serializer_inst/U20 IN2 )
+   ( serializer_inst/U19 IN1 )
+   ( serializer_inst/U14 IN4 )
+   + USE SIGNAL ;
+ - serializer_inst/n28
+   ( serializer_inst/U12 ZN )
+   ( serializer_inst/U11 IN1 )
+   + USE SIGNAL ;
+ - serializer_inst/n29
+   ( serializer_inst/U33 ZN )
+   ( serializer_inst/LOCKUP CLK )
+   + USE SIGNAL ;
+ - serializer_inst/n35
+   ( serializer_inst/U34 ZN )
+   ( serializer_inst/U35 INP )
+   + USE SIGNAL ;
+ - serializer_inst/n36
+   ( serializer_inst/U35 ZN )
+   ( serializer_inst/counter_reg\[3\] SE )
+   ( serializer_inst/counter_reg\[2\] SE )
+   ( serializer_inst/counter_reg\[0\] SE )
+   + USE SIGNAL ;
+ - serializer_inst/counter[3]
+   ( serializer_inst/counter_reg\[3\] Q )
+   ( serializer_inst/U11 IN2 )
+   + USE SIGNAL ;
+ - serializer_inst/counter[1]
+   ( serializer_inst/counter_reg\[1\] Q )
+   ( serializer_inst/U18 IN2 )
+   ( serializer_inst/U16 IN3 )
+   ( serializer_inst/counter_reg\[2\] SI )
+   + USE SIGNAL ;
+ - serializer_inst/counter[0]
+   ( serializer_inst/counter_reg\[0\] Q )
+   ( serializer_inst/U19 IN2 )
+   ( serializer_inst/U18 IN1 )
+   ( serializer_inst/U16 IN2 )
+   ( serializer_inst/counter_reg\[1\] SI )
+   + USE SIGNAL ;
+END NETS
+END DESIGN

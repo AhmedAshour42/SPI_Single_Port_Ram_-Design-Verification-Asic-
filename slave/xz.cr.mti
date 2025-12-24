@@ -1,0 +1,124 @@
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/top.sv {1 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/top.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling package top_sv_unit
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package packages
+-- Compiling interface slave_interface
+-- Compiling module top
+
+Top level modules:
+	top
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/driver.sv {0 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/driver.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+** Error: (vlog-13069) /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/driver.sv(1): near "uvm_driver": syntax error, unexpected IDENTIFIER.
+** Error: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/driver.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper.v {1 {vlog -work work -vopt -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling module golden_wrapper
+
+Top level modules:
+	golden_wrapper
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/packages.sv {1 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/packages.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling package packages
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/packages.sv(3): Using implicit +incdir+/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequense_item.sv {0 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequense_item.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+** Error: (vlog-13069) /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequense_item.sv(1): near "uvm_sequence_item": syntax error, unexpected IDENTIFIER.
+** Error: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequense_item.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/slave_ram.v {1 {vlog -work work -vopt -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/slave_ram.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling module slave_ram
+
+Top level modules:
+	slave_ram
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_DEserializer.sv {1 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_DEserializer.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling module tb_DEserializer
+
+Top level modules:
+	tb_DEserializer
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/DEserializer.v {1 {vlog -work work -vopt -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/DEserializer.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling module DEserializer
+
+Top level modules:
+	DEserializer
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/interface.sv {1 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/interface.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling interface slave_interface
+
+Top level modules:
+	--none--
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequence.sv {0 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequence.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+** Error: (vlog-13069) /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequence.sv(1): near "uvm_sequence": syntax error, unexpected IDENTIFIER.
+** Error: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequence.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_spi_slave_wrapper.sv {1 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_spi_slave_wrapper.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling module tb_spi_slave_wrapper
+
+Top level modules:
+	tb_spi_slave_wrapper
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/spi_slave_wrapper.v {1 {vlog -work work -vopt -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/spi_slave_wrapper.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling module spi_slave_wrapper
+
+Top level modules:
+	spi_slave_wrapper
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequencer.sv {0 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequencer.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+** Error: (vlog-13069) /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequencer.sv(1): near "uvm_sequencer": syntax error, unexpected IDENTIFIER.
+** Error: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/sequencer.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper_tb.sv {1 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper_tb.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling module tb_golden_wrapper_simple
+
+Top level modules:
+	tb_golden_wrapper_simple
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/agent.sv {0 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/agent.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+** Error: (vlog-13069) /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/agent.sv(1): near "uvm_agent": syntax error, unexpected IDENTIFIER.
+** Error: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/agent.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/serializer.v {1 {vlog -work work -vopt -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/serializer.v
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+-- Compiling module serializer
+
+Top level modules:
+	serializer
+
+} {} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/test.sv {0 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/test.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+** Error: (vlog-13069) /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/test.sv(1): near "uvm_test": syntax error, unexpected IDENTIFIER.
+** Error: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/test.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/monitor.sv {0 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/monitor.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+** Error: (vlog-13069) /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/monitor.sv(1): near "uvm_monitor": syntax error, unexpected IDENTIFIER.
+** Error: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/monitor.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}} /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/env.sv {0 {vlog -work work -vopt -sv -stats=none /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/env.sv
+QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 17 2018
+** Error: (vlog-13069) /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/env.sv(1): near "uvm_env": syntax error, unexpected IDENTIFIER.
+** Error: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/env.sv(1): Error in class extension specification.
+
+} {3.0 5.0} {}}

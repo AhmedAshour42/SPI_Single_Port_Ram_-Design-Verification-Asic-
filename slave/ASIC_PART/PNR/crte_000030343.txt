@@ -1,0 +1,287 @@
+CRTE_SNAPSHOT_START
+
+SECTION_CRTE_VERSION
+3.0
+
+SECTION_PID
+30343
+
+SECTION_POLLING_INTERVAL
+5
+
+SECTION_DATE_TIME
+Sat Dec 13 20:23:24 CST 2025 (1765628604)
+
+SECTION_OS_VERSION
+osname: Linux
+hostname: IC_EDA
+arch: x86_64
+release_version: 3.10.0-1160.6.1.el7.x86_64
+
+SECTION_IPC_INFO
+
+------ Message Queues --------
+key        msqid      owner      perms      used-bytes   messages    
+
+------ Shared Memory Segments --------
+key        shmid      owner      perms      bytes      nattch     status      
+0x00000000 950272     ICer       777        6881280    1          dest         
+0x00000000 131073     ICer       600        524288     1          dest         
+0x00000000 196610     ICer       777        6389760    1          dest         
+0x00000000 65539      ICer       600        524288     1          dest         
+0x00000000 1245188    ICer       777        1310720    1          dest         
+0x00000000 950277     ICer       777        6881280    1          dest         
+0x00000000 11         ICer       777        6881280    1          dest         
+0x00000000 1179660    ICer       777        6389760    1          dest         
+0x00000000 17         ICer       600        524288     1          dest         
+0x00000000 21         ICer       600        524288     1        SECTION_ULIMIT
+core file size          (blocks, -c) 0
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 39245
+max locked memory       (kbytes, -l) 64
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 4096
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) 8192
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 4096
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+
+SECTION_SYSCONF
+_SC_THREAD_SAFE_FUNCTIONS= 200809
+_SC_CLK_TCK= 100
+_SC_OPEN_MAX= 4096
+_SC_PAGE_SIZE= 4096
+_SC_ARG_MAX= 2097152
+_SC_CHILD_MAX= 4096
+_SC_LINE_MAX= 2048
+
+SECTION_FULL_COMMAND
+/home/synopsys/icc2/O-2018.06-SP1/linux64/nwtn/bin/icc2_exec -root_path /home/synopsys/icc2/O-2018.06-SP1
+
+SECTION_CPUINFO
+total_core: 8
+
+model_name:  Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon nopl xtopology tsc_reliable nonstop_tsc eagerfpu pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt xsaveopt xsavec arat md_clear spec_ctrl intel_stibp flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 2711
+core_per_socket: 0
+stepping: 3
+cache_size_kb: 8192
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon nopl xtopology tsc_reliable nonstop_tsc eagerfpu pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt xsaveopt xsavec arat md_clear spec_ctrl intel_stibp flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 2711
+core_per_socket: 0
+stepping: 3
+cache_size_kb: 8192
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon nopl xtopology tsc_reliable nonstop_tsc eagerfpu pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt xsaveopt xsavec arat md_clear spec_ctrl intel_stibp flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 2711
+core_per_socket: 0
+stepping: 3
+cache_size_kb: 8192
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon nopl xtopology tsc_reliable nonstop_tsc eagerfpu pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt xsaveopt xsavec arat md_clear spec_ctrl intel_stibp flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 2711
+core_per_socket: 0
+stepping: 3
+cache_size_kb: 8192
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon nopl xtopology tsc_reliable nonstop_tsc eagerfpu pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt xsaveopt xsavec arat md_clear spec_ctrl intel_stibp flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 2711
+core_per_socket: 0
+stepping: 3
+cache_size_kb: 8192
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon nopl xtopology tsc_reliable nonstop_tsc eagerfpu pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt xsaveopt xsavec arat md_clear spec_ctrl intel_stibp flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 2711
+core_per_socket: 0
+stepping: 3
+cache_size_kb: 8192
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon nopl xtopology tsc_reliable nonstop_tsc eagerfpu pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt xsaveopt xsavec arat md_clear spec_ctrl intel_stibp flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 2711
+core_per_socket: 0
+stepping: 3
+cache_size_kb: 8192
+ht: 0
+
+model_name:  Intel(R) Core(TM) i7-6820HQ CPU @ 2.70GHz
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon nopl xtopology tsc_reliable nonstop_tsc eagerfpu pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid rdseed adx smap clflushopt xsaveopt xsavec arat md_clear spec_ctrl intel_stibp flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 2711
+core_per_socket: 0
+stepping: 3
+cache_size_kb: 8192
+ht: 0
+
+SECTION_OS_RELEASE_VERSION
+CentOS Linux release 7.9.2009 (Core)
+
+
+SECTION_SYS/VM
+/proc/sys/vm/admin_reserve_kbytes:8192
+/proc/sys/vm/block_dump:0
+/proc/sys/vm/dirty_background_bytes:0
+/proc/sys/vm/dirty_background_ratio:10
+/proc/sys/vm/dirty_bytes:0
+/proc/sys/vm/dirty_expire_centisecs:3000
+/proc/sys/vm/dirty_ratio:30
+/proc/sys/vm/dirty_writeback_centisecs:500
+/proc/sys/vm/drop_caches:0
+/proc/sys/vm/extfrag_threshold:500
+/proc/sys/vm/hugepages_treat_as_movable:0
+/proc/sys/vm/hugetlb_shm_group:0
+/proc/sys/vm/laptop_mode:0
+/proc/sys/vm/legacy_va_layout:0
+/proc/sys/vm/lowmem_reserve_ratio:256	256	32
+/proc/sys/vm/max_map_count:65530
+/proc/sys/vm/memory_failure_early_kill:0
+/proc/sys/vm/memory_failure_recovery:1
+/proc/sys/vm/min_free_kbytes:67584
+/proc/sys/vm/min_slab_ratio:5
+/proc/sys/vm/min_unmapped_ratio:1
+/proc/sys/vm/mmap_min_addr:4096
+/proc/sys/vm/nr_hugepages:0
+/proc/sys/vm/nr_hugepages_mempolicy:0
+/proc/sys/vm/nr_overcommit_hugepages:0
+/proc/sys/vm/nr_pdflush_threads:0
+/proc/sys/vm/numa_zonelist_order:default
+/proc/sys/vm/oom_dump_tasks:1
+/proc/sys/vm/oom_kill_allocating_task:0
+/proc/sys/vm/overcommit_kbytes:0
+/proc/sys/vm/overcommit_memory:0
+/proc/sys/vm/overcommit_ratio:50
+/proc/sys/vm/page-cluster:3
+/proc/sys/vm/panic_on_oom:0
+/proc/sys/vm/percpu_pagelist_fraction:0
+/proc/sys/vm/stat_interval:1
+/proc/sys/vm/swappiness:30
+/proc/sys/vm/user_reserve_kbytes:131072
+/proc/sys/vm/vfs_cache_pressure:100
+/proc/sys/vm/zone_reclaim_mode:0
+
+
+SECTION_SWAP
+swap_partition: /dev/dm-1
+size_gb: 9
+
+CRTE_SNAPSHOT_END
+
+CRTE_PERIODIC_START 1 1765628604569
+
+SECTION_MPSTAT
+total_core: 8
+
+CPU     %user   %kernel %wait   %idle   
+all   0.743772 0.771384 0.017451 98.467392
+0     0.710833 0.708464 0.011038 98.569664
+1     0.711984 0.740103 0.031777 98.516136
+2     0.741640 0.766874 0.013473 98.478012
+3     0.813089 0.892544 0.013867 98.280502
+4     0.767870 0.788905 0.024872 98.418358
+5     0.775161 0.828731 0.013070 98.383041
+6     0.663383 0.661935 0.016488 98.658195
+7     0.766568 0.784122 0.014931 98.434380
+
+SECTION_PID_STATUS
+name: icc2_exec
+state: 3
+vmsize: 1299788
+vmrss: 330976
+vmdata: 296704
+vmstk: 136
+vmexe: 477876
+vmlib: 294144
+threads: 4
+
+SECTION_PROCESS_CPU_UTIL
+pid: 30343
+cpu_total_time: 28618041
+cpu_used_time: 1739
+cpu_p: 
+
+SECTION_SYSTEM_CPU_UTIL
+sys_cpu_p: 
+
+SECTION_MEMINFO
+memtotal: 10081072
+memfree: 483904
+cached: 835148
+swapcached: 189208
+active: 7151740
+swaptotal: 10481660
+swapfree: 10115580
+
+SECTION_SMAPS
+shared_kb: 115356
+private_kb: 215652
+
+SECTION_DF
+Filesystem  Size  Used Avail Use%
+filesystem        19G  6G  13G    35
+
+Filesystem    Inodes   IUsed   IFree   IUse%
+filesystem          10485760  192306 10293454   4294962044
+
+SECTION_CWD
+Filesystem  Size  Used Avail Use%
+filesystem        168G  117G  50G    70
+
+Filesystem    Inodes   IUsed   IFree   IUse%
+filesystem          88604672  976367 87628305   4294967219
+
+SECTION_SWAP_RATE
+blk_read: 19648
+blk_wrtn: 1037568
+swap_in_rate: 
+swap_out_rate: 
+swap_in_rate: 
+swap_out_rate: 
+
+SECTION_FD_SIZE
+files: 15
+total_size: 4469667
+
+SECTION_NET_INTERFACE
+total_eth_avbl: 3
+
+name net_rx_err net_rx_drp net_tx_err net_tx_drp 
+    lo:         0        0        0        0
+virbr0-nic:               0        0        0        0
+virbr0:               0        0        0        0
+
+SECTION_NFSSTAT
+Error: Could not collect the data.
+
+SECTION_THREAD_CPU_UTIL
+30343 : 30343 (icc2_exec) D 1 30331 30280 0 -1 4202496 85171 2951 160 3 810 874 0 6 20 0 4 0 3819675 1330982912 82744 18446744073709551615 4194304 493535827 140736402831536 140736402811944 177134240 0 0 2101248 1217971967 18446744071712802771 0 0 17 3 0 0 258 0 0 495636592 511452768 610381824 140736402839420 140736402839526 140736402839526 140736402845627 0
+30348 : 30348 (icc2_exec) S 1 30331 30280 0 -1 1077944384 2 2951 0 3 0 0 0 6 20 0 4 0 3820160 1330982912 82744 18446744073709551615 4194304 493535827 140736402831536 139746235692704 139746516523571 0 2147221247 2101248 1217971967 18446744071713472373 0 0 -1 1 0 0 0 0 0 495636592 511452768 610381824 140736402839420 140736402839526 140736402839526 140736402845627 0
+30359 : 30359 (QXcbEventReader) R 1 30331 30280 0 -1 4202560 344 2951 4 3 0 32 0 6 20 0 4 0 3820990 1330982912 82744 18446744073709551615 4194304 493535827 140736402831536 139746201258688 139746721306461 0 24576 2101248 1217971967 0 0 0 -1 1 0 0 170 0 0 495636592 511452768 610381824 140736402839420 140736402839526 140736402839526 140736402845627 0
+30369 : 30369 (QFileInfoGather) S 1 30331 30280 0 -1 1077944384 3 2951 0 3 0 0 0 6 20 0 4 0 3821885 1330982912 82744 18446744073709551615 4194304 493535827 140736402831536 139746154669536 139746721294901 0 8192 2101248 1217971967 18446744071712088646 0 0 -1 5 0 0 0 0 0 495636592 511452768 610381824 140736402839420 140736402839526 140736402839526 140736402845627 0
+
+CRTE_PERIODIC_END 1 1765628604569

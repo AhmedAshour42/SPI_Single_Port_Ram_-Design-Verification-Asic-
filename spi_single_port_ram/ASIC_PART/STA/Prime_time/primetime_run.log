@@ -1,0 +1,137 @@
+Error: Library Compiler executable path is not set. (PT-063)
+
+                                 PrimeTime (R)
+
+               Version O-2018.06-SP1 for linux64 - Jul 19, 2018 
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+# ============================================================================
+# PrimeTime STA Script
+# File      : primetime.tcl
+# Design    : spi_slave_spR
+# Tool      : Synopsys PrimeTime
+# ============================================================================
+##############################################
+# 1. Paths & Design Setup
+##############################################
+set STD_CELLS_DIR "/home/ICer/Downloads/Lib/synopsys/models"
+/home/ICer/Downloads/Lib/synopsys/models
+set RTL_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs
+set REPORT_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/Prime_time/reports"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/Prime_time/reports
+set OUT_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs
+set TOP_DESIGN "spi_slave_spR"
+spi_slave_spR
+set NETLIST_FILE "$OUT_DIR/spi_slave_spR_netlist.v"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR_netlist.v
+set SDC_FILE      "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/SDC.tcl"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/SDC.tcl
+set SVF_FILE "$OUT_DIR/spi_slave_spR.svf"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR.svf
+file mkdir $REPORT_DIR
+file mkdir $OUT_DIR
+##############################################
+# 2. Technology Libraries
+##############################################
+set LIB_TYP     "${STD_CELLS_DIR}/saed90nm_typ.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db
+set LIB_MIN     "${STD_CELLS_DIR}/saed90nm_min.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db
+set LIB_MAX     "${STD_CELLS_DIR}/saed90nm_max.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+set target_library [list $LIB_TYP $LIB_MIN $LIB_MAX]
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+set link_library   [concat * $target_library]
+* /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+##############################################
+# 3. Read Netlist
+##############################################
+read_verilog $NETLIST_FILE
+1
+current_design $TOP_DESIGN
+Information: current_design won't return any data before link (DES-071)
+link
+Loading verilog file '/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR_netlist.v'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+Linking design spi_slave_spR...
+Information: Removing 6 unneeded designs..... (LNK-034)
+Information: 194 (86.61%) library cells are unused in library saed90nm_typ..... (LNK-045)
+Information: 224 (100.00%) library cells are unused in library saed90nm_min..... (LNK-045)
+Information: 224 (100.00%) library cells are unused in library saed90nm_max..... (LNK-045)
+Information: total 642 library cells are unused (LNK-046)
+Design 'spi_slave_spR' was successfully linked.
+Information: There are 10891 leaf cells, ports, hiers and 10993 nets in the design (LNK-047)
+1
+puts "INFO: Netlist loaded and design linked successfully."
+INFO: Netlist loaded and design linked successfully.
+##############################################
+# 4. Read Timing Constraints
+##############################################
+read_sdc $SDC_FILE
+
+Reading SDC version 2.1...
+1
+1
+puts "INFO: SDC constraints loaded successfully."
+INFO: SDC constraints loaded successfully.
+##############################################
+# 5. PrimeTime Sanity Checks
+##############################################
+# Timing graph check
+check_timing > "$REPORT_DIR/pt_check_timing.rpt"
+# Design hierarchy
+report_design > "$REPORT_DIR/pt_design.rpt"
+# Clock info
+report_clocks > "$REPORT_DIR/pt_clocks.rpt"
+# Input / Output timing
+set inputs [get_ports -filter "direction == in"]
+{"rst_n", "SS_n", "MOSI", "clk"}
+report_timing -from $inputs -max_paths 5 > "$REPORT_DIR/pt_inputs.rpt"
+set outputs [get_ports -filter "direction == out"]
+{"MISO"}
+report_timing -to $outputs -max_paths 5 > "$REPORT_DIR/pt_outputs.rpt"
+# Constraints report
+report_constraints > "$REPORT_DIR/pt_constraints.rpt"
+##############################################
+# 6. Timing Reports
+##############################################
+# Max delay (setup)
+report_timing -delay max -max_paths 20 > "$REPORT_DIR/pt_setup.rpt"
+# Min delay (hold)
+report_timing -delay min -max_paths 20 > "$REPORT_DIR/pt_hold.rpt"
+# Violated paths (setup)
+report_timing -delay max -slack_lesser_than 0 -max_paths 20 > "$REPORT_DIR/pt_violated_setup.rpt"
+# Violated paths (hold)
+report_timing -delay min -slack_lesser_than 0 -max_paths 20 > "$REPORT_DIR/pt_violated_hold.rpt"
+##############################################
+# 7. Save Outputs
+##############################################
+##############################################
+# 7. Save Outputs
+##############################################
+# Save SDC (for next stage)
+write_sdc -version 2.1 "$OUT_DIR/spi_slave_spR_pt.sdc"
+Information: SDC supports a subset of the constraints supported by PrimeTime. Some constraints cannot be preserved by the write_sdc command. (WSCR-002)
+1
+##############################################
+# 8. Launch GUI
+##############################################
+gui_start
+pt_shell> 
+Received Signal 1 from: PID=64704 (UID=1000)
+
+
+Process terminated by hangup.
+
+
+Timing updates: 1 (1 implicit, 0 explicit) (0 incremental, 1 full, 0 logical)
+Noise updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full)
+Assertion failed: "!_enabled", at PtSchematicService.cxx:25

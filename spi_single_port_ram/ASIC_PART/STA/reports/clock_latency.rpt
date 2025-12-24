@@ -1,0 +1,21 @@
+ 
+****************************************
+Report : clock timing
+        -type latency
+        -launch
+        -nworst 1
+        -setup
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Sun Dec 21 18:14:13 2025
+****************************************
+
+  Clock: clk
+                                               --- Latency ---
+  Clock Pin                    Trans     Source    Network   Total
+----------------------------------------------------------------------------
+  golden_inst/serializer_inst/MISO_reg/CLK
+                               0.10      1.00      0.00      1.00      wr-+
+----------------------------------------------------------------------------
+
+1

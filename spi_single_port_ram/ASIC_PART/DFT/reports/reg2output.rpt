@@ -1,0 +1,52 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:09 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: TYPICAL   Library: saed90nm_typ
+Wire Load Model Mode: enclosed
+
+  Startpoint: golden_inst/serializer_inst/MISO_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: MISO (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  golden_inst/serializer_inst/MISO_reg/CLK (SDFFARX1)     0.00 #     1.00 r
+  golden_inst/serializer_inst/MISO_reg/Q (SDFFARX1) <-
+                                                          0.21       1.21 f
+  golden_inst/serializer_inst/MISO (serializer_test_1)
+                                                          0.00       1.21 f
+  golden_inst/MISO (golden_wrapper_test_1)                0.00       1.21 f
+  MISO (out)                                              0.26       1.47 f
+  data arrival time                                                  1.47
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                 -1.47
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.38
+
+
+1

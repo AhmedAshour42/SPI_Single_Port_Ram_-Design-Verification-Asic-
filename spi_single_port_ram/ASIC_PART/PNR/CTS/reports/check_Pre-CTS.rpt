@@ -1,0 +1,45 @@
+****************************************
+ Report : check_design 
+ Options: { pre_clock_tree_stage }
+ Design : spi_slave_spR
+ Version: O-2018.06-SP1
+ Date   : Thu Dec 25 06:32:51 2025
+****************************************
+
+Running mega-check 'pre_clock_tree_stage': 
+    Running atomic-check 'design_mismatch'
+    Running atomic-check 'scan_chain'
+    Running atomic-check 'mv_design'
+    Running atomic-check 'legality'
+    Running atomic-check 'design_extraction'
+    Running atomic-check 'timing'
+    Running atomic-check 'clock_trees'
+    Running atomic-check 'hier_pre_clock_tree'
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  CTS-905      Warn   1          Clock %clock(%mode) with no sinks.
+  TCK-001      Warn   4626       The reported endpoint '%endpoint' is unconstrained. Reason: '%re...
+  TCK-012      Warn   211        The input port '%port' has no clock_relative delay specified. Mo...
+  ----------------------------------------------------------------------------------------------------
+  Total 4838 EMS messages : 0 errors, 4838 warnings, 0 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  CTS-101             1          %s will work on the following scenarios.
+  CTS-107             1          %s will work on all clocks in active scenarios, including %d mas...
+  LNK-064             4          In library %s, no block views exist for block %s.
+  PDC-003             2          Routing direction of metal layer %s is neither "horizontal" nor ...
+  PVT-032             1          Corner %s: no PVT mismatches.
+  ----------------------------------------------------------------------------------------------------
+  Total 9 non-EMS messages : 0 errors, 6 warnings, 3 info.
+  ----------------------------------------------------------------------------------------------------
+
+Information: EMS database is saved to file 'check_design.ems'.
+Information: Non-EMS messages are saved into file 'check_design2025Dec25063251.log'.
+1

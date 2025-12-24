@@ -1,0 +1,47 @@
+Information: Choosing a test methodology will restrict the optimization of sequential cells. (UIO-12)
+
+Information: There are 1 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+
+Warning: Operating condition TYPICAL set on design spi_slave_spR has different process,
+voltage and temperatures parameters than the parameters at which target library 
+saed90nm_min is characterized. Delays may be inaccurate as a result. (OPT-998)
+
+  Beginning Pass 1 Mapping  (Incremental)
+  ------------------------
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+
+  Beginning Mapping Optimizations  (Medium effort)  (Incremental)
+  -------------------------------
+
+  Beginning Incremental Implementation Selection
+  ----------------------------------------------
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:02  167799.4      0.00       0.0    3116.1                          
+Warning: The nextstate or clock_on object of the test_cell definition of the library cell 'SDFFSSRX2' has scan pins. (OPT-1209)
+Warning: The nextstate or clock_on object of the test_cell definition of the library cell 'SDFFSSRX1' has scan pins. (OPT-1209)
+    0:00:03  181903.6      0.00       0.0       0.0                          
+    0:00:04  181903.6      0.00       0.0       0.0                          
+    0:00:04  181903.6      0.00       0.0       0.0                          
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Warning: Design 'spi_slave_spR' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+     Net 'golden_inst/spi_slave_inst/slave_ram_inst/clk': 2313 load(s), 1 driver(s)
+1

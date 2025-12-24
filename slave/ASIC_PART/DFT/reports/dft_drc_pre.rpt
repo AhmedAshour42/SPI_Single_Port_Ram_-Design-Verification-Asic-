@@ -1,0 +1,62 @@
+In mode: all_dft...
+  Pre-DFT DRC enabled
+Information: There are 28 clock pins driven by multiple clocks, and some of them are driven by up-to 2 clocks. (TIM-099)
+
+Information: Starting test design rule checking. (TEST-222)
+  Loading test protocol
+  ...basic checks...
+  ...basic sequential cell checks...
+  	...checking for scan equivalents...
+  ...checking vector rules...
+  ...checking pre-dft rules...
+
+-----------------------------------------------------------------
+  DRC Report
+
+  Total violations: 0
+
+-----------------------------------------------------------------
+
+
+Test Design rule checking did not find violations
+
+-----------------------------------------------------------------
+  Sequential Cell Report
+
+  0 out of 28 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITHOUT VIOLATIONS
+      *  28 cells are valid scan cells
+         serializer_inst/counter_reg[0]
+         serializer_inst/counter_reg[2]
+         serializer_inst/counter_reg[3]
+         serializer_inst/MISO_reg
+         serializer_inst/counter_reg[1]
+         spi_slave_inst/deserializer_inst/counter_reg[0]
+         spi_slave_inst/deserializer_inst/counter_reg[3]
+         spi_slave_inst/deserializer_inst/data_out_reg[0]
+         spi_slave_inst/deserializer_inst/data_out_reg[1]
+         spi_slave_inst/deserializer_inst/data_out_reg[2]
+         spi_slave_inst/deserializer_inst/data_out_reg[3]
+         spi_slave_inst/deserializer_inst/data_out_reg[4]
+         spi_slave_inst/deserializer_inst/data_out_reg[5]
+         spi_slave_inst/deserializer_inst/data_out_reg[6]
+         spi_slave_inst/deserializer_inst/data_out_reg[7]
+         spi_slave_inst/deserializer_inst/data_out_reg[8]
+         spi_slave_inst/deserializer_inst/data_out_reg[9]
+         spi_slave_inst/deserializer_inst/counter_reg[2]
+         spi_slave_inst/deserializer_inst/Done_reg
+         spi_slave_inst/deserializer_inst/counter_reg[1]
+         spi_slave_inst/deserializer_inst/enable_read_address_reg
+         spi_slave_inst/deserializer_inst/enable_hold_address_reg
+         spi_slave_inst/deserializer_inst/enable_read_data_reg
+         spi_slave_inst/deserializer_inst/enable_write_data_reg
+         spi_slave_inst/deserializer_inst/enable_Idle_reg
+         spi_slave_inst/slave_ram_inst/current_state_reg[0]
+         spi_slave_inst/slave_ram_inst/current_state_reg[2]
+         spi_slave_inst/slave_ram_inst/current_state_reg[1]
+
+Information: Test design rule checking completed. (TEST-123)
+1

@@ -1,0 +1,665 @@
+Warning: Design 'spi_slave_spR' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+  Information: Using test design rule information from previous dft_drc run.
+  Architecting Scan Chains
+
+****************************************
+Preview_dft report
+For    : 'Insert_dft' command
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:10:56 2025
+****************************************
+
+Number of chains: 211
+Scan methodology: full_scan
+Scan style: multiplexed_flip_flop
+Clock domain: no_mix
+
+
+Scan chain '1' (SI --> SO) contains 10 cells
+
+
+Scan chain '2' (test_si2 --> test_so2) contains 10 cells
+
+
+Scan chain '3' (test_si3 --> test_so3) contains 10 cells
+
+
+Scan chain '4' (test_si4 --> test_so4) contains 10 cells
+
+
+Scan chain '5' (test_si5 --> test_so5) contains 10 cells
+
+
+Scan chain '6' (test_si6 --> test_so6) contains 10 cells
+
+
+Scan chain '7' (test_si7 --> test_so7) contains 10 cells
+
+
+Scan chain '8' (test_si8 --> test_so8) contains 10 cells
+
+
+Scan chain '9' (test_si9 --> test_so9) contains 10 cells
+
+
+Scan chain '10' (test_si10 --> test_so10) contains 10 cells
+
+
+Scan chain '11' (test_si11 --> test_so11) contains 10 cells
+
+
+Scan chain '12' (test_si12 --> test_so12) contains 10 cells
+
+
+Scan chain '13' (test_si13 --> test_so13) contains 10 cells
+
+
+Scan chain '14' (test_si14 --> test_so14) contains 10 cells
+
+
+Scan chain '15' (test_si15 --> test_so15) contains 10 cells
+
+
+Scan chain '16' (test_si16 --> test_so16) contains 10 cells
+
+
+Scan chain '17' (test_si17 --> test_so17) contains 10 cells
+
+
+Scan chain '18' (test_si18 --> test_so18) contains 10 cells
+
+
+Scan chain '19' (test_si19 --> test_so19) contains 10 cells
+
+
+Scan chain '20' (test_si20 --> test_so20) contains 10 cells
+
+
+Scan chain '21' (test_si21 --> test_so21) contains 10 cells
+
+
+Scan chain '22' (test_si22 --> test_so22) contains 10 cells
+
+
+Scan chain '23' (test_si23 --> test_so23) contains 10 cells
+
+
+Scan chain '24' (test_si24 --> test_so24) contains 10 cells
+
+
+Scan chain '25' (test_si25 --> test_so25) contains 10 cells
+
+
+Scan chain '26' (test_si26 --> test_so26) contains 10 cells
+
+
+Scan chain '27' (test_si27 --> test_so27) contains 10 cells
+
+
+Scan chain '28' (test_si28 --> test_so28) contains 10 cells
+
+
+Scan chain '29' (test_si29 --> test_so29) contains 10 cells
+
+
+Scan chain '30' (test_si30 --> test_so30) contains 10 cells
+
+
+Scan chain '31' (test_si31 --> test_so31) contains 10 cells
+
+
+Scan chain '32' (test_si32 --> test_so32) contains 10 cells
+
+
+Scan chain '33' (test_si33 --> test_so33) contains 10 cells
+
+
+Scan chain '34' (test_si34 --> test_so34) contains 10 cells
+
+
+Scan chain '35' (test_si35 --> test_so35) contains 10 cells
+
+
+Scan chain '36' (test_si36 --> test_so36) contains 10 cells
+
+
+Scan chain '37' (test_si37 --> test_so37) contains 10 cells
+
+
+Scan chain '38' (test_si38 --> test_so38) contains 10 cells
+
+
+Scan chain '39' (test_si39 --> test_so39) contains 10 cells
+
+
+Scan chain '40' (test_si40 --> test_so40) contains 10 cells
+
+
+Scan chain '41' (test_si41 --> test_so41) contains 10 cells
+
+
+Scan chain '42' (test_si42 --> test_so42) contains 10 cells
+
+
+Scan chain '43' (test_si43 --> test_so43) contains 10 cells
+
+
+Scan chain '44' (test_si44 --> test_so44) contains 10 cells
+
+
+Scan chain '45' (test_si45 --> test_so45) contains 10 cells
+
+
+Scan chain '46' (test_si46 --> test_so46) contains 10 cells
+
+
+Scan chain '47' (test_si47 --> test_so47) contains 10 cells
+
+
+Scan chain '48' (test_si48 --> test_so48) contains 10 cells
+
+
+Scan chain '49' (test_si49 --> test_so49) contains 10 cells
+
+
+Scan chain '50' (test_si50 --> test_so50) contains 10 cells
+
+
+Scan chain '51' (test_si51 --> test_so51) contains 10 cells
+
+
+Scan chain '52' (test_si52 --> test_so52) contains 10 cells
+
+
+Scan chain '53' (test_si53 --> test_so53) contains 10 cells
+
+
+Scan chain '54' (test_si54 --> test_so54) contains 10 cells
+
+
+Scan chain '55' (test_si55 --> test_so55) contains 10 cells
+
+
+Scan chain '56' (test_si56 --> test_so56) contains 10 cells
+
+
+Scan chain '57' (test_si57 --> test_so57) contains 10 cells
+
+
+Scan chain '58' (test_si58 --> test_so58) contains 10 cells
+
+
+Scan chain '59' (test_si59 --> test_so59) contains 10 cells
+
+
+Scan chain '60' (test_si60 --> test_so60) contains 10 cells
+
+
+Scan chain '61' (test_si61 --> test_so61) contains 10 cells
+
+
+Scan chain '62' (test_si62 --> test_so62) contains 10 cells
+
+
+Scan chain '63' (test_si63 --> test_so63) contains 10 cells
+
+
+Scan chain '64' (test_si64 --> test_so64) contains 10 cells
+
+
+Scan chain '65' (test_si65 --> test_so65) contains 10 cells
+
+
+Scan chain '66' (test_si66 --> test_so66) contains 10 cells
+
+
+Scan chain '67' (test_si67 --> test_so67) contains 10 cells
+
+
+Scan chain '68' (test_si68 --> test_so68) contains 10 cells
+
+
+Scan chain '69' (test_si69 --> test_so69) contains 10 cells
+
+
+Scan chain '70' (test_si70 --> test_so70) contains 10 cells
+
+
+Scan chain '71' (test_si71 --> test_so71) contains 10 cells
+
+
+Scan chain '72' (test_si72 --> test_so72) contains 10 cells
+
+
+Scan chain '73' (test_si73 --> test_so73) contains 10 cells
+
+
+Scan chain '74' (test_si74 --> test_so74) contains 10 cells
+
+
+Scan chain '75' (test_si75 --> test_so75) contains 10 cells
+
+
+Scan chain '76' (test_si76 --> test_so76) contains 10 cells
+
+
+Scan chain '77' (test_si77 --> test_so77) contains 10 cells
+
+
+Scan chain '78' (test_si78 --> test_so78) contains 10 cells
+
+
+Scan chain '79' (test_si79 --> test_so79) contains 10 cells
+
+
+Scan chain '80' (test_si80 --> test_so80) contains 10 cells
+
+
+Scan chain '81' (test_si81 --> test_so81) contains 10 cells
+
+
+Scan chain '82' (test_si82 --> test_so82) contains 10 cells
+
+
+Scan chain '83' (test_si83 --> test_so83) contains 10 cells
+
+
+Scan chain '84' (test_si84 --> test_so84) contains 10 cells
+
+
+Scan chain '85' (test_si85 --> test_so85) contains 10 cells
+
+
+Scan chain '86' (test_si86 --> test_so86) contains 10 cells
+
+
+Scan chain '87' (test_si87 --> test_so87) contains 10 cells
+
+
+Scan chain '88' (test_si88 --> test_so88) contains 10 cells
+
+
+Scan chain '89' (test_si89 --> test_so89) contains 10 cells
+
+
+Scan chain '90' (test_si90 --> test_so90) contains 10 cells
+
+
+Scan chain '91' (test_si91 --> test_so91) contains 10 cells
+
+
+Scan chain '92' (test_si92 --> test_so92) contains 10 cells
+
+
+Scan chain '93' (test_si93 --> test_so93) contains 10 cells
+
+
+Scan chain '94' (test_si94 --> test_so94) contains 10 cells
+
+
+Scan chain '95' (test_si95 --> test_so95) contains 10 cells
+
+
+Scan chain '96' (test_si96 --> test_so96) contains 10 cells
+
+
+Scan chain '97' (test_si97 --> test_so97) contains 10 cells
+
+
+Scan chain '98' (test_si98 --> test_so98) contains 10 cells
+
+
+Scan chain '99' (test_si99 --> test_so99) contains 10 cells
+
+
+Scan chain '100' (test_si100 --> test_so100) contains 10 cells
+
+
+Scan chain '101' (test_si101 --> test_so101) contains 10 cells
+
+
+Scan chain '102' (test_si102 --> test_so102) contains 10 cells
+
+
+Scan chain '103' (test_si103 --> test_so103) contains 10 cells
+
+
+Scan chain '104' (test_si104 --> test_so104) contains 10 cells
+
+
+Scan chain '105' (test_si105 --> test_so105) contains 10 cells
+
+
+Scan chain '106' (test_si106 --> test_so106) contains 10 cells
+
+
+Scan chain '107' (test_si107 --> test_so107) contains 10 cells
+
+
+Scan chain '108' (test_si108 --> test_so108) contains 10 cells
+
+
+Scan chain '109' (test_si109 --> test_so109) contains 10 cells
+
+
+Scan chain '110' (test_si110 --> test_so110) contains 10 cells
+
+
+Scan chain '111' (test_si111 --> test_so111) contains 10 cells
+
+
+Scan chain '112' (test_si112 --> test_so112) contains 10 cells
+
+
+Scan chain '113' (test_si113 --> test_so113) contains 10 cells
+
+
+Scan chain '114' (test_si114 --> test_so114) contains 10 cells
+
+
+Scan chain '115' (test_si115 --> test_so115) contains 10 cells
+
+
+Scan chain '116' (test_si116 --> test_so116) contains 10 cells
+
+
+Scan chain '117' (test_si117 --> test_so117) contains 10 cells
+
+
+Scan chain '118' (test_si118 --> test_so118) contains 10 cells
+
+
+Scan chain '119' (test_si119 --> test_so119) contains 10 cells
+
+
+Scan chain '120' (test_si120 --> test_so120) contains 10 cells
+
+
+Scan chain '121' (test_si121 --> test_so121) contains 10 cells
+
+
+Scan chain '122' (test_si122 --> test_so122) contains 10 cells
+
+
+Scan chain '123' (test_si123 --> test_so123) contains 10 cells
+
+
+Scan chain '124' (test_si124 --> test_so124) contains 10 cells
+
+
+Scan chain '125' (test_si125 --> test_so125) contains 10 cells
+
+
+Scan chain '126' (test_si126 --> test_so126) contains 10 cells
+
+
+Scan chain '127' (test_si127 --> test_so127) contains 10 cells
+
+
+Scan chain '128' (test_si128 --> test_so128) contains 10 cells
+
+
+Scan chain '129' (test_si129 --> test_so129) contains 10 cells
+
+
+Scan chain '130' (test_si130 --> test_so130) contains 10 cells
+
+
+Scan chain '131' (test_si131 --> test_so131) contains 10 cells
+
+
+Scan chain '132' (test_si132 --> test_so132) contains 10 cells
+
+
+Scan chain '133' (test_si133 --> test_so133) contains 10 cells
+
+
+Scan chain '134' (test_si134 --> test_so134) contains 10 cells
+
+
+Scan chain '135' (test_si135 --> test_so135) contains 10 cells
+
+
+Scan chain '136' (test_si136 --> test_so136) contains 10 cells
+
+
+Scan chain '137' (test_si137 --> test_so137) contains 10 cells
+
+
+Scan chain '138' (test_si138 --> test_so138) contains 10 cells
+
+
+Scan chain '139' (test_si139 --> test_so139) contains 10 cells
+
+
+Scan chain '140' (test_si140 --> test_so140) contains 10 cells
+
+
+Scan chain '141' (test_si141 --> test_so141) contains 10 cells
+
+
+Scan chain '142' (test_si142 --> test_so142) contains 10 cells
+
+
+Scan chain '143' (test_si143 --> test_so143) contains 10 cells
+
+
+Scan chain '144' (test_si144 --> test_so144) contains 10 cells
+
+
+Scan chain '145' (test_si145 --> test_so145) contains 10 cells
+
+
+Scan chain '146' (test_si146 --> test_so146) contains 10 cells
+
+
+Scan chain '147' (test_si147 --> test_so147) contains 10 cells
+
+
+Scan chain '148' (test_si148 --> test_so148) contains 10 cells
+
+
+Scan chain '149' (test_si149 --> test_so149) contains 10 cells
+
+
+Scan chain '150' (test_si150 --> test_so150) contains 10 cells
+
+
+Scan chain '151' (test_si151 --> test_so151) contains 10 cells
+
+
+Scan chain '152' (test_si152 --> test_so152) contains 10 cells
+
+
+Scan chain '153' (test_si153 --> test_so153) contains 10 cells
+
+
+Scan chain '154' (test_si154 --> test_so154) contains 10 cells
+
+
+Scan chain '155' (test_si155 --> test_so155) contains 10 cells
+
+
+Scan chain '156' (test_si156 --> test_so156) contains 10 cells
+
+
+Scan chain '157' (test_si157 --> test_so157) contains 10 cells
+
+
+Scan chain '158' (test_si158 --> test_so158) contains 10 cells
+
+
+Scan chain '159' (test_si159 --> test_so159) contains 10 cells
+
+
+Scan chain '160' (test_si160 --> test_so160) contains 10 cells
+
+
+Scan chain '161' (test_si161 --> test_so161) contains 10 cells
+
+
+Scan chain '162' (test_si162 --> test_so162) contains 10 cells
+
+
+Scan chain '163' (test_si163 --> test_so163) contains 10 cells
+
+
+Scan chain '164' (test_si164 --> test_so164) contains 10 cells
+
+
+Scan chain '165' (test_si165 --> test_so165) contains 10 cells
+
+
+Scan chain '166' (test_si166 --> test_so166) contains 10 cells
+
+
+Scan chain '167' (test_si167 --> test_so167) contains 10 cells
+
+
+Scan chain '168' (test_si168 --> test_so168) contains 10 cells
+
+
+Scan chain '169' (test_si169 --> test_so169) contains 10 cells
+
+
+Scan chain '170' (test_si170 --> test_so170) contains 10 cells
+
+
+Scan chain '171' (test_si171 --> test_so171) contains 10 cells
+
+
+Scan chain '172' (test_si172 --> test_so172) contains 10 cells
+
+
+Scan chain '173' (test_si173 --> test_so173) contains 10 cells
+
+
+Scan chain '174' (test_si174 --> test_so174) contains 10 cells
+
+
+Scan chain '175' (test_si175 --> test_so175) contains 10 cells
+
+
+Scan chain '176' (test_si176 --> test_so176) contains 10 cells
+
+
+Scan chain '177' (test_si177 --> test_so177) contains 10 cells
+
+
+Scan chain '178' (test_si178 --> test_so178) contains 10 cells
+
+
+Scan chain '179' (test_si179 --> test_so179) contains 10 cells
+
+
+Scan chain '180' (test_si180 --> test_so180) contains 10 cells
+
+
+Scan chain '181' (test_si181 --> test_so181) contains 10 cells
+
+
+Scan chain '182' (test_si182 --> test_so182) contains 10 cells
+
+
+Scan chain '183' (test_si183 --> test_so183) contains 10 cells
+
+
+Scan chain '184' (test_si184 --> test_so184) contains 10 cells
+
+
+Scan chain '185' (test_si185 --> test_so185) contains 10 cells
+
+
+Scan chain '186' (test_si186 --> test_so186) contains 10 cells
+
+
+Scan chain '187' (test_si187 --> test_so187) contains 10 cells
+
+
+Scan chain '188' (test_si188 --> test_so188) contains 10 cells
+
+
+Scan chain '189' (test_si189 --> test_so189) contains 10 cells
+
+
+Scan chain '190' (test_si190 --> test_so190) contains 10 cells
+
+
+Scan chain '191' (test_si191 --> test_so191) contains 10 cells
+
+
+Scan chain '192' (test_si192 --> test_so192) contains 10 cells
+
+
+Scan chain '193' (test_si193 --> test_so193) contains 10 cells
+
+
+Scan chain '194' (test_si194 --> test_so194) contains 10 cells
+
+
+Scan chain '195' (test_si195 --> test_so195) contains 10 cells
+
+
+Scan chain '196' (test_si196 --> test_so196) contains 10 cells
+
+
+Scan chain '197' (test_si197 --> test_so197) contains 10 cells
+
+
+Scan chain '198' (test_si198 --> test_so198) contains 10 cells
+
+
+Scan chain '199' (test_si199 --> test_so199) contains 10 cells
+
+
+Scan chain '200' (test_si200 --> test_so200) contains 10 cells
+
+
+Scan chain '201' (test_si201 --> test_so201) contains 10 cells
+
+
+Scan chain '202' (test_si202 --> test_so202) contains 10 cells
+
+
+Scan chain '203' (test_si203 --> test_so203) contains 10 cells
+
+
+Scan chain '204' (test_si204 --> test_so204) contains 9 cells
+
+
+Scan chain '205' (test_si205 --> test_so205) contains 9 cells
+
+
+Scan chain '206' (test_si206 --> test_so206) contains 9 cells
+
+
+Scan chain '207' (test_si207 --> test_so207) contains 9 cells
+
+
+Scan chain '208' (test_si208 --> test_so208) contains 9 cells
+
+
+Scan chain '209' (test_si209 --> test_so209) contains 9 cells
+
+
+Scan chain '210' (test_si210 --> test_so210) contains 9 cells
+
+
+Scan chain '211' (test_si211 --> test_so211) contains 9 cells
+
+
+
+************ Test Point Plan Report ************
+Total number of test points  : 0
+Number of Autofix test points: 0
+Number of Wrapper test points: 0
+Number of test modes         : 0
+Number of test point enables : 0
+Number of data sources       : 0
+Number of data sinks         : 0
+**************************************************
+
+Dft signals:
+ TestMode: test_mode (no hookup pin)
+1

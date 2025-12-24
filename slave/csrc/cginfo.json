@@ -1,0 +1,549 @@
+{
+    "NameTable": {
+        "_vcs_DPI_package": [
+            "_vcs_DPI_package",
+            "uM9F1",
+            "module",
+            1
+        ],
+        "_vcs_unit__1478018189": [
+            "_vcs_unit__1478018189",
+            "G57sa",
+            "module",
+            3
+        ],
+        "packages": [
+            "packages",
+            "CvP8v",
+            "module",
+            10
+        ],
+        "vcs_paramclassrepository": [
+            "vcs_paramclassrepository",
+            "hEeZs",
+            "module",
+            2
+        ],
+        "uvm_pkg": [
+            "uvm_pkg",
+            "zr7M1",
+            "module",
+            5
+        ],
+        "std": [
+            "std",
+            "reYIK",
+            "module",
+            4
+        ],
+        "_vcs_msglog": [
+            "_vcs_msglog",
+            "zQBzV",
+            "module",
+            6
+        ],
+        "uvm_custom_install_recording": [
+            "uvm_custom_install_recording",
+            "nhiwz",
+            "module",
+            7
+        ],
+        "slave_interface": [
+            "slave_interface",
+            "FNGUB",
+            "module",
+            11
+        ],
+        "uvm_custom_install_verdi_recording": [
+            "uvm_custom_install_verdi_recording",
+            "EbjT3",
+            "module",
+            8
+        ],
+        "golden_wrapper": [
+            "golden_wrapper",
+            "VnKRE",
+            "module",
+            9
+        ],
+        "top": [
+            "top",
+            "Emx8S",
+            "module",
+            12
+        ],
+        "...MASTER...": [
+            "SIM",
+            "amcQw",
+            "module",
+            13
+        ]
+    },
+    "CompileStatus": "Successful",
+    "cycles_program_begin": 213677466930961,
+    "perf": [
+        {
+            "stat": [
+                "main",
+                "entry",
+                0.024482965469360352,
+                0.030450999999999999,
+                0.052200999999999997,
+                214332,
+                214332,
+                0.0,
+                0.0,
+                1759266456.2183909,
+                213677467194655
+            ],
+            "sub": [
+                {
+                    "stat": [
+                        "doParsingAndDesignResolution",
+                        "entry",
+                        0.056019067764282227,
+                        0.030450999999999999,
+                        0.073661000000000004,
+                        270320,
+                        271120,
+                        0.0,
+                        0.0,
+                        1759266456.249927,
+                        213677552742522
+                    ],
+                    "sub": []
+                },
+                {
+                    "stat": [
+                        "doParsingAndDesignResolution",
+                        "exit",
+                        2.4833519458770752,
+                        2.1855980000000002,
+                        1.0851869999999999,
+                        415816,
+                        443136,
+                        0.0,
+                        0.0,
+                        1759266458.6772599,
+                        213684135753104
+                    ],
+                    "sub": []
+                },
+                {
+                    "stat": [
+                        "doPostDesignResolutionToVir2Vcs",
+                        "entry",
+                        2.5530939102172852,
+                        2.2238699999999998,
+                        1.1097589999999999,
+                        401836,
+                        443136,
+                        0.00098799999999999995,
+                        0.0059309999999999996,
+                        1759266458.7470019,
+                        213684324884047
+                    ],
+                    "sub": [
+                        {
+                            "stat": [
+                                "doUptoVir2VcsNoSepCleanup",
+                                "entry",
+                                3.6468760967254639,
+                                3.2723459999999998,
+                                1.15503,
+                                402384,
+                                443136,
+                                0.29874699999999998,
+                                0.115638,
+                                1759266459.8407841,
+                                213687291114690
+                            ],
+                            "sub": []
+                        },
+                        {
+                            "stat": [
+                                "doUptoVir2VcsNoSepCleanup",
+                                "exit",
+                                6.7392089366912842,
+                                5.9774219999999998,
+                                1.501865,
+                                427620,
+                                443136,
+                                0.299956,
+                                0.153367,
+                                1759266462.9331169,
+                                213695677628018
+                            ],
+                            "sub": []
+                        },
+                        {
+                            "stat": [
+                                "doRadify_vir2vcsAll",
+                                "entry",
+                                6.739375114440918,
+                                5.977557,
+                                1.501898,
+                                427620,
+                                443136,
+                                0.299956,
+                                0.153367,
+                                1759266462.9332831,
+                                213695677957685
+                            ],
+                            "sub": []
+                        },
+                        {
+                            "stat": [
+                                "doRadify_vir2vcsAll",
+                                "exit",
+                                7.1293880939483643,
+                                6.3120159999999998,
+                                1.5574430000000001,
+                                434812,
+                                443136,
+                                0.299956,
+                                0.153367,
+                                1759266463.3232961,
+                                213696736185839
+                            ],
+                            "sub": []
+                        }
+                    ]
+                },
+                {
+                    "stat": [
+                        "doPostDesignResolutionToVir2Vcs",
+                        "exit",
+                        7.1296470165252686,
+                        6.3122759999999998,
+                        1.5574430000000001,
+                        434812,
+                        443136,
+                        0.299956,
+                        0.153367,
+                        1759266463.323555,
+                        213696736389475
+                    ],
+                    "sub": []
+                },
+                {
+                    "stat": [
+                        "doGAToPass2",
+                        "entry",
+                        7.1297159194946289,
+                        6.3123459999999998,
+                        1.5574430000000001,
+                        434812,
+                        443136,
+                        0.299956,
+                        0.153367,
+                        1759266463.3236239,
+                        213696736539162
+                    ],
+                    "sub": [
+                        {
+                            "stat": [
+                                "DoPass2",
+                                "entry",
+                                7.1926000118255615,
+                                6.3264810000000002,
+                                1.569399,
+                                429880,
+                                443136,
+                                0.30294199999999999,
+                                0.18798799999999999,
+                                1759266463.386508,
+                                213696907119947
+                            ],
+                            "sub": []
+                        },
+                        {
+                            "stat": [
+                                "DoPass2",
+                                "exit",
+                                10.733480930328369,
+                                9.1432970000000005,
+                                2.2872659999999998,
+                                431860,
+                                443136,
+                                0.30294199999999999,
+                                0.19323799999999999,
+                                1759266466.9273889,
+                                213706509977758
+                            ],
+                            "sub": []
+                        }
+                    ]
+                },
+                {
+                    "stat": [
+                        "doGAToPass2",
+                        "exit",
+                        10.752887010574341,
+                        9.1432970000000005,
+                        2.306603,
+                        431860,
+                        443136,
+                        0.30294199999999999,
+                        0.19323799999999999,
+                        1759266466.946795,
+                        213706562666228
+                    ],
+                    "sub": []
+                }
+            ]
+        },
+        {
+            "stat": [
+                "main",
+                "exit",
+                10.759809970855713,
+                9.1458639999999995,
+                2.3109579999999998,
+                431852,
+                443136,
+                0.30294199999999999,
+                0.19323799999999999,
+                1759266466.9537179,
+                213706581412906
+            ],
+            "sub": []
+        }
+    ],
+    "rlimit": {
+        "data": -1,
+        "stack": -1
+    },
+    "CompileStrategy": "fullobj",
+    "CompileProcesses": [
+        "cgproc.114802.json"
+    ],
+    "MlibObjs": {},
+    "PEModules": [],
+    "LVLData": [
+        "SIM"
+    ],
+    "PrevCompiledModules": {
+        "std": {
+            "reYIK_d": {
+                "mod": "std",
+                "bytes": 44766,
+                "out": "reYIK_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        },
+        "uvm_pkg": {
+            "zr7M1_d": {
+                "mod": "uvm_pkg",
+                "bytes": 6950292,
+                "out": "zr7M1_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        },
+        "slave_interface": {
+            "FNGUB_d": {
+                "mod": "slave_interface",
+                "bytes": 13948,
+                "out": "FNGUB_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        },
+        "uvm_custom_install_verdi_recording": {
+            "EbjT3_d": {
+                "mod": "uvm_custom_install_verdi_recording",
+                "bytes": 1498892,
+                "out": "EbjT3_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_114802_archive_1.a"
+            }
+        },
+        "top": {
+            "Emx8S_d": {
+                "mod": "top",
+                "bytes": 22744,
+                "out": "Emx8S_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        },
+        "packages": {
+            "CvP8v_d": {
+                "mod": "packages",
+                "bytes": 266554,
+                "out": "CvP8v_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        },
+        "vcs_paramclassrepository": {
+            "hEeZs_d": {
+                "mod": "vcs_paramclassrepository",
+                "bytes": 6882130,
+                "out": "hEeZs_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_114802_archive_1.a"
+            }
+        },
+        "uvm_custom_install_recording": {
+            "nhiwz_d": {
+                "mod": "uvm_custom_install_recording",
+                "bytes": 523594,
+                "out": "nhiwz_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        },
+        "_vcs_msglog": {
+            "zQBzV_d": {
+                "mod": "_vcs_msglog",
+                "bytes": 11202,
+                "out": "zQBzV_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        },
+        "golden_wrapper": {
+            "VnKRE_d": {
+                "mod": "golden_wrapper",
+                "bytes": 42078,
+                "out": "VnKRE_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        },
+        "...MASTER...": {
+            "amcQw_d": {
+                "mod": "...MASTER...",
+                "bytes": 9452,
+                "out": "objs/amcQw_d.o",
+                "checksum": 0,
+                "mode": 4
+            }
+        },
+        "_vcs_unit__1478018189": {
+            "G57sa_d": {
+                "mod": "_vcs_unit__1478018189",
+                "bytes": 16946,
+                "out": "G57sa_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        },
+        "_vcs_DPI_package": {
+            "uM9F1_d": {
+                "mod": "_vcs_DPI_package",
+                "bytes": 21942,
+                "out": "uM9F1_d.o",
+                "checksum": 0,
+                "mode": 4,
+                "archive": "archive.2/_prev_archive_1.a"
+            }
+        }
+    },
+    "stat": {
+        "ru_self_cgstart": {
+            "ru_utime_sec": 6.3265659999999997,
+            "ru_nvcsw": 585,
+            "ru_minflt": 96438,
+            "ru_stime_sec": 1.56942,
+            "ru_nivcsw": 100,
+            "ru_maxrss_kb": 179128,
+            "ru_majflt": 0
+        },
+        "mop/quad": 3.0719030941979275,
+        "ru_childs_cgstart": {
+            "ru_utime_sec": 0.30294199999999999,
+            "ru_nvcsw": 83,
+            "ru_minflt": 24450,
+            "ru_stime_sec": 0.18798799999999999,
+            "ru_nivcsw": 34,
+            "ru_maxrss_kb": 117072,
+            "ru_majflt": 0
+        },
+        "cpu_cycles_cgstart": 213696907303953,
+        "outputSizePerQuad": 53.214945060235166,
+        "realTime": 10.759992122650146,
+        "nMops": 510495,
+        "ru_childs_end": {
+            "ru_utime_sec": 0.30294199999999999,
+            "ru_nvcsw": 84,
+            "ru_minflt": 25089,
+            "ru_stime_sec": 0.19323799999999999,
+            "ru_nivcsw": 36,
+            "ru_maxrss_kb": 117424,
+            "ru_majflt": 0
+        },
+        "mopSpeed": 181065.24868074676,
+        "nQuads": 166182,
+        "totalObjSize": 8843366,
+        "cpu_cycles_end": 213706581591331,
+        "ru_self_end": {
+            "ru_utime_sec": 9.1459639999999993,
+            "ru_nvcsw": 588,
+            "ru_minflt": 113824,
+            "ru_stime_sec": 2.3109839999999999,
+            "ru_nivcsw": 119,
+            "ru_maxrss_kb": 181804,
+            "ru_majflt": 0
+        },
+        "cpu_cycles_total": 29114660370,
+        "quadSpeed": 58942.369966922022,
+        "peak_mem_kb": 443136,
+        "CodeGen(%)": 29.838353773442133,
+        "Frontend(%)": 70.161646226557863
+    },
+    "SIMBData": {
+        "text": 0,
+        "out": "amcQwB.o",
+        "bytes": 458730,
+        "archive": "archive.2/_114802_archive_1.a"
+    },
+    "cpu_cycles_pass2_start": 213696907147806,
+    "CurCompileUdps": {},
+    "incremental": "on",
+    "CurCompileModules": [
+        "...MASTER...",
+        "vcs_paramclassrepository",
+        "vcs_paramclassrepository",
+        "_vcs_DPI_package",
+        "_vcs_unit__1478018189",
+        "std",
+        "uvm_pkg",
+        "_vcs_msglog",
+        "uvm_custom_install_recording",
+        "uvm_custom_install_verdi_recording",
+        "uvm_custom_install_verdi_recording",
+        "golden_wrapper",
+        "packages",
+        "slave_interface",
+        "top"
+    ],
+    "Misc": {
+        "vcs_version": "O-2018.09-1_Full64",
+        "csrc": "csrc",
+        "vcs_build_date": "Build Date = Oct 12 2018 20:38:10",
+        "daidir": "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/simv_debug.daidir",
+        "master_pid": 114802,
+        "VCS_HOME": "/home/synopsys/vcs-mx/O-2018.09-1",
+        "hostname": "IC_EDA",
+        "default_output_dir": "csrc",
+        "csrc_abs": "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/csrc",
+        "cwd": "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave",
+        "daidir_abs": "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/simv_debug.daidir",
+        "archive_dir": "archive.2"
+    }
+}

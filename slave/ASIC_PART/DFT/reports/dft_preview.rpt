@@ -1,0 +1,40 @@
+  Information: Using test design rule information from previous dft_drc run.
+  Architecting Scan Chains
+
+****************************************
+Preview_dft report
+For    : 'Insert_dft' command
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 21:00:59 2025
+****************************************
+
+Number of chains: 3
+Scan methodology: full_scan
+Scan style: multiplexed_flip_flop
+Clock domain: no_mix
+
+
+Scan chain '1' (SI --> SO) contains 10 cells
+
+
+Scan chain '2' (test_si2 --> deserialized_data[8]) contains 9 cells
+
+
+Scan chain '3' (test_si3 --> deserialized_data[9]) contains 9 cells
+
+
+
+************ Test Point Plan Report ************
+Total number of test points  : 0
+Number of Autofix test points: 0
+Number of Wrapper test points: 0
+Number of test modes         : 0
+Number of test point enables : 0
+Number of data sources       : 0
+Number of data sinks         : 0
+**************************************************
+
+Dft signals:
+ TestMode: test_mode (no hookup pin)
+1

@@ -1,0 +1,28 @@
+****************************************
+Report : power switches
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Wed Dec 24 05:24:38 2025
+****************************************
+
+  Total of 2 power switches defined for design 'spi_slave_spR'.
+
+  Power Switch : sw_pgd_wrapper
+-------------------------------------------------------------------------------
+    Power Domain : pd_gated
+    Output Supply Port : sw_VCCL_gated VCCL_gated
+    Input Supply Port : sw_VCCL VCCL
+    Control Port: sw_pgd_en golden_inst/spi_slave_inst/deserializer_inst/enable_write_data
+    On State : SW_PGD_ON sw_VCCL { !sw_pgd_en }
+-------------------------------------------------------------------------------
+
+  Power Switch : sw_aon_pgd_wrapper
+-------------------------------------------------------------------------------
+    Power Domain : pd_gated_aon
+    Output Supply Port : sw_VCCH_gated VCCH_gated
+    Input Supply Port : sw_VCCH VCCH
+    Control Port: sw_aon_pgd_en golden_inst/spi_slave_inst/deserializer_inst/enable_read_address
+    On State : SW_AONPGD_ON sw_VCCH { !sw_aon_pgd_en }
+-------------------------------------------------------------------------------
+
+1

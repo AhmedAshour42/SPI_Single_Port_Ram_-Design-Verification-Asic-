@@ -1,0 +1,38 @@
+
+icc2_shell> start_gui
+icc2_shell> set design Slave
+Slave
+icc2_shell> #sh rm /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+icc2_shell> /Slave.dlib/Slave_fp/design.ndm.lock
+Error: unknown command '/Slave.dlib/Slave_fp/design.ndm.lock' (CMD-005)
+icc2_shell> set design_lib_path /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+icc2_shell> set design Slave
+Slave
+icc2_shell> #sh rm /home/ICer/Downloads/mips/pnr/setup/Slave.dlib/Slave_fp/design.ndm.lock
+icc2_shell> set design_lib_path set design Slave
+Error: wrong # args: should be "set varName ?newValue?"
+        Use error_info for more info. (CMD-013)
+icc2_shell> #sh rm /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup/Slave.dlib/Slave_fp/design.ndm.lock
+icc2_shell> set design_lib_path /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+icc2_shell> clear
+Error: unknown command 'clear' (CMD-005)
+icc2_shell> set design Slave
+Slave
+icc2_shell> #sh rm /home/ICer/Downloads/mips/pnr/setup/Slave.dlib/Slave_fp/design.ndm.lock
+icc2_shell> set design_lib_path set design Slave
+Error: wrong # args: should be "set varName ?newValue?"
+        Use error_info for more info. (CMD-013)
+icc2_shell> #sh rm /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup/Slave.dlib/Slave_fp/design.ndm.lock
+icc2_shell> set design_lib_path /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+icc2_shell> set design mips_16
+mips_16
+icc2_shell> set design_lib_path /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+icc2_shell> open_block $design_lib_path/${design}.dlib:FP_DONE.design
+Error: Library '/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup/mips_16.dlib' is not found. (LIB-011)
+icc2_shell> open_block $design_lib_path/${design}.dlib:FP_DONE.design
+Error: Library '/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup/mips_16.dlib' is not found. (LIB-011)
+icc2_shell> 

@@ -1,0 +1,20 @@
+1
+0
+Loading verilog file '/home/IC/Ahmed_Ashour/slave/ASIC_PART/formality/DEserializer.v'
+Loading verilog file '/home/IC/Ahmed_Ashour/slave/ASIC_PART/formality/spi_slave_wrapper.v'
+Loading verilog file '/home/IC/Ahmed_Ashour/slave/ASIC_PART/formality/serializer.v'
+Loading verilog file '/home/IC/Ahmed_Ashour/slave/ASIC_PART/formality/Wrapper.v'
+Loading verilog file '/home/IC/Ahmed_Ashour/slave/ASIC_PART/formality/slave_ram.v'
+1
+1
+1
+0
+0
+/home/IC/Ahmed_Ashour/slave/ASIC_PART/STA/reports/golden_wrapper_netlist.v
+/home/IC/Ahmed_Ashour/slave/ASIC_PART/STA/reports/golden_wrapper_netlist.v
+Loading verilog file '/home/IC/Ahmed_Ashour/slave/ASIC_PART/STA/reports/golden_wrapper_netlist.v'
+1
+1
+1
+INFO: Verification PASSED successfully
+Formality DFT verification completed. Reports available in: /home/IC/Ahmed_Ashour/slave/ASIC_PART/formality/formality_reports

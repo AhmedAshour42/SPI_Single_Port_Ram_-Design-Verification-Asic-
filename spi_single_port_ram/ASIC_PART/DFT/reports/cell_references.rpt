@@ -1,0 +1,236 @@
+ 
+****************************************
+Report : reference
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:41 2025
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+DELLN2X2           saed90nm_typ
+                                 15.667200       2     31.334400  
+MUX_dft_0                        11.059200       1     11.059200  h
+MUX_dft_1                        11.059200       1     11.059200  h
+NBUFFX2            saed90nm_typ
+                                  5.529600       2     11.059200  
+Ram_MEM_DEPTH256_ADDRESS_SIZE8_test_1
+                              179490.812634
+                                                 1  179490.812634 h, n
+golden_wrapper_test_1          2348.236761       1   2348.236761  h, n
+-----------------------------------------------------------------------------
+Total 6 references                                  181903.561397
+
+****************************************
+Design: MUX_dft_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+MUX21X1            saed90nm_typ
+                                 11.059200       1     11.059200  
+-----------------------------------------------------------------------------
+Total 1 references                                     11.059200
+
+****************************************
+Design: MUX_dft_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+MUX21X1            saed90nm_typ
+                                 11.059200       1     11.059200  
+-----------------------------------------------------------------------------
+Total 1 references                                     11.059200
+
+****************************************
+Design: Ram_MEM_DEPTH256_ADDRESS_SIZE8_test_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1             saed90nm_typ
+                                  7.372800      29    213.811196  
+AND3X1             saed90nm_typ
+                                  8.294400       1      8.294400  
+AO21X1             saed90nm_typ
+                                 10.137600       2     20.275200  
+AO22X1             saed90nm_typ
+                                 11.980800    2584  30958.386360  
+AO221X1            saed90nm_typ
+                                 12.902400     512   6606.028809  
+DELLN1X2           saed90nm_typ
+                                 14.745600    1675  24698.879576  
+DELLN2X2           saed90nm_typ
+                                 15.667200     692  10841.702461  
+INVX0              saed90nm_typ
+                                  5.529600    1361   7525.785795  
+LATCHX1            saed90nm_typ
+                                 22.118401     209   4622.745720  n
+NAND2X0            saed90nm_typ
+                                  5.529600     280   1548.288040  
+NAND2X1            saed90nm_typ
+                                  5.529600      16     88.473602  
+NAND3X0            saed90nm_typ
+                                  7.372800       2     14.745600  
+NAND3X1            saed90nm_typ
+                                 11.980800       1     11.980800  
+NBUFFX2            saed90nm_typ
+                                  5.529600     914   5054.054531  
+NBUFFX4            saed90nm_typ
+                                 10.137600     658   6670.540764  
+NOR2X0             saed90nm_typ
+                                  5.529600      15     82.944002  
+NOR4X0             saed90nm_typ
+                                  9.216000     128   1179.647949  
+OA22X1             saed90nm_typ
+                                 11.059200      40    442.368011  
+OA221X1            saed90nm_typ
+                                 12.902400      32    412.876801  
+OAI221X1           saed90nm_typ
+                                 14.745600       8    117.964798  
+SDFFARX1           saed90nm_typ
+                                 37.785599    2072  78291.760620  n
+SDFFARX2           saed90nm_typ
+                                 39.628799       2     79.257599  n
+-----------------------------------------------------------------------------
+Total 22 references                                 179490.812634
+
+****************************************
+Design: golden_wrapper_test_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+serializer_test_1               502.271994       1    502.271994  h, n
+spi_slave_wrapper_test_1       1845.964767       1   1845.964767  h, n
+-----------------------------------------------------------------------------
+Total 2 references                                   2348.236761
+
+****************************************
+Design: serializer_test_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1             saed90nm_typ
+                                  7.372800       2     14.745600  
+AO22X1             saed90nm_typ
+                                 11.980800       7     83.865598  
+AOI21X1            saed90nm_typ
+                                 11.980800       1     11.980800  
+DELLN1X2           saed90nm_typ
+                                 14.745600       4     58.982399  
+INVX0              saed90nm_typ
+                                  5.529600      12     66.355202  
+LATCHX1            saed90nm_typ
+                                 22.118401       1     22.118401  n
+NAND4X0            saed90nm_typ
+                                  8.294400       1      8.294400  
+NOR2X0             saed90nm_typ
+                                  5.529600       2     11.059200  
+NOR4X0             saed90nm_typ
+                                  9.216000       1      9.216000  
+OAI21X1            saed90nm_typ
+                                 11.059200       1     11.059200  
+SDFFARX1           saed90nm_typ
+                                 37.785599       4    151.142395  n
+SDFFARX2           saed90nm_typ
+                                 39.628799       1     39.628799  n
+XNOR2X1            saed90nm_typ
+                                 13.824000       1     13.824000  
+-----------------------------------------------------------------------------
+Total 13 references                                   502.271994
+
+****************************************
+Design: spi_slave_wrapper_test_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+DELLN2X2           saed90nm_typ
+                                 15.667200       2     31.334400  
+DEserializer_test_1            1572.249570       1   1572.249570  h, n
+slave_ram_test_1                242.380797       1    242.380797  h, n
+-----------------------------------------------------------------------------
+Total 3 references                                   1845.964767
+
+****************************************
+Design: DEserializer_test_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1             saed90nm_typ
+                                  7.372800       2     14.745600  
+AO21X1             saed90nm_typ
+                                 10.137600       2     20.275200  
+AO22X1             saed90nm_typ
+                                 11.980800      18    215.654394  
+AO22X2             saed90nm_typ
+                                 12.902400       1     12.902400  
+DELLN1X2           saed90nm_typ
+                                 14.745600      16    235.929596  
+DELLN2X2           saed90nm_typ
+                                 15.667200       1     15.667200  
+INVX0              saed90nm_typ
+                                  5.529600      13     71.884802  
+LATCHX1            saed90nm_typ
+                                 22.118401       1     22.118401  n
+NAND2X1            saed90nm_typ
+                                  5.529600       1      5.529600  
+NAND3X0            saed90nm_typ
+                                  7.372800       1      7.372800  
+NAND3X1            saed90nm_typ
+                                 11.980800       1     11.980800  
+NBUFFX2            saed90nm_typ
+                                  5.529600      18     99.532803  
+NBUFFX4            saed90nm_typ
+                                 10.137600       2     20.275200  
+NOR2X0             saed90nm_typ
+                                  5.529600       7     38.707201  
+OR2X1              saed90nm_typ
+                                  7.372800       2     14.745600  
+OR4X1              saed90nm_typ
+                                 10.137600       1     10.137600  
+SDFFARX1           saed90nm_typ
+                                 37.785599      19    717.926376  n
+SDFFASX1           saed90nm_typ
+                                 36.863998       1     36.863998  n
+-----------------------------------------------------------------------------
+Total 18 references                                  1572.249570
+
+****************************************
+Design: slave_ram_test_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1             saed90nm_typ
+                                  7.372800       1      7.372800  
+AO21X1             saed90nm_typ
+                                 10.137600       2     20.275200  
+AO22X1             saed90nm_typ
+                                 11.980800       2     23.961599  
+DELLN1X2           saed90nm_typ
+                                 14.745600       1     14.745600  
+INVX0              saed90nm_typ
+                                  5.529600       2     11.059200  
+NAND4X0            saed90nm_typ
+                                  8.294400       1      8.294400  
+NOR2X0             saed90nm_typ
+                                  5.529600       4     22.118401  
+NOR3X0             saed90nm_typ
+                                  8.294400       1      8.294400  
+OAI21X1            saed90nm_typ
+                                 11.059200       1     11.059200  
+SDFFARX1           saed90nm_typ
+                                 37.785599       2     75.571198  n
+SDFFARX2           saed90nm_typ
+                                 39.628799       1     39.628799  n
+-----------------------------------------------------------------------------
+Total 11 references                                   242.380797
+1

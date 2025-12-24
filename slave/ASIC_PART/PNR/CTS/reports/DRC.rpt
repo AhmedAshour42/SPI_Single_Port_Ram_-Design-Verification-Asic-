@@ -1,0 +1,343 @@
+Warning: Cell contains tie connections which are not connected to real PG. (ZRT-511)
+Warning: Ignore contact DIFFCON. (ZRT-015)
+Turn off antenna since no rule is specified
+Cell Min-Routing-Layer = M1
+Cell Max-Routing-Layer = M9
+Warning: There is no constraint to limit maximum number of secondary power and ground (PG) pins in a cluster. (ZRT-536)
+Warning: There is no constraint to limit maximum number of secondary power and ground (PG) pins in a cluster. (ZRT-536)
+Warning: There is no constraint to limit maximum number of secondary power and ground (PG) pins in a cluster. (ZRT-536)
+Warning: There is no constraint to limit maximum number of secondary power and ground (PG) pins in a cluster. (ZRT-536)
+Warning: There is no constraint to limit maximum number of secondary power and ground (PG) pins in a cluster. (ZRT-536)
+Warning: There is no constraint to limit maximum number of secondary power and ground (PG) pins in a cluster. (ZRT-536)
+Warning: Ignore 2 top cell ports with no pins. (ZRT-027)
+Info: number of net_type_blockage: 0 
+Warning: Contact VIA89's lower layer enclosure width does not satisfy end of line enclosure design rule. (ZRT-042)
+Warning: Contact VIA89's upper layer enclosure width does not satisfy end of line enclosure design rule. (ZRT-042)
+Warning: Contact VIA89's lower layer enclosure height does not satisfy end of line enclosure design rule. (ZRT-042)
+Warning: Contact VIA89's upper layer enclosure height does not satisfy end of line enclosure design rule. (ZRT-042)
+Warning: Contact VIA89C's lower layer enclosure height does not satisfy end of line enclosure design rule. (ZRT-042)
+Warning: Contact VIA89C's upper layer enclosure width does not satisfy end of line enclosure design rule. (ZRT-042)
+Warning: Contact VIA89C's lower layer enclosure width does not satisfy end of line enclosure design rule. (ZRT-042)
+Warning: Contact VIA89C's upper layer enclosure height does not satisfy end of line enclosure design rule. (ZRT-042)
+Via on layer (CO) needs more than one tracks
+Warning: Layer M1 pitch 0.320 may be too small: wire/via-down 0.325, wire/via-up 0.290. (ZRT-026)
+Via on layer (VIA2) needs more than one tracks
+Warning: Layer M2 pitch 0.320 may be too small: wire/via-down 0.320, wire/via-up 0.360. (ZRT-026)
+
+
+Start checking for open nets ... 
+
+net(rst_n) has floating ports (dbId = 1 idx_ = 1 numNodes = 2 numEdges = 0 numCmps = 2)
+net(data_out[7]) has floating ports (dbId = 2 idx_ = 2 numNodes = 2 numEdges = 0 numCmps = 2)
+net(data_out[6]) has floating ports (dbId = 3 idx_ = 3 numNodes = 2 numEdges = 0 numCmps = 2)
+net(data_out[5]) has floating ports (dbId = 4 idx_ = 4 numNodes = 2 numEdges = 0 numCmps = 2)
+net(data_out[4]) has floating ports (dbId = 5 idx_ = 5 numNodes = 2 numEdges = 0 numCmps = 2)
+net(data_out[3]) has floating ports (dbId = 6 idx_ = 6 numNodes = 2 numEdges = 0 numCmps = 2)
+net(data_out[2]) has floating ports (dbId = 7 idx_ = 7 numNodes = 2 numEdges = 0 numCmps = 2)
+net(data_out[1]) has floating ports (dbId = 8 idx_ = 8 numNodes = 2 numEdges = 0 numCmps = 2)
+net(data_out[0]) has floating ports (dbId = 9 idx_ = 9 numNodes = 2 numEdges = 0 numCmps = 2)
+net(tx_valid) has floating ports (dbId = 10 idx_ = 10 numNodes = 2 numEdges = 0 numCmps = 2)
+net(SS_n) has floating ports (dbId = 11 idx_ = 11 numNodes = 6 numEdges = 0 numCmps = 6)
+net(MOSI) has floating ports (dbId = 12 idx_ = 12 numNodes = 6 numEdges = 0 numCmps = 6)
+net(rx_valid) has floating ports (dbId = 13 idx_ = 13 numNodes = 2 numEdges = 0 numCmps = 2)
+net(deserialized_data[9]) has floating ports (dbId = 14 idx_ = 14 numNodes = 2 numEdges = 0 numCmps = 2)
+net(deserialized_data[8]) has floating ports (dbId = 15 idx_ = 15 numNodes = 2 numEdges = 0 numCmps = 2)
+net(deserialized_data[7]) has floating ports (dbId = 16 idx_ = 16 numNodes = 4 numEdges = 0 numCmps = 4)
+net(deserialized_data[6]) has floating ports (dbId = 17 idx_ = 17 numNodes = 4 numEdges = 0 numCmps = 4)
+net(deserialized_data[5]) has floating ports (dbId = 18 idx_ = 18 numNodes = 4 numEdges = 0 numCmps = 4)
+net(deserialized_data[4]) has floating ports (dbId = 19 idx_ = 19 numNodes = 4 numEdges = 0 numCmps = 4)
+net(deserialized_data[3]) has floating ports (dbId = 20 idx_ = 20 numNodes = 4 numEdges = 0 numCmps = 4)
+net(deserialized_data[2]) has floating ports (dbId = 21 idx_ = 21 numNodes = 4 numEdges = 0 numCmps = 4)
+net(deserialized_data[1]) has floating ports (dbId = 22 idx_ = 22 numNodes = 4 numEdges = 0 numCmps = 4)
+net(deserialized_data[0]) has floating ports (dbId = 23 idx_ = 23 numNodes = 6 numEdges = 0 numCmps = 6)
+net(MISO) has floating ports (dbId = 24 idx_ = 24 numNodes = 3 numEdges = 0 numCmps = 3)
+net(SI) has floating ports (dbId = 25 idx_ = 25 numNodes = 2 numEdges = 0 numCmps = 2)
+net(SE) has floating ports (dbId = 26 idx_ = 26 numNodes = 10 numEdges = 0 numCmps = 10)
+net(scan_rst) has floating ports (dbId = 28 idx_ = 28 numNodes = 2 numEdges = 0 numCmps = 2)
+net(test_mode) has floating ports (dbId = 29 idx_ = 29 numNodes = 3 numEdges = 0 numCmps = 3)
+net(SO) has floating ports (dbId = 30 idx_ = 30 numNodes = 2 numEdges = 0 numCmps = 2)
+net(test_si2) has floating ports (dbId = 31 idx_ = 31 numNodes = 2 numEdges = 0 numCmps = 2)
+net(test_si3) has floating ports (dbId = 32 idx_ = 32 numNodes = 2 numEdges = 0 numCmps = 2)
+net(n12) has floating ports (dbId = 33 idx_ = 33 numNodes = 4 numEdges = 0 numCmps = 4)
+net(n13) has floating ports (dbId = 34 idx_ = 34 numNodes = 5 numEdges = 0 numCmps = 5)
+net(RST_MUX) has floating ports (dbId = 36 idx_ = 36 numNodes = 11 numEdges = 0 numCmps = 11)
+net(n2) has floating ports (dbId = 37 idx_ = 37 numNodes = 2 numEdges = 0 numCmps = 2)
+net(n5) has floating ports (dbId = 38 idx_ = 38 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/PLACE_HFSNET_0) has floating ports (dbId = 40 idx_ = 39 numNodes = 8 numEdges = 0 numCmps = 8)
+net(spi_slave_inst/deserializer_inst/PLACE_HFSNET_6) has floating ports (dbId = 41 idx_ = 40 numNodes = 9 numEdges = 0 numCmps = 9)
+net(spi_slave_inst/PLACE_HFSNET_7) has floating ports (dbId = 43 idx_ = 41 numNodes = 11 numEdges = 0 numCmps = 11)
+net(dftopt3) has floating ports (dbId = 429 idx_ = 42 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/enable_hold_address) has floating ports (dbId = 77 idx_ = 43 numNodes = 5 numEdges = 0 numCmps = 5)
+net(spi_slave_inst/enable_write_data) has floating ports (dbId = 78 idx_ = 44 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/enable_read_address) has floating ports (dbId = 79 idx_ = 45 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/enable_read_data) has floating ports (dbId = 80 idx_ = 46 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/Done) has floating ports (dbId = 81 idx_ = 47 numNodes = 5 numEdges = 0 numCmps = 5)
+net(PLACE_HFSNET_1) has floating ports (dbId = 82 idx_ = 48 numNodes = 7 numEdges = 0 numCmps = 7)
+net(spi_slave_inst/deserializer_inst/test_so1_gOb3) has floating ports (dbId = 84 idx_ = 49 numNodes = 3 numEdges = 0 numCmps = 3)
+net(PLACE_HFSNET_2) has floating ports (dbId = 106 idx_ = 50 numNodes = 9 numEdges = 0 numCmps = 9)
+net(spi_slave_inst/deserializer_inst/PLACE_HFSNET_3) has floating ports (dbId = 107 idx_ = 51 numNodes = 11 numEdges = 0 numCmps = 11)
+net(spi_slave_inst/deserializer_inst/PLACE_HFSNET_4) has floating ports (dbId = 109 idx_ = 52 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n23) has floating ports (dbId = 114 idx_ = 53 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/deserializer_inst/n30) has floating ports (dbId = 115 idx_ = 54 numNodes = 6 numEdges = 0 numCmps = 6)
+net(spi_slave_inst/deserializer_inst/n32) has floating ports (dbId = 116 idx_ = 55 numNodes = 6 numEdges = 0 numCmps = 6)
+net(spi_slave_inst/deserializer_inst/n34) has floating ports (dbId = 117 idx_ = 56 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/n35) has floating ports (dbId = 118 idx_ = 57 numNodes = 6 numEdges = 0 numCmps = 6)
+net(spi_slave_inst/deserializer_inst/n36) has floating ports (dbId = 119 idx_ = 58 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n37) has floating ports (dbId = 120 idx_ = 59 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n38) has floating ports (dbId = 121 idx_ = 60 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/deserializer_inst/n39) has floating ports (dbId = 122 idx_ = 61 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n40) has floating ports (dbId = 123 idx_ = 62 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n41) has floating ports (dbId = 124 idx_ = 63 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n42) has floating ports (dbId = 125 idx_ = 64 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/n43) has floating ports (dbId = 126 idx_ = 65 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/n44) has floating ports (dbId = 127 idx_ = 66 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/n45) has floating ports (dbId = 128 idx_ = 67 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n46) has floating ports (dbId = 129 idx_ = 68 numNodes = 5 numEdges = 0 numCmps = 5)
+net(spi_slave_inst/deserializer_inst/n47) has floating ports (dbId = 130 idx_ = 69 numNodes = 6 numEdges = 0 numCmps = 6)
+net(spi_slave_inst/deserializer_inst/n48) has floating ports (dbId = 131 idx_ = 70 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n49) has floating ports (dbId = 132 idx_ = 71 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n50) has floating ports (dbId = 133 idx_ = 72 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n51) has floating ports (dbId = 134 idx_ = 73 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/n52) has floating ports (dbId = 135 idx_ = 74 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n53) has floating ports (dbId = 136 idx_ = 75 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n54) has floating ports (dbId = 137 idx_ = 76 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n55) has floating ports (dbId = 138 idx_ = 77 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n56) has floating ports (dbId = 139 idx_ = 78 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n57) has floating ports (dbId = 140 idx_ = 79 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n58) has floating ports (dbId = 141 idx_ = 80 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n59) has floating ports (dbId = 142 idx_ = 81 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n60) has floating ports (dbId = 143 idx_ = 82 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n61) has floating ports (dbId = 144 idx_ = 83 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n62) has floating ports (dbId = 145 idx_ = 84 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n63) has floating ports (dbId = 146 idx_ = 85 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n64) has floating ports (dbId = 147 idx_ = 86 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n65) has floating ports (dbId = 148 idx_ = 87 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n66) has floating ports (dbId = 149 idx_ = 88 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n67) has floating ports (dbId = 150 idx_ = 89 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n68) has floating ports (dbId = 151 idx_ = 90 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n69) has floating ports (dbId = 152 idx_ = 91 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n70) has floating ports (dbId = 153 idx_ = 92 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n71) has floating ports (dbId = 154 idx_ = 93 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/PLACE_HFSNET_5) has floating ports (dbId = 156 idx_ = 94 numNodes = 11 numEdges = 0 numCmps = 11)
+net(PLACE_HFSNET_8) has floating ports (dbId = 159 idx_ = 95 numNodes = 7 numEdges = 0 numCmps = 7)
+net(optlc_net_729) has floating ports (dbId = 160 idx_ = 96 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_730) has floating ports (dbId = 161 idx_ = 97 numNodes = 3 numEdges = 0 numCmps = 3)
+net(optlc_net_731) has floating ports (dbId = 162 idx_ = 98 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_732) has floating ports (dbId = 163 idx_ = 99 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_733) has floating ports (dbId = 164 idx_ = 100 numNodes = 3 numEdges = 0 numCmps = 3)
+net(optlc_net_734) has floating ports (dbId = 165 idx_ = 101 numNodes = 3 numEdges = 0 numCmps = 3)
+net(optlc_net_735) has floating ports (dbId = 166 idx_ = 102 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_736) has floating ports (dbId = 167 idx_ = 103 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_737) has floating ports (dbId = 168 idx_ = 104 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_738) has floating ports (dbId = 169 idx_ = 105 numNodes = 3 numEdges = 0 numCmps = 3)
+net(optlc_net_739) has floating ports (dbId = 170 idx_ = 106 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_740) has floating ports (dbId = 171 idx_ = 107 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_741) has floating ports (dbId = 172 idx_ = 108 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n81) has floating ports (dbId = 173 idx_ = 109 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n82) has floating ports (dbId = 174 idx_ = 110 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/n83) has floating ports (dbId = 175 idx_ = 111 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/n84) has floating ports (dbId = 176 idx_ = 112 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/deserializer_inst/n85) has floating ports (dbId = 177 idx_ = 113 numNodes = 4 numEdges = 0 numCmps = 4)
+net(optlc_net_742) has floating ports (dbId = 178 idx_ = 114 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n87) has floating ports (dbId = 179 idx_ = 115 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/deserializer_inst/n93) has floating ports (dbId = 182 idx_ = 117 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n94) has floating ports (dbId = 183 idx_ = 118 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n97) has floating ports (dbId = 185 idx_ = 119 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n98) has floating ports (dbId = 186 idx_ = 120 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n99) has floating ports (dbId = 187 idx_ = 121 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n100) has floating ports (dbId = 188 idx_ = 122 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n101) has floating ports (dbId = 189 idx_ = 123 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n102) has floating ports (dbId = 190 idx_ = 124 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n103) has floating ports (dbId = 191 idx_ = 125 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/n104) has floating ports (dbId = 192 idx_ = 126 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/deserializer_inst/dftopt2_gOb5) has floating ports (dbId = 193 idx_ = 127 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_743) has floating ports (dbId = 194 idx_ = 128 numNodes = 3 numEdges = 0 numCmps = 3)
+net(optlc_net_744) has floating ports (dbId = 195 idx_ = 129 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_745) has floating ports (dbId = 196 idx_ = 130 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_746) has floating ports (dbId = 197 idx_ = 131 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_747) has floating ports (dbId = 198 idx_ = 132 numNodes = 3 numEdges = 0 numCmps = 3)
+net(optlc_net_748) has floating ports (dbId = 199 idx_ = 133 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_749) has floating ports (dbId = 200 idx_ = 134 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_750) has floating ports (dbId = 201 idx_ = 135 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_751) has floating ports (dbId = 202 idx_ = 136 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/counter[3]) has floating ports (dbId = 203 idx_ = 137 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/deserializer_inst/counter[2]) has floating ports (dbId = 204 idx_ = 138 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/counter[1]) has floating ports (dbId = 205 idx_ = 139 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/deserializer_inst/counter[0]) has floating ports (dbId = 206 idx_ = 140 numNodes = 8 numEdges = 0 numCmps = 8)
+net(spi_slave_inst/slave_ram_inst/test_so_gOb0) has floating ports (dbId = 207 idx_ = 141 numNodes = 4 numEdges = 0 numCmps = 4)
+net(optlc_net_752) has floating ports (dbId = 210 idx_ = 142 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_753) has floating ports (dbId = 217 idx_ = 143 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/n8) has floating ports (dbId = 219 idx_ = 144 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/slave_ram_inst/n10) has floating ports (dbId = 220 idx_ = 145 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/n11) has floating ports (dbId = 221 idx_ = 146 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/slave_ram_inst/n12) has floating ports (dbId = 222 idx_ = 147 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/slave_ram_inst/n13) has floating ports (dbId = 223 idx_ = 148 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/n14) has floating ports (dbId = 224 idx_ = 149 numNodes = 3 numEdges = 0 numCmps = 3)
+net(spi_slave_inst/slave_ram_inst/n15) has floating ports (dbId = 225 idx_ = 150 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/n16) has floating ports (dbId = 226 idx_ = 151 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/n17) has floating ports (dbId = 227 idx_ = 152 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/n18) has floating ports (dbId = 228 idx_ = 153 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/n5) has floating ports (dbId = 229 idx_ = 154 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_754) has floating ports (dbId = 230 idx_ = 155 numNodes = 3 numEdges = 0 numCmps = 3)
+net(optlc_net_755) has floating ports (dbId = 231 idx_ = 156 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/n9) has floating ports (dbId = 232 idx_ = 157 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/n19) has floating ports (dbId = 233 idx_ = 158 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/dftopt1_gOb6) has floating ports (dbId = 235 idx_ = 159 numNodes = 2 numEdges = 0 numCmps = 2)
+net(spi_slave_inst/slave_ram_inst/current_state[2]) has floating ports (dbId = 236 idx_ = 160 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/slave_ram_inst/current_state[1]) has floating ports (dbId = 237 idx_ = 161 numNodes = 4 numEdges = 0 numCmps = 4)
+net(spi_slave_inst/slave_ram_inst/current_state[0]) has floating ports (dbId = 238 idx_ = 162 numNodes = 4 numEdges = 0 numCmps = 4)
+net(optlc_net_756) has floating ports (dbId = 251 idx_ = 163 numNodes = 3 numEdges = 0 numCmps = 3)
+net(optlc_net_757) has floating ports (dbId = 252 idx_ = 164 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/test_so1_gOb4) has floating ports (dbId = 254 idx_ = 165 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/N15) has floating ports (dbId = 256 idx_ = 166 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/N25) has floating ports (dbId = 257 idx_ = 167 numNodes = 3 numEdges = 0 numCmps = 3)
+net(serializer_inst/N26) has floating ports (dbId = 258 idx_ = 168 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/N27) has floating ports (dbId = 259 idx_ = 169 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/N28) has floating ports (dbId = 260 idx_ = 170 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/N29) has floating ports (dbId = 261 idx_ = 171 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n9) has floating ports (dbId = 262 idx_ = 172 numNodes = 5 numEdges = 0 numCmps = 5)
+net(serializer_inst/n10) has floating ports (dbId = 263 idx_ = 173 numNodes = 6 numEdges = 0 numCmps = 6)
+net(serializer_inst/n11) has floating ports (dbId = 264 idx_ = 174 numNodes = 4 numEdges = 0 numCmps = 4)
+net(serializer_inst/n13) has floating ports (dbId = 265 idx_ = 175 numNodes = 5 numEdges = 0 numCmps = 5)
+net(serializer_inst/n14) has floating ports (dbId = 266 idx_ = 176 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n15) has floating ports (dbId = 267 idx_ = 177 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n16) has floating ports (dbId = 268 idx_ = 178 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n1) has floating ports (dbId = 269 idx_ = 179 numNodes = 6 numEdges = 0 numCmps = 6)
+net(serializer_inst/n2) has floating ports (dbId = 270 idx_ = 180 numNodes = 4 numEdges = 0 numCmps = 4)
+net(optlc_net_758) has floating ports (dbId = 271 idx_ = 181 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_759) has floating ports (dbId = 272 idx_ = 182 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_760) has floating ports (dbId = 273 idx_ = 183 numNodes = 3 numEdges = 0 numCmps = 3)
+net(serializer_inst/n18) has floating ports (dbId = 274 idx_ = 184 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n19) has floating ports (dbId = 275 idx_ = 185 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n20) has floating ports (dbId = 276 idx_ = 186 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n21) has floating ports (dbId = 277 idx_ = 187 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n22) has floating ports (dbId = 278 idx_ = 188 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n23) has floating ports (dbId = 279 idx_ = 189 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n24) has floating ports (dbId = 280 idx_ = 190 numNodes = 3 numEdges = 0 numCmps = 3)
+net(serializer_inst/n25) has floating ports (dbId = 281 idx_ = 191 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/n26) has floating ports (dbId = 282 idx_ = 192 numNodes = 3 numEdges = 0 numCmps = 3)
+net(serializer_inst/n27) has floating ports (dbId = 283 idx_ = 193 numNodes = 4 numEdges = 0 numCmps = 4)
+net(serializer_inst/n28) has floating ports (dbId = 284 idx_ = 194 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_761) has floating ports (dbId = 286 idx_ = 195 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_762) has floating ports (dbId = 287 idx_ = 196 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/counter[3]) has floating ports (dbId = 288 idx_ = 197 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_763) has floating ports (dbId = 289 idx_ = 198 numNodes = 2 numEdges = 0 numCmps = 2)
+net(serializer_inst/counter[0]) has floating ports (dbId = 291 idx_ = 199 numNodes = 5 numEdges = 0 numCmps = 5)
+net(optlc_net_764) has floating ports (dbId = 306 idx_ = 202 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_765) has floating ports (dbId = 307 idx_ = 203 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_766) has floating ports (dbId = 308 idx_ = 204 numNodes = 2 numEdges = 0 numCmps = 2)
+net(optlc_net_767) has floating ports (dbId = 309 idx_ = 205 numNodes = 2 numEdges = 0 numCmps = 2)
+
+... and 74 more nets has floating ports 
+
+Total number of nets = 282, of which 0 are not extracted
+Total number of open nets = 274, of which 0 are frozen
+
+Check 282 nets, 274 have Errors
+
+[CHECK OPEN NETS] Elapsed real time: 0:00:00 
+[CHECK OPEN NETS] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[CHECK OPEN NETS] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[CHECK OPEN NETS] Total (MB): Used   67  Alloctr   68  Proc 1654 
+Printing options for 'route.common.*'
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :	 true                
+detail.force_end_on_preferred_grid                      :	 true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+
+Begin full DRC check ...
+
+Information: Using 1 threads for routing. (ZRT-444)
+Checked	1/1 Partitions, Violations =	0
+[DRC CHECK] Elapsed real time: 0:00:00 
+[DRC CHECK] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DRC CHECK] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[DRC CHECK] Total (MB): Used   81  Alloctr   82  Proc 1654 
+Warning: No antenna rules defined, Skip antenna analysis. (ZRT-309)
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+
+
+Total Wire Length =                    549 micron
+Total Number of Contacts =             128
+Total Number of Wires =                101
+Total Number of PtConns =              38
+Total Number of Routed Wires =       101
+Total Routed Wire Length =           544 micron
+Total Number of Routed Contacts =       128
+	Layer          M1 :          0 micron
+	Layer          M2 :         12 micron
+	Layer          M3 :        243 micron
+	Layer          M4 :        292 micron
+	Layer          M5 :          2 micron
+	Layer          M6 :          0 micron
+	Layer          M7 :          0 micron
+	Layer          M8 :          0 micron
+	Layer          M9 :          0 micron
+	Via        VIA45C :          1
+	Via   VIA45C(rot) :          2
+	Via        VIA34C :         44
+	Via   VIA23C(rot) :         41
+	Via        VIA12C :         29
+	Via        VIA12B :         11
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate =  0.00% (0 / 128 vias)
+ 
+    Layer VIA1       =  0.00% (0      / 40      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (40      vias)
+    Layer VIA2       =  0.00% (0      / 41      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (41      vias)
+    Layer VIA3       =  0.00% (0      / 44      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (44      vias)
+    Layer VIA4       =  0.00% (0      / 3       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (3       vias)
+ 
+  Total double via conversion rate    =  0.00% (0 / 128 vias)
+ 
+    Layer VIA1       =  0.00% (0      / 40      vias)
+    Layer VIA2       =  0.00% (0      / 41      vias)
+    Layer VIA3       =  0.00% (0      / 44      vias)
+    Layer VIA4       =  0.00% (0      / 3       vias)
+ 
+  The optimized via conversion rate based on total routed via count =  0.00% (0 / 128 vias)
+ 
+    Layer VIA1       =  0.00% (0      / 40      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (40      vias)
+    Layer VIA2       =  0.00% (0      / 41      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (41      vias)
+    Layer VIA3       =  0.00% (0      / 44      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (44      vias)
+    Layer VIA4       =  0.00% (0      / 3       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (3       vias)
+ 
+
+
+Verify Summary:
+
+Total number of nets = 282, of which 0 are not extracted
+Total number of open nets = 274, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 0
+Total number of antenna violations = no antenna rules defined
+Total number of tie to rail violations = not checked
+Total number of tie to rail directly violations = not checked
+
+

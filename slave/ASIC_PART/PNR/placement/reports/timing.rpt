@@ -1,0 +1,45 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 22:22:52 2025
+****************************************
+
+  Startpoint: spi_slave_inst/deserializer_inst/LOCKUP (positive level-sensitive latch clocked by clk')
+  Endpoint: deserialized_data[8] (output port clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk' (rise edge)                          10.00     10.00
+  clock network delay (ideal)                      1.00     11.00
+
+  spi_slave_inst/deserializer_inst/LOCKUP/CLK (LATCHX1)
+                                                   0.00     11.00 r
+  spi_slave_inst/deserializer_inst/LOCKUP/Q (LATCHX1)
+                                                   0.36     11.36 r
+  U2/Q (MUX21X1)                                   0.30     11.66 r
+  deserialized_data[8] (out)                       0.00     11.66 r
+  data arrival time                                         11.66
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (ideal)                      1.00     21.00
+  clock uncertainty                               -0.15     20.85
+  output external delay                           -3.00     17.85
+  data required time                                        17.85
+  ------------------------------------------------------------------------
+  data required time                                        17.85
+  data arrival time                                        -11.66
+  ------------------------------------------------------------------------
+  slack (MET)                                                6.19
+
+
+1

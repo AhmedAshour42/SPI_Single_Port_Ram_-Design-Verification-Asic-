@@ -1,0 +1,475 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version O-2018.06-SP1 for linux64 - Jul 19, 2018 
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+Initializing gui preferences from file  /home/ICer/.synopsys_dv_prefs.tcl
+#=====================  to run       === dc_shell -f SYN_SDC.tcl | tee dc_run.log
+#===========================================================================
+# ============================================================================
+# SECTION 1: SETUP PATHS AND DIRECTORIES
+# ============================================================================
+# Define paths using variables for easy modification
+set STD_CELLS_DIR "/home/ICer/Downloads/Lib/synopsys/models"
+/home/ICer/Downloads/Lib/synopsys/models
+set RTL_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs
+set REPORT_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/reports"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/reports
+set OUT_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs
+set TOP_DESIGN "spi_slave_spR"
+spi_slave_spR
+set SDC_FILE      "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/SDC.tcl"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/SDC.tcl
+# Create report directory if it doesn't exist
+file mkdir $REPORT_DIR
+puts "Report directory: $REPORT_DIR"
+Report directory: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/reports
+file mkdir $OUT_DIR
+puts "Report directory: $OUT_DIR"
+Report directory: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs
+file
+Error: wrong # args: should be "file subcommand ?arg ...?"
+	Use error_info for more info. (CMD-013)
+# ============================================================================
+# SECTION 2: TECHNOLOGY LIBRARIES SETUP
+# ============================================================================
+# SAED90nm libraries (max_hvt for setup, min for hold, etc.)
+set LIB_TYP "${STD_CELLS_DIR}/saed90nm_typ.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db
+set LIB_MIN "${STD_CELLS_DIR}/saed90nm_min.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db
+set LIB_MAX "${STD_CELLS_DIR}/saed90nm_max.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+# Set target and link libraries (multi-corner)
+set target_library [list  $LIB_TYP $LIB_MIN $LIB_MAX]
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+set link_library [concat * $target_library]
+* /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+# set symbol_library "generic.sdb"  ;# Uncomment if available
+# Set units (match SAED library: ns, pF, etc.)
+set_units -time ns -capacitance pF -resistance kOhm -voltage V -current mA -power mW
+1
+# Report loaded libraries
+puts "========================================"
+========================================
+puts "LIBRARIES LOADED:"
+LIBRARIES LOADED:
+puts " Typical: $LIB_TYP"
+ Typical: /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db
+puts " Min: $LIB_MIN"
+ Min: /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db
+puts " Max: $LIB_MAX"
+ Max: /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+puts "========================================"
+========================================
+# ============================================================================
+# SECTION 3: DESIGN READ AND ELABORATION
+# ============================================================================
+# Set SVF for formal verification (e.g., Formality)
+set_svf $TOP_DESIGN.svf
+1
+# Analyze RTL files (Verilog)
+puts "Analyzing RTL files from: $RTL_DIR"
+Analyzing RTL files from: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs
+analyze -format verilog [glob ${RTL_DIR}/*.v]
+Running PRESTO HDLC
+Compiling source file /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/DEserializer.v
+Compiling source file /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/Ram_single_port.v
+Compiling source file /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/Wrapper.v
+Compiling source file /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/serializer.v
+Compiling source file /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/slave_ram.v
+Compiling source file /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/spi_slave_spR.v
+Compiling source file /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/spi_slave_wrapper.v
+Presto compilation completed successfully.
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+1
+# Elaborate top design
+elaborate $TOP_DESIGN
+Loading db file '/home/synopsys/syn/O-2018.06-SP1/libraries/syn/gtech.db'
+Loading db file '/home/synopsys/syn/O-2018.06-SP1/libraries/syn/standard.sldb'
+  Loading link library 'saed90nm_typ'
+  Loading link library 'saed90nm_min'
+  Loading link library 'saed90nm_max'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully.
+Elaborated 1 design.
+Current design is now 'spi_slave_spR'.
+Information: Building the design 'Ram' instantiated from design 'spi_slave_spR' with
+	the parameters "MEM_DEPTH=256,ADDRESS_SIZE=8". (HDL-193)
+Warning:  /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/Ram_single_port.v:33: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+
+Statistics for case statements in always block at line 20 in file
+	'/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/Ram_single_port.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            33            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine Ram_MEM_DEPTH256_ADDRESS_SIZE8 line 20 in file
+		'/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/Ram_single_port.v'.
+================================================================================
+|    Register Name     |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+================================================================================
+| read_data_active_reg | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|       mem_reg        | Flip-flop | 2048  |  Y  | N  | Y  | N  | N  | N  | N  |
+|     tx_valid_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+| saved_reg_write_reg  | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|     data_out_reg     | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|  saved_reg_read_reg  | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+================================================================================
+Statistics for MUX_OPs
+=======================================================================
+|         block name/line           | Inputs | Outputs | # sel inputs |
+=======================================================================
+| Ram_MEM_DEPTH256_ADDRESS_SIZE8/51 |  256   |    8    |      8       |
+=======================================================================
+Presto compilation completed successfully.
+Information: Building the design 'golden_wrapper'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'spi_slave_wrapper'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'serializer'. (HDL-193)
+
+Inferred memory devices in process
+	in routine serializer line 11 in file
+		'/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/serializer.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      MISO_reg       | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|     counter_reg     | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|  serializer/19   |   8    |    1    |      3       |
+======================================================
+Presto compilation completed successfully.
+Information: Building the design 'DEserializer'. (HDL-193)
+
+Statistics for case statements in always block at line 17 in file
+	'/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/DEserializer.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            47            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine DEserializer line 17 in file
+		'/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/DEserializer.v'.
+===================================================================================
+|      Register Name      |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===================================================================================
+|     enable_Idle_reg     | Flip-flop |   1   |  N  | N  | N  | Y  | N  | N  | N  |
+| enable_hold_address_reg | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|  enable_read_data_reg   | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|        Done_reg         | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+| enable_read_address_reg | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|  enable_write_data_reg  | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|      data_out_reg       | Flip-flop |  10   |  Y  | N  | Y  | N  | N  | N  | N  |
+|       counter_reg       | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+===================================================================================
+Presto compilation completed successfully.
+Information: Building the design 'slave_ram'. (HDL-193)
+
+Statistics for case statements in always block at line 33 in file
+	'/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/slave_ram.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            37            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine slave_ram line 23 in file
+		'/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs/slave_ram.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|  current_state_reg  | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+1
+current_design $TOP_DESIGN
+Current design is 'spi_slave_spR'.
+{spi_slave_spR}
+# Report elaboration stats
+puts "========================================"
+========================================
+puts "DESIGN ELABORATED:"
+DESIGN ELABORATED:
+puts " Design: [get_object_name [current_design]]"
+Current design is 'spi_slave_spR'.
+ Design: spi_slave_spR
+puts " Cells: [sizeof_collection [get_cells *]]"
+ Cells: 2
+puts " Ports: [sizeof_collection [get_ports *]]"
+ Ports: 5
+puts "========================================"
+========================================
+# ============================================================================
+# SECTION 4: DESIGN LINKING AND CHECKING
+# ============================================================================
+# Link design (resolve references)
+link
+
+  Linking design 'spi_slave_spR'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (7 designs)               /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/spi_slave_spR.db, etc
+  saed90nm_typ (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db
+  saed90nm_min (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db
+  saed90nm_max (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+
+1
+if {[link] != 1} {
+    puts "Error: Design linking failed!"
+    exit 1
+}
+
+  Linking design 'spi_slave_spR'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (7 designs)               /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/spi_slave_spR.db, etc
+  saed90nm_typ (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db
+  saed90nm_min (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db
+  saed90nm_max (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+
+# Check design for issues (unresolved refs, etc.)
+check_design > "${REPORT_DIR}/check_design.rpt"
+check_design -summary
+ 
+****************************************
+check_design summary:
+Version:     O-2018.06-SP1
+Date:        Sun Dec 21 18:13:09 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                               2
+    Cells do not drive (LINT-1)                                     2
+--------------------------------------------------------------------------------
+
+Information: Use the 'check_design' command for 
+	 more information about warnings. (LINT-98)
+
+1
+#===========================================================================
+# SECTION 5: SYNTHESIS (SDC)
+#===========================================================================
+if {[file exists $SDC_FILE]} {
+
+    source $SDC_FILE
+
+    puts "Successfully loaded constraints from: $SDC_FILE"
+
+} else {
+
+    puts "Error: SDC file not found at $SDC_FILE"
+
+    exit
+
+}
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Current design is 'spi_slave_spR'.
+Current design is 'spi_slave_spR'.
+Current design is 'spi_slave_spR'.
+Successfully loaded constraints from: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/SDC.tcl
+# ============================================================================
+# SECTION 6: SYNTHESIS (For Design Compiler)
+# ============================================================================
+# Incremental compile to fix violations
+compile -map_effort high -incremental
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | O-2018.06-DWBB_201806.1 |     *     |
+| Licensed DW Building Blocks        |                         |           |
+============================================================================
+
+
+Information: There are 2 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+
+Warning: Operating condition TYPICAL set on design spi_slave_spR has different process,
+voltage and temperatures parameters than the parameters at which target library 
+saed90nm_min is characterized. Delays may be inaccurate as a result. (OPT-998)
+
+  Beginning Pass 1 Mapping  (Incremental)
+  ------------------------
+  Processing 'serializer'
+  Processing 'slave_ram'
+  Processing 'DEserializer'
+  Processing 'Ram_MEM_DEPTH256_ADDRESS_SIZE8'
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+
+  Beginning Mapping Optimizations  (High effort)  (Incremental)
+  -------------------------------
+
+  Beginning Incremental Implementation Selection
+  ----------------------------------------------
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:17  111745.8      0.00       0.0   12452.8                          
+    0:00:19  158401.8      0.00       0.0    3423.5                          
+    0:00:19  158355.8      0.00       0.0    3430.2                          
+
+
+  Beginning Design Rule Fixing  (max_transition)  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:19  158355.8      0.00       0.0    3430.2                          
+    0:00:19  158853.4      0.00       0.0    3066.4 ram_inst/n106            
+    0:00:19  159207.3      0.00       0.0    2825.5 ram_inst/n12             
+    0:00:20  159505.9      0.00       0.0    2675.8 ram_inst/n567            
+    0:00:20  159837.7      0.00       0.0    2565.3 ram_inst/n502            
+    0:00:20  160169.5      0.00       0.0    2454.8 ram_inst/n461            
+    0:00:20  160501.2      0.00       0.0    2344.2 ram_inst/n420            
+    0:00:20  160833.0      0.00       0.0    2233.7 ram_inst/n378            
+    0:00:21  161164.8      0.00       0.0    2123.2 ram_inst/n335            
+    0:00:21  161496.6      0.00       0.0    2012.7 ram_inst/n293            
+    0:00:21  161828.4      0.00       0.0    1902.1 ram_inst/n251            
+    0:00:21  162160.1      0.00       0.0    1791.6 ram_inst/n209            
+    0:00:21  162491.9      0.00       0.0    1681.1 ram_inst/n166            
+    0:00:21  162823.7      0.00       0.0    1570.6 ram_inst/n125            
+    0:00:21  163155.5      0.00       0.0    1460.1 ram_inst/n82             
+    0:00:22  163487.2      0.00       0.0    1349.5 ram_inst/n32             
+    0:00:22  163713.9      0.00       0.0    1249.2 ram_inst/net47838        
+    0:00:22  164045.7      0.00       0.0    1154.9 ram_inst/n526            
+    0:00:22  164377.5      0.00       0.0    1060.7 ram_inst/n483            
+    0:00:22  164709.3      0.00       0.0     966.4 ram_inst/n441            
+    0:00:23  165041.1      0.00       0.0     872.2 ram_inst/n399            
+    0:00:23  165372.8      0.00       0.0     777.9 ram_inst/n358            
+    0:00:23  165688.0      0.00       0.0     688.4 ram_inst/n14             
+    0:00:23  166019.8      0.00       0.0     594.2 ram_inst/n70             
+    0:00:23  166351.6      0.00       0.0     499.9 ram_inst/n114            
+    0:00:23  166683.3      0.00       0.0     405.7 ram_inst/n155            
+    0:00:23  167015.1      0.00       0.0     311.4 ram_inst/n197            
+    0:00:24  167346.9      0.00       0.0     217.2 ram_inst/n239            
+    0:00:24  167678.7      0.00       0.0     123.0 ram_inst/n282            
+    0:00:24  167999.4      0.00       0.0      20.9 ram_inst/net47843        
+    0:00:24  168067.6      0.00       0.0       9.2 MOSI                     
+    0:00:24  168112.7      0.00       0.0       0.0                          
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Warning: Design 'spi_slave_spR' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+     Net 'golden_inst/spi_slave_inst/slave_ram_inst/clk': 2102 load(s), 1 driver(s)
+1
+##################### Close Formality Setup file ###########################
+set_svf -off
+1
+############################################################################
+# ============================================================================
+# SECTION 7: REPORTS (Comprehensive STA Reports)
+# ============================================================================
+# Clock and port reports
+report_clock -skew -attributes > "${REPORT_DIR}/clocks.rpt"
+report_port -verbose > "${REPORT_DIR}/ports.rpt"
+report_case_analysis > "${REPORT_DIR}/case_analysis.rpt"
+# Timing reports (setup/hold, full and violated)
+report_timing -delay max -max_paths 100 -significant_digits 4 -path_type full_clock_expanded > "${REPORT_DIR}/setup_timing.rpt"
+report_timing -delay min -max_paths 100 -significant_digits 4 -path_type full_clock_expanded > "${REPORT_DIR}/hold_timing.rpt"
+report_timing -delay max -slack_lesser_than 0 -max_paths 100 -significant_digits 4 > "${REPORT_DIR}/violated_setup.rpt"
+report_timing -delay min -slack_lesser_than 0 -max_paths 100 -significant_digits 4 > "${REPORT_DIR}/violated_hold.rpt"
+# Path-specific reports (input-reg, reg-output, reg-reg)
+set reg_cells [get_cells -hierarchical -filter "is_sequential==true"]
+{ram_inst/read_data_active_reg ram_inst/tx_valid_reg ram_inst/saved_reg_write_reg[7] ram_inst/saved_reg_write_reg[6] ram_inst/saved_reg_write_reg[5] ram_inst/saved_reg_write_reg[4] ram_inst/saved_reg_write_reg[3] ram_inst/saved_reg_write_reg[2] ram_inst/saved_reg_write_reg[1] ram_inst/saved_reg_write_reg[0] ram_inst/mem_reg[12][7] ram_inst/mem_reg[12][6] ram_inst/mem_reg[12][5] ram_inst/mem_reg[12][4] ram_inst/mem_reg[12][3] ram_inst/mem_reg[12][2] ram_inst/mem_reg[12][1] ram_inst/mem_reg[12][0] ram_inst/mem_reg[28][7] ram_inst/mem_reg[28][6] ram_inst/mem_reg[28][5] ram_inst/mem_reg[28][4] ram_inst/mem_reg[28][3] ram_inst/mem_reg[28][2] ram_inst/mem_reg[28][1] ram_inst/mem_reg[28][0] ram_inst/mem_reg[44][7] ram_inst/mem_reg[44][6] ram_inst/mem_reg[44][5] ram_inst/mem_reg[44][4] ram_inst/mem_reg[44][3] ram_inst/mem_reg[44][2] ram_inst/mem_reg[44][1] ram_inst/mem_reg[44][0] ram_inst/mem_reg[60][7] ram_inst/mem_reg[60][6] ram_inst/mem_reg[60][5] ram_inst/mem_reg[60][4] ram_inst/mem_reg[60][3] ram_inst/mem_reg[60][2] ram_inst/mem_reg[60][1] ram_inst/mem_reg[60][0] ram_inst/mem_reg[76][7] ram_inst/mem_reg[76][6] ram_inst/mem_reg[76][5] ram_inst/mem_reg[76][4] ram_inst/mem_reg[76][3] ram_inst/mem_reg[76][2] ram_inst/mem_reg[76][1] ram_inst/mem_reg[76][0] ram_inst/mem_reg[92][7] ram_inst/mem_reg[92][6] ram_inst/mem_reg[92][5] ram_inst/mem_reg[92][4] ram_inst/mem_reg[92][3] ram_inst/mem_reg[92][2] ram_inst/mem_reg[92][1] ram_inst/mem_reg[92][0] ram_inst/mem_reg[108][7] ram_inst/mem_reg[108][6] ram_inst/mem_reg[108][5] ram_inst/mem_reg[108][4] ram_inst/mem_reg[108][3] ram_inst/mem_reg[108][2] ram_inst/mem_reg[108][1] ram_inst/mem_reg[108][0] ram_inst/mem_reg[124][7] ram_inst/mem_reg[124][6] ram_inst/mem_reg[124][5] ram_inst/mem_reg[124][4] ram_inst/mem_reg[124][3] ram_inst/mem_reg[124][2] ram_inst/mem_reg[124][1] ram_inst/mem_reg[124][0] ram_inst/mem_reg[140][7] ram_inst/mem_reg[140][6] ram_inst/mem_reg[140][5] ram_inst/mem_reg[140][4] ram_inst/mem_reg[140][3] ram_inst/mem_reg[140][2] ram_inst/mem_reg[140][1] ram_inst/mem_reg[140][0] ram_inst/mem_reg[156][7] ram_inst/mem_reg[156][6] ram_inst/mem_reg[156][5] ram_inst/mem_reg[156][4] ram_inst/mem_reg[156][3] ram_inst/mem_reg[156][2] ram_inst/mem_reg[156][1] ram_inst/mem_reg[156][0] ram_inst/mem_reg[172][7] ram_inst/mem_reg[172][6] ram_inst/mem_reg[172][5] ram_inst/mem_reg[172][4] ram_inst/mem_reg[172][3] ram_inst/mem_reg[172][2] ram_inst/mem_reg[172][1] ram_inst/mem_reg[172][0] ram_inst/mem_reg[188][7] ram_inst/mem_reg[188][6] ...}
+set reg_data_pins [get_pins -of_objects $reg_cells -filter "direction==in && (name==D || name==SI)"]  ;# Handle scan-enabled FFs
+{ram_inst/read_data_active_reg/D ram_inst/tx_valid_reg/D ram_inst/saved_reg_write_reg[7]/D ram_inst/saved_reg_write_reg[6]/D ram_inst/saved_reg_write_reg[5]/D ram_inst/saved_reg_write_reg[4]/D ram_inst/saved_reg_write_reg[3]/D ram_inst/saved_reg_write_reg[2]/D ram_inst/saved_reg_write_reg[1]/D ram_inst/saved_reg_write_reg[0]/D ram_inst/mem_reg[12][7]/D ram_inst/mem_reg[12][6]/D ram_inst/mem_reg[12][5]/D ram_inst/mem_reg[12][4]/D ram_inst/mem_reg[12][3]/D ram_inst/mem_reg[12][2]/D ram_inst/mem_reg[12][1]/D ram_inst/mem_reg[12][0]/D ram_inst/mem_reg[28][7]/D ram_inst/mem_reg[28][6]/D ram_inst/mem_reg[28][5]/D ram_inst/mem_reg[28][4]/D ram_inst/mem_reg[28][3]/D ram_inst/mem_reg[28][2]/D ram_inst/mem_reg[28][1]/D ram_inst/mem_reg[28][0]/D ram_inst/mem_reg[44][7]/D ram_inst/mem_reg[44][6]/D ram_inst/mem_reg[44][5]/D ram_inst/mem_reg[44][4]/D ram_inst/mem_reg[44][3]/D ram_inst/mem_reg[44][2]/D ram_inst/mem_reg[44][1]/D ram_inst/mem_reg[44][0]/D ram_inst/mem_reg[60][7]/D ram_inst/mem_reg[60][6]/D ram_inst/mem_reg[60][5]/D ram_inst/mem_reg[60][4]/D ram_inst/mem_reg[60][3]/D ram_inst/mem_reg[60][2]/D ram_inst/mem_reg[60][1]/D ram_inst/mem_reg[60][0]/D ram_inst/mem_reg[76][7]/D ram_inst/mem_reg[76][6]/D ram_inst/mem_reg[76][5]/D ram_inst/mem_reg[76][4]/D ram_inst/mem_reg[76][3]/D ram_inst/mem_reg[76][2]/D ram_inst/mem_reg[76][1]/D ram_inst/mem_reg[76][0]/D ram_inst/mem_reg[92][7]/D ram_inst/mem_reg[92][6]/D ram_inst/mem_reg[92][5]/D ram_inst/mem_reg[92][4]/D ram_inst/mem_reg[92][3]/D ram_inst/mem_reg[92][2]/D ram_inst/mem_reg[92][1]/D ram_inst/mem_reg[92][0]/D ram_inst/mem_reg[108][7]/D ram_inst/mem_reg[108][6]/D ram_inst/mem_reg[108][5]/D ram_inst/mem_reg[108][4]/D ram_inst/mem_reg[108][3]/D ram_inst/mem_reg[108][2]/D ram_inst/mem_reg[108][1]/D ram_inst/mem_reg[108][0]/D ram_inst/mem_reg[124][7]/D ram_inst/mem_reg[124][6]/D ram_inst/mem_reg[124][5]/D ram_inst/mem_reg[124][4]/D ram_inst/mem_reg[124][3]/D ram_inst/mem_reg[124][2]/D ram_inst/mem_reg[124][1]/D ram_inst/mem_reg[124][0]/D ram_inst/mem_reg[140][7]/D ram_inst/mem_reg[140][6]/D ram_inst/mem_reg[140][5]/D ram_inst/mem_reg[140][4]/D ram_inst/mem_reg[140][3]/D ram_inst/mem_reg[140][2]/D ram_inst/mem_reg[140][1]/D ram_inst/mem_reg[140][0]/D ram_inst/mem_reg[156][7]/D ram_inst/mem_reg[156][6]/D ram_inst/mem_reg[156][5]/D ram_inst/mem_reg[156][4]/D ram_inst/mem_reg[156][3]/D ram_inst/mem_reg[156][2]/D ram_inst/mem_reg[156][1]/D ram_inst/mem_reg[156][0]/D ram_inst/mem_reg[172][7]/D ram_inst/mem_reg[172][6]/D ram_inst/mem_reg[172][5]/D ram_inst/mem_reg[172][4]/D ram_inst/mem_reg[172][3]/D ram_inst/mem_reg[172][2]/D ram_inst/mem_reg[172][1]/D ram_inst/mem_reg[172][0]/D ram_inst/mem_reg[188][7]/D ram_inst/mem_reg[188][6]/D ...}
+set reg_output_pins [get_pins -of_objects $reg_cells -filter "direction==out && name==Q"]
+{ram_inst/read_data_active_reg/Q ram_inst/tx_valid_reg/Q ram_inst/saved_reg_write_reg[7]/Q ram_inst/saved_reg_write_reg[6]/Q ram_inst/saved_reg_write_reg[5]/Q ram_inst/saved_reg_write_reg[4]/Q ram_inst/saved_reg_write_reg[3]/Q ram_inst/saved_reg_write_reg[2]/Q ram_inst/saved_reg_write_reg[1]/Q ram_inst/saved_reg_write_reg[0]/Q ram_inst/mem_reg[12][7]/Q ram_inst/mem_reg[12][6]/Q ram_inst/mem_reg[12][5]/Q ram_inst/mem_reg[12][4]/Q ram_inst/mem_reg[12][3]/Q ram_inst/mem_reg[12][2]/Q ram_inst/mem_reg[12][1]/Q ram_inst/mem_reg[12][0]/Q ram_inst/mem_reg[28][7]/Q ram_inst/mem_reg[28][6]/Q ram_inst/mem_reg[28][5]/Q ram_inst/mem_reg[28][4]/Q ram_inst/mem_reg[28][3]/Q ram_inst/mem_reg[28][2]/Q ram_inst/mem_reg[28][1]/Q ram_inst/mem_reg[28][0]/Q ram_inst/mem_reg[44][7]/Q ram_inst/mem_reg[44][6]/Q ram_inst/mem_reg[44][5]/Q ram_inst/mem_reg[44][4]/Q ram_inst/mem_reg[44][3]/Q ram_inst/mem_reg[44][2]/Q ram_inst/mem_reg[44][1]/Q ram_inst/mem_reg[44][0]/Q ram_inst/mem_reg[60][7]/Q ram_inst/mem_reg[60][6]/Q ram_inst/mem_reg[60][5]/Q ram_inst/mem_reg[60][4]/Q ram_inst/mem_reg[60][3]/Q ram_inst/mem_reg[60][2]/Q ram_inst/mem_reg[60][1]/Q ram_inst/mem_reg[60][0]/Q ram_inst/mem_reg[76][7]/Q ram_inst/mem_reg[76][6]/Q ram_inst/mem_reg[76][5]/Q ram_inst/mem_reg[76][4]/Q ram_inst/mem_reg[76][3]/Q ram_inst/mem_reg[76][2]/Q ram_inst/mem_reg[76][1]/Q ram_inst/mem_reg[76][0]/Q ram_inst/mem_reg[92][7]/Q ram_inst/mem_reg[92][6]/Q ram_inst/mem_reg[92][5]/Q ram_inst/mem_reg[92][4]/Q ram_inst/mem_reg[92][3]/Q ram_inst/mem_reg[92][2]/Q ram_inst/mem_reg[92][1]/Q ram_inst/mem_reg[92][0]/Q ram_inst/mem_reg[108][7]/Q ram_inst/mem_reg[108][6]/Q ram_inst/mem_reg[108][5]/Q ram_inst/mem_reg[108][4]/Q ram_inst/mem_reg[108][3]/Q ram_inst/mem_reg[108][2]/Q ram_inst/mem_reg[108][1]/Q ram_inst/mem_reg[108][0]/Q ram_inst/mem_reg[124][7]/Q ram_inst/mem_reg[124][6]/Q ram_inst/mem_reg[124][5]/Q ram_inst/mem_reg[124][4]/Q ram_inst/mem_reg[124][3]/Q ram_inst/mem_reg[124][2]/Q ram_inst/mem_reg[124][1]/Q ram_inst/mem_reg[124][0]/Q ram_inst/mem_reg[140][7]/Q ram_inst/mem_reg[140][6]/Q ram_inst/mem_reg[140][5]/Q ram_inst/mem_reg[140][4]/Q ram_inst/mem_reg[140][3]/Q ram_inst/mem_reg[140][2]/Q ram_inst/mem_reg[140][1]/Q ram_inst/mem_reg[140][0]/Q ram_inst/mem_reg[156][7]/Q ram_inst/mem_reg[156][6]/Q ram_inst/mem_reg[156][5]/Q ram_inst/mem_reg[156][4]/Q ram_inst/mem_reg[156][3]/Q ram_inst/mem_reg[156][2]/Q ram_inst/mem_reg[156][1]/Q ram_inst/mem_reg[156][0]/Q ram_inst/mem_reg[172][7]/Q ram_inst/mem_reg[172][6]/Q ram_inst/mem_reg[172][5]/Q ram_inst/mem_reg[172][4]/Q ram_inst/mem_reg[172][3]/Q ram_inst/mem_reg[172][2]/Q ram_inst/mem_reg[172][1]/Q ram_inst/mem_reg[172][0]/Q ram_inst/mem_reg[188][7]/Q ram_inst/mem_reg[188][6]/Q ...}
+report_timing -delay max -from [all_inputs] -to $reg_data_pins -max_paths 5 > "${REPORT_DIR}/input2reg.rpt"
+report_timing -delay max -from $reg_output_pins -to [all_outputs] -max_paths 5 > "${REPORT_DIR}/reg2output.rpt"
+report_timing -delay max -from $reg_output_pins -to $reg_data_pins -max_paths 5 > "${REPORT_DIR}/reg2reg.rpt"
+# Constraint and violation reports
+report_constraint -all_violators -verbose > "${REPORT_DIR}/constraint_violators.rpt"
+report_constraint -all -verbose > "${REPORT_DIR}/all_constraints.rpt"
+# Clock and exception reports
+report_clock_gating > "${REPORT_DIR}/clock_gating.rpt"
+report_clock_timing -type latency > "${REPORT_DIR}/clock_latency.rpt"
+# Design stats
+report_path_group > "${REPORT_DIR}/path_groups.rpt"
+report_design > "${REPORT_DIR}/design_stats.rpt"
+report_hierarchy > "${REPORT_DIR}/hierarchy.rpt"
+report_reference -hierarchy > "${REPORT_DIR}/cell_references.rpt"
+check_design > "${REPORT_DIR}/design_checks.rpt"
+check_timing > "${REPORT_DIR}/timing_checks.rpt"
+# ============================================================================
+# SECTION 8: OUTPUT FILES
+# ============================================================================
+# Save synthesized design
+write -format ddc -hierarchy -output "${OUT_DIR}/spi_slave_spR.ddc"
+Writing ddc file '/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR.ddc'.
+1
+# Save SDC and netlist
+write_sdc -version 2.1 "${OUT_DIR}/spi_slave_spR.sdc"
+1
+write -format verilog -hierarchy -output "${OUT_DIR}/spi_slave_spR_netlist.v"
+Writing verilog file '/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR_netlist.v'.
+1
+# Exit on timing errors (optional)
+if {[sizeof_collection [get_timing_paths -slack_lesser_than 0]] > 0} {
+    puts "Warning: Timing violations exist! Check reports."
+} else {
+    puts "Synthesis and STA Complete! No violations."
+}
+Synthesis and STA Complete! No violations.
+dc_shell> 
+Memory usage for main task 210 Mbytes.
+Memory usage for this session 210 Mbytes.
+CPU usage for this session 52 seconds ( 0.01 hours ).
+
+Thank you...

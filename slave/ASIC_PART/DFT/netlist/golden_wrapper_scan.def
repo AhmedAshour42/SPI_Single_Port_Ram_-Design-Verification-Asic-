@@ -1,0 +1,52 @@
+VERSION 5.5 ;
+NAMESCASESENSITIVE ON ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN golden_wrapper ;
+
+SCANCHAINS 3 ;
+
+- 1
++ START PIN SI
++ FLOATING serializer_inst/counter_reg[0] ( IN SI ) ( OUT Q )
+           serializer_inst/counter_reg[1] ( IN SI ) ( OUT Q )
+           serializer_inst/counter_reg[2] ( IN SI ) ( OUT QN )
+           serializer_inst/counter_reg[3] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/Done_reg ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/counter_reg[0] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/counter_reg[1] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/counter_reg[2] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/counter_reg[3] ( IN SI ) ( OUT QN )
+           serializer_inst/MISO_reg ( IN SI ) ( OUT Q )
++ PARTITION scan_clk_3_3
++ STOP serializer_inst/LOCKUP D ;
+
+- 2
++ START PIN test_si2
++ FLOATING spi_slave_inst/deserializer_inst/data_out_reg[0] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/data_out_reg[1] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/data_out_reg[2] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/data_out_reg[3] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/data_out_reg[4] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/data_out_reg[5] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/data_out_reg[6] ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/data_out_reg[7] ( IN SI ) ( OUT QN )
++ PARTITION scan_clk_3_3
++ STOP spi_slave_inst/deserializer_inst/data_out_reg[8] SI ;
+
+- 3
++ START PIN test_si3
++ FLOATING spi_slave_inst/deserializer_inst/enable_Idle_reg ( IN SI ) ( OUT Q )
+           spi_slave_inst/deserializer_inst/enable_hold_address_reg ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/enable_read_address_reg ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/enable_read_data_reg ( IN SI ) ( OUT QN )
+           spi_slave_inst/deserializer_inst/enable_write_data_reg ( IN SI ) ( OUT QN )
+           spi_slave_inst/slave_ram_inst/current_state_reg[0] ( IN SI ) ( OUT QN )
+           spi_slave_inst/slave_ram_inst/current_state_reg[1] ( IN SI ) ( OUT QN )
+           spi_slave_inst/slave_ram_inst/current_state_reg[2] ( IN SI ) ( OUT QN )
++ PARTITION scan_clk_3_3
++ STOP spi_slave_inst/deserializer_inst/data_out_reg[9] SI ;
+
+END SCANCHAINS
+
+END DESIGN

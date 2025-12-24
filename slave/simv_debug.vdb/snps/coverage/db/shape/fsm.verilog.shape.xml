@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!DOCTYPE cov SYSTEM "ucdb_fsm.dtd">
+  <fsm count="0"  noconst="0"  >
+    <ucapi_version  major_ver="13"  minor_ver="1"  patch_str="O-2018.09-1"  />
+      <fsmdef file="164"  name="slave_ram"  lib=""  parameterized="1"  >
+        <fsmshape >
+          <fsmfsm name="current_state"  id="0"  width="3"  line="25"  chksum="842897056"  >
+            <state name="HOLD_ADDRESS"  value="parameterized"  id="0"  flag="L"  line="40"  />
+            <state name="IDLE"  value="parameterized"  id="1"  flag="L"  line="25"  />
+            <state name="READ_ADDRESS"  value="parameterized"  id="2"  flag="L"  line="46"  />
+            <state name="READ_DATA"  value="parameterized"  id="3"  flag="L"  line="49"  />
+            <state name="WRITE_DATA"  value="parameterized"  id="4"  flag="L"  line="43"  />
+
+            <transition fromid="0"  toid="1"  flag="L"  line="25"  />
+            
+            <transition fromid="1"  toid="0"  flag="L"  line="40"  />
+            <transition fromid="1"  toid="2"  flag="L"  line="46"  />
+            <transition fromid="1"  toid="3"  flag="L"  line="49"  />
+            <transition fromid="1"  toid="4"  flag="L"  line="43"  />
+            
+            <transition fromid="2"  toid="1"  flag="L"  line="25"  />
+            
+            <transition fromid="3"  toid="1"  flag="L"  line="25"  />
+            
+            <transition fromid="4"  toid="1"  flag="L"  line="25"  />
+            
+          </fsmfsm>
+        </fsmshape>
+        <fsminst name="top.uut.spi_slave_inst.slave_ram_inst"  />
+      </fsmdef>
+          <metric_sig chksum="65346B85311F2B356F944DB142EE5F5060E09C14"  />
+    </fsm>

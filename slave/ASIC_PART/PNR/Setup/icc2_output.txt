@@ -1,0 +1,25 @@
+
+icc2_shell> puts "==============================================="
+===============================================
+icc2_shell> puts "STARTING FLOORPLAN CREATION FOR SLAVE DESIGN"
+STARTING FLOORPLAN CREATION FOR SLAVE DESIGN
+icc2_shell> puts "==============================================="
+===============================================
+icc2_shell> 
+icc2_shell> set design "Slave"
+Slave
+icc2_shell> set design_lib_path "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+icc2_shell> # Remove lock file if exists
+icc2_shell> set lock_file "${design_lib_path}/Slave.dlib/Slave_setup/design.ndm.lock"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup/Slave.dlib/Slave_setup/design.ndm.lock
+icc2_shell> 
+? ? ? ? ? 
+icc2_shell> if {[file exists $lock_file]} {
+    puts "INFO: Removing lock file: $lock_file"
+    sh rm -f $lock_file
+} else {
+    puts "INFO: No lock file found at: $lock_file"
+}
+INFO: No lock file found at: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup/Slave.dlib/Slave_setup/design.ndm.lock
+icc2_shell> 

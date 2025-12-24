@@ -1,0 +1,237 @@
+ 
+****************************************
+Report : Scan path
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:06 2025
+****************************************
+
+========================================
+TEST MODE: Internal_scan
+VIEW     : Existing DFT
+========================================
+
+========================================
+AS SPECIFIED BY USER
+========================================
+
+
+========================================
+AS BUILT BY insert_dft
+========================================
+
+Scan_path    Len   ScanDataIn  ScanDataOut ScanEnable  MasterClock SlaveClock
+-----------  ----- ----------- ----------- ----------- ----------- -----------
+I 1          10    SI          SO          SE          scan_clk    -
+I 2          10    test_si2    test_so2    SE          scan_clk    -
+I 3          10    test_si3    test_so3    SE          scan_clk    -
+I 4          10    test_si4    test_so4    SE          scan_clk    -
+I 5          10    test_si5    test_so5    SE          scan_clk    -
+I 6          10    test_si6    test_so6    SE          scan_clk    -
+I 7          10    test_si7    test_so7    SE          scan_clk    -
+I 8          10    test_si8    test_so8    SE          scan_clk    -
+I 9          10    test_si9    test_so9    SE          scan_clk    -
+I 10         10    test_si10   test_so10   SE          scan_clk    -
+I 11         10    test_si11   test_so11   SE          scan_clk    -
+I 12         10    test_si12   test_so12   SE          scan_clk    -
+I 13         10    test_si13   test_so13   SE          scan_clk    -
+I 14         10    test_si14   test_so14   SE          scan_clk    -
+I 15         10    test_si15   test_so15   SE          scan_clk    -
+I 16         10    test_si16   test_so16   SE          scan_clk    -
+I 17         10    test_si17   test_so17   SE          scan_clk    -
+I 18         10    test_si18   test_so18   SE          scan_clk    -
+I 19         10    test_si19   test_so19   SE          scan_clk    -
+I 20         10    test_si20   test_so20   SE          scan_clk    -
+I 21         10    test_si21   test_so21   SE          scan_clk    -
+I 22         10    test_si22   test_so22   SE          scan_clk    -
+I 23         10    test_si23   test_so23   SE          scan_clk    -
+I 24         10    test_si24   test_so24   SE          scan_clk    -
+I 25         10    test_si25   test_so25   SE          scan_clk    -
+I 26         10    test_si26   test_so26   SE          scan_clk    -
+I 27         10    test_si27   test_so27   SE          scan_clk    -
+I 28         10    test_si28   test_so28   SE          scan_clk    -
+I 29         10    test_si29   test_so29   SE          scan_clk    -
+I 30         10    test_si30   test_so30   SE          scan_clk    -
+I 31         10    test_si31   test_so31   SE          scan_clk    -
+I 32         10    test_si32   test_so32   SE          scan_clk    -
+I 33         10    test_si33   test_so33   SE          scan_clk    -
+I 34         10    test_si34   test_so34   SE          scan_clk    -
+I 35         10    test_si35   test_so35   SE          scan_clk    -
+I 36         10    test_si36   test_so36   SE          scan_clk    -
+I 37         10    test_si37   test_so37   SE          scan_clk    -
+I 38         10    test_si38   test_so38   SE          scan_clk    -
+I 39         10    test_si39   test_so39   SE          scan_clk    -
+I 40         10    test_si40   test_so40   SE          scan_clk    -
+I 41         10    test_si41   test_so41   SE          scan_clk    -
+I 42         10    test_si42   test_so42   SE          scan_clk    -
+I 43         10    test_si43   test_so43   SE          scan_clk    -
+I 44         10    test_si44   test_so44   SE          scan_clk    -
+I 45         10    test_si45   test_so45   SE          scan_clk    -
+I 46         10    test_si46   test_so46   SE          scan_clk    -
+I 47         10    test_si47   test_so47   SE          scan_clk    -
+I 48         10    test_si48   test_so48   SE          scan_clk    -
+I 49         10    test_si49   test_so49   SE          scan_clk    -
+I 50         10    test_si50   test_so50   SE          scan_clk    -
+I 51         10    test_si51   test_so51   SE          scan_clk    -
+I 52         10    test_si52   test_so52   SE          scan_clk    -
+I 53         10    test_si53   test_so53   SE          scan_clk    -
+I 54         10    test_si54   test_so54   SE          scan_clk    -
+I 55         10    test_si55   test_so55   SE          scan_clk    -
+I 56         10    test_si56   test_so56   SE          scan_clk    -
+I 57         10    test_si57   test_so57   SE          scan_clk    -
+I 58         10    test_si58   test_so58   SE          scan_clk    -
+I 59         10    test_si59   test_so59   SE          scan_clk    -
+I 60         10    test_si60   test_so60   SE          scan_clk    -
+I 61         10    test_si61   test_so61   SE          scan_clk    -
+I 62         10    test_si62   test_so62   SE          scan_clk    -
+I 63         10    test_si63   test_so63   SE          scan_clk    -
+I 64         10    test_si64   test_so64   SE          scan_clk    -
+I 65         10    test_si65   test_so65   SE          scan_clk    -
+I 66         10    test_si66   test_so66   SE          scan_clk    -
+I 67         10    test_si67   test_so67   SE          scan_clk    -
+I 68         10    test_si68   test_so68   SE          scan_clk    -
+I 69         10    test_si69   test_so69   SE          scan_clk    -
+I 70         10    test_si70   test_so70   SE          scan_clk    -
+I 71         10    test_si71   test_so71   SE          scan_clk    -
+I 72         10    test_si72   test_so72   SE          scan_clk    -
+I 73         10    test_si73   test_so73   SE          scan_clk    -
+I 74         10    test_si74   test_so74   SE          scan_clk    -
+I 75         10    test_si75   test_so75   SE          scan_clk    -
+I 76         10    test_si76   test_so76   SE          scan_clk    -
+I 77         10    test_si77   test_so77   SE          scan_clk    -
+I 78         10    test_si78   test_so78   SE          scan_clk    -
+I 79         10    test_si79   test_so79   SE          scan_clk    -
+I 80         10    test_si80   test_so80   SE          scan_clk    -
+I 81         10    test_si81   test_so81   SE          scan_clk    -
+I 82         10    test_si82   test_so82   SE          scan_clk    -
+I 83         10    test_si83   test_so83   SE          scan_clk    -
+I 84         10    test_si84   test_so84   SE          scan_clk    -
+I 85         10    test_si85   test_so85   SE          scan_clk    -
+I 86         10    test_si86   test_so86   SE          scan_clk    -
+I 87         10    test_si87   test_so87   SE          scan_clk    -
+I 88         10    test_si88   test_so88   SE          scan_clk    -
+I 89         10    test_si89   test_so89   SE          scan_clk    -
+I 90         10    test_si90   test_so90   SE          scan_clk    -
+I 91         10    test_si91   test_so91   SE          scan_clk    -
+I 92         10    test_si92   test_so92   SE          scan_clk    -
+I 93         10    test_si93   test_so93   SE          scan_clk    -
+I 94         10    test_si94   test_so94   SE          scan_clk    -
+I 95         10    test_si95   test_so95   SE          scan_clk    -
+I 96         10    test_si96   test_so96   SE          scan_clk    -
+I 97         10    test_si97   test_so97   SE          scan_clk    -
+I 98         10    test_si98   test_so98   SE          scan_clk    -
+I 99         10    test_si99   test_so99   SE          scan_clk    -
+I 100        10    test_si100  test_so100  SE          scan_clk    -
+I 101        10    test_si101  test_so101  SE          scan_clk    -
+I 102        10    test_si102  test_so102  SE          scan_clk    -
+I 103        10    test_si103  test_so103  SE          scan_clk    -
+I 104        10    test_si104  test_so104  SE          scan_clk    -
+I 105        10    test_si105  test_so105  SE          scan_clk    -
+I 106        10    test_si106  test_so106  SE          scan_clk    -
+I 107        10    test_si107  test_so107  SE          scan_clk    -
+I 108        10    test_si108  test_so108  SE          scan_clk    -
+I 109        10    test_si109  test_so109  SE          scan_clk    -
+I 110        10    test_si110  test_so110  SE          scan_clk    -
+I 111        10    test_si111  test_so111  SE          scan_clk    -
+I 112        10    test_si112  test_so112  SE          scan_clk    -
+I 113        10    test_si113  test_so113  SE          scan_clk    -
+I 114        10    test_si114  test_so114  SE          scan_clk    -
+I 115        10    test_si115  test_so115  SE          scan_clk    -
+I 116        10    test_si116  test_so116  SE          scan_clk    -
+I 117        10    test_si117  test_so117  SE          scan_clk    -
+I 118        10    test_si118  test_so118  SE          scan_clk    -
+I 119        10    test_si119  test_so119  SE          scan_clk    -
+I 120        10    test_si120  test_so120  SE          scan_clk    -
+I 121        10    test_si121  test_so121  SE          scan_clk    -
+I 122        10    test_si122  test_so122  SE          scan_clk    -
+I 123        10    test_si123  test_so123  SE          scan_clk    -
+I 124        10    test_si124  test_so124  SE          scan_clk    -
+I 125        10    test_si125  test_so125  SE          scan_clk    -
+I 126        10    test_si126  test_so126  SE          scan_clk    -
+I 127        10    test_si127  test_so127  SE          scan_clk    -
+I 128        10    test_si128  test_so128  SE          scan_clk    -
+I 129        10    test_si129  test_so129  SE          scan_clk    -
+I 130        10    test_si130  test_so130  SE          scan_clk    -
+I 131        10    test_si131  test_so131  SE          scan_clk    -
+I 132        10    test_si132  test_so132  SE          scan_clk    -
+I 133        10    test_si133  test_so133  SE          scan_clk    -
+I 134        10    test_si134  test_so134  SE          scan_clk    -
+I 135        10    test_si135  test_so135  SE          scan_clk    -
+I 136        10    test_si136  test_so136  SE          scan_clk    -
+I 137        10    test_si137  test_so137  SE          scan_clk    -
+I 138        10    test_si138  test_so138  SE          scan_clk    -
+I 139        10    test_si139  test_so139  SE          scan_clk    -
+I 140        10    test_si140  test_so140  SE          scan_clk    -
+I 141        10    test_si141  test_so141  SE          scan_clk    -
+I 142        10    test_si142  test_so142  SE          scan_clk    -
+I 143        10    test_si143  test_so143  SE          scan_clk    -
+I 144        10    test_si144  test_so144  SE          scan_clk    -
+I 145        10    test_si145  test_so145  SE          scan_clk    -
+I 146        10    test_si146  test_so146  SE          scan_clk    -
+I 147        10    test_si147  test_so147  SE          scan_clk    -
+I 148        10    test_si148  test_so148  SE          scan_clk    -
+I 149        10    test_si149  test_so149  SE          scan_clk    -
+I 150        10    test_si150  test_so150  SE          scan_clk    -
+I 151        10    test_si151  test_so151  SE          scan_clk    -
+I 152        10    test_si152  test_so152  SE          scan_clk    -
+I 153        10    test_si153  test_so153  SE          scan_clk    -
+I 154        10    test_si154  test_so154  SE          scan_clk    -
+I 155        10    test_si155  test_so155  SE          scan_clk    -
+I 156        10    test_si156  test_so156  SE          scan_clk    -
+I 157        10    test_si157  test_so157  SE          scan_clk    -
+I 158        10    test_si158  test_so158  SE          scan_clk    -
+I 159        10    test_si159  test_so159  SE          scan_clk    -
+I 160        10    test_si160  test_so160  SE          scan_clk    -
+I 161        10    test_si161  test_so161  SE          scan_clk    -
+I 162        10    test_si162  test_so162  SE          scan_clk    -
+I 163        10    test_si163  test_so163  SE          scan_clk    -
+I 164        10    test_si164  test_so164  SE          scan_clk    -
+I 165        10    test_si165  test_so165  SE          scan_clk    -
+I 166        10    test_si166  test_so166  SE          scan_clk    -
+I 167        10    test_si167  test_so167  SE          scan_clk    -
+I 168        10    test_si168  test_so168  SE          scan_clk    -
+I 169        10    test_si169  test_so169  SE          scan_clk    -
+I 170        10    test_si170  test_so170  SE          scan_clk    -
+I 171        10    test_si171  test_so171  SE          scan_clk    -
+I 172        10    test_si172  test_so172  SE          scan_clk    -
+I 173        10    test_si173  test_so173  SE          scan_clk    -
+I 174        10    test_si174  test_so174  SE          scan_clk    -
+I 175        10    test_si175  test_so175  SE          scan_clk    -
+I 176        10    test_si176  test_so176  SE          scan_clk    -
+I 177        10    test_si177  test_so177  SE          scan_clk    -
+I 178        10    test_si178  test_so178  SE          scan_clk    -
+I 179        10    test_si179  test_so179  SE          scan_clk    -
+I 180        10    test_si180  test_so180  SE          scan_clk    -
+I 181        10    test_si181  test_so181  SE          scan_clk    -
+I 182        10    test_si182  test_so182  SE          scan_clk    -
+I 183        10    test_si183  test_so183  SE          scan_clk    -
+I 184        10    test_si184  test_so184  SE          scan_clk    -
+I 185        10    test_si185  test_so185  SE          scan_clk    -
+I 186        10    test_si186  test_so186  SE          scan_clk    -
+I 187        10    test_si187  test_so187  SE          scan_clk    -
+I 188        10    test_si188  test_so188  SE          scan_clk    -
+I 189        10    test_si189  test_so189  SE          scan_clk    -
+I 190        10    test_si190  test_so190  SE          scan_clk    -
+I 191        10    test_si191  test_so191  SE          scan_clk    -
+I 192        10    test_si192  test_so192  SE          scan_clk    -
+I 193        10    test_si193  test_so193  SE          scan_clk    -
+I 194        10    test_si194  test_so194  SE          scan_clk    -
+I 195        10    test_si195  test_so195  SE          scan_clk    -
+I 196        10    test_si196  test_so196  SE          scan_clk    -
+I 197        10    test_si197  test_so197  SE          scan_clk    -
+I 198        10    test_si198  test_so198  SE          scan_clk    -
+I 199        10    test_si199  test_so199  SE          scan_clk    -
+I 200        10    test_si200  test_so200  SE          scan_clk    -
+I 201        10    test_si201  test_so201  SE          scan_clk    -
+I 202        10    test_si202  test_so202  SE          scan_clk    -
+I 203        10    test_si203  test_so203  SE          scan_clk    -
+I 204        9     test_si204  test_so204  SE          scan_clk    -
+I 205        9     test_si205  test_so205  SE          scan_clk    -
+I 206        9     test_si206  test_so206  SE          scan_clk    -
+I 207        9     test_si207  test_so207  SE          scan_clk    -
+I 208        9     test_si208  test_so208  SE          scan_clk    -
+I 209        9     test_si209  test_so209  SE          scan_clk    -
+I 210        9     test_si210  test_so210  SE          scan_clk    -
+I 211        9     test_si211  test_so211  SE          scan_clk    -
+
+1

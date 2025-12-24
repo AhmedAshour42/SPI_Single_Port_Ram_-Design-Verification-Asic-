@@ -1,0 +1,28 @@
+****************************************
+Report : report_power_network
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Wed Dec 24 05:24:38 2025
+****************************************
+
+
+ Supply Net: VCCL 
+  Explicit Connections: 
+    Name :              Object Type           Scope/Domain
+-------------------------------------------------------------------------------
+    VCCL                Supply Port           <top level>
+    sw_pgd_wrapper      Power Switch          pd_gated
+
+ Supply Net: VCCH 
+  Explicit Connections: 
+    Name :              Object Type           Scope/Domain
+-------------------------------------------------------------------------------
+    VCCH                Supply Port           <top level>
+    sw_aon_pgd_wrapper  Power Switch          pd_gated_aon
+
+ Supply Net: GND 
+  Explicit Connections: 
+    Name :              Object Type           Scope/Domain
+-------------------------------------------------------------------------------
+    GND                 Supply Port           <top level>
+1

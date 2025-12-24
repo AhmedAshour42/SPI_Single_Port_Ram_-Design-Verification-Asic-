@@ -1,0 +1,21 @@
+<Database>
+Name/mnt/hgfs/ubuntu/Vsc_codes/interviews/spi/slave/ASIC_PART/PNR/NDM_CREATE/check_workspace.ems
+Creation TimeSat Dec 13 16:16:33 2025
+Modified TimeSat Dec 13 16:16:35 2025
+Design Name
+Library Name
+</Database>
+<RuleCount>
+LM-0051
+LM-0342
+LM-0522
+</RuleCount>
+<UserDefinedRules>
+</UserDefinedRules>
+<Messages>
+LM-005
+LM-034para122410para2s10para3224 with a design view (212 had ports reordered);10
+LM-052para111610para2s10
+LM-034para1010para2s10para310
+LM-052para134010para2s10
+</Messages>

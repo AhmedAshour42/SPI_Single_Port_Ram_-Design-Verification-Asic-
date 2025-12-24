@@ -1,0 +1,80 @@
+****************************************
+Report : report_supply_net
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Wed Dec 24 05:24:38 2025
+****************************************
+
+Information: Maximum leaf level pg connection is limited to 10 per net.  (UPF-630)
+  Total of 5 supply nets defined.
+-------------------------------------------------------------------------------
+    Supply Net :        VCCH_gated
+    Scope :             <top level>
+    Power Domains :     pd_gated_aon(primary power net) 
+    Supply Ports  :     N/A
+    PG_power_pin  :     N/A
+    Max-delay Voltage : -
+    Min-delay Voltage : -
+    Resolve type :      unresolved
+    primary_power :     yes
+    primary_ground :    no
+    pwell :             no
+    nwell :             no
+    internal_power :    yes
+-------------------------------------------------------------------------------
+    Supply Net :        VCCH
+    Scope :             <top level>
+    Power Domains :     pd_top pd_gated_aon 
+    Supply Ports  :      VCCH 
+    PG_power_pin  :     N/A
+    Max-delay Voltage : -
+    Min-delay Voltage : -
+    Resolve type :      unresolved
+    primary_power :     yes
+    primary_ground :    no
+    pwell :             no
+    nwell :             no
+    internal_power :    no
+-------------------------------------------------------------------------------
+    Supply Net :        VCCL
+    Scope :             <top level>
+    Power Domains :     pd_top(primary power net) pd_aon(primary power net) pd_gated 
+    Supply Ports  :      VCCL 
+    PG_power_pin  :     N/A
+    Max-delay Voltage : -
+    Min-delay Voltage : -
+    Resolve type :      unresolved
+    primary_power :     yes
+    primary_ground :    no
+    pwell :             no
+    nwell :             no
+    internal_power :    no
+-------------------------------------------------------------------------------
+    Supply Net :        GND
+    Scope :             <top level>
+    Power Domains :     pd_top(primary ground net) pd_aon(primary ground net) pd_gated_aon(primary ground net) pd_gated(primary ground net) 
+    Supply Ports  :      GND 
+    PG_power_pin  :     N/A
+    Max-delay Voltage : -
+    Min-delay Voltage : -
+    Resolve type :      unresolved
+    primary_power :     no
+    primary_ground :    yes
+    pwell :             no
+    nwell :             no
+    internal_power :    no
+-------------------------------------------------------------------------------
+    Supply Net :        VCCL_gated
+    Scope :             <top level>
+    Power Domains :     pd_gated(primary power net) 
+    Supply Ports  :     N/A
+    PG_power_pin  :     N/A
+    Max-delay Voltage : -
+    Min-delay Voltage : -
+    Resolve type :      unresolved
+    primary_power :     yes
+    primary_ground :    no
+    pwell :             no
+    nwell :             no
+    internal_power :    yes
+1

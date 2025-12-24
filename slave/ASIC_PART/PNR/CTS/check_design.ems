@@ -1,0 +1,21 @@
+<Database>
+Name/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design.ems
+Creation TimeSun Dec 21 00:21:43 2025
+Modified TimeSun Dec 21 00:21:44 2025
+Design NamePL_DONE
+Library NameSlave.dlib
+</Database>
+<RuleCount>
+TCK-0012
+TCK-0124
+</RuleCount>
+<UserDefinedRules>
+</UserDefinedRules>
+<Messages>
+TCK-001cornerdefault1[ get_corners { default } ]40endpointspi_slave_inst/deserializer_inst/counter_reg[0]/SI1[ get_pin { spi_slave_inst/deserializer_inst/counter_reg[0]/SI } ]6modedefault1[ get_modes { default } ]39reasonno arrival path10
+TCK-001cornerdefault1[ get_corners { default } ]40endpointserializer_inst/counter_reg[0]/SI1[ get_pin { serializer_inst/counter_reg[0]/SI } ]6modedefault1[ get_modes { default } ]39reasonno arrival path10
+TCK-012cornerdefault1[ get_corners { default } ]40modedefault1[ get_modes { default } ]39portrst_n1[ get_port { rst_n } ]7
+TCK-012cornerdefault1[ get_corners { default } ]40modedefault1[ get_modes { default } ]39portscan_rst1[ get_port { scan_rst } ]7
+TCK-012cornerdefault1[ get_corners { default } ]40modedefault1[ get_modes { default } ]39porttest_si21[ get_port { test_si2 } ]7
+TCK-012cornerdefault1[ get_corners { default } ]40modedefault1[ get_modes { default } ]39porttest_si31[ get_port { test_si3 } ]7
+</Messages>

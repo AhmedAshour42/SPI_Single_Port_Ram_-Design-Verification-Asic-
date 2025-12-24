@@ -1,0 +1,24 @@
+****************************************
+Report : report_utilization
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Thu Dec 25 06:27:55 2025
+****************************************
+Utilization Ratio:			0.3857
+Utilization options:
+ - Area calculation based on:		site_row of block spi_slave_spR_pl
+ - Categories of objects excluded:	hard_macros macro_keepouts soft_macros io_cells hard_blockages 
+Total Area:				362885.5296
+Total Capacity Area:			362885.5296
+Total Area of cells:			139957.8624
+Area of excluded objects:
+ - hard_macros         :		0.0000
+ - macro_keepouts      :		0.0000
+ - soft_macros         :		0.0000
+ - io_cells            :		0.0000
+ - hard_blockages      :		0.0000
+
+Utilization of site-rows with:
+ - Site 'unit':				0.3857
+
+0.3857

@@ -1,0 +1,91 @@
+#@ # 
+#@ # Running fm_shell Version L-2016.03-SP1 for linux64 -- Apr 13, 2016
+#@ # Date:   Fri Dec  5 23:54:09 2025
+#@ # Run by: IC@IC
+#@ 
+
+source /opt/Synopsys/Formality2016/admin/setup/.synopsys_fm.setup
+#@ # -- Starting source /opt/Synopsys/Formality2016/admin/setup/.synopsys_fm.setup
+
+#@ #
+#@ # .synopsys_fm.setup: Initialization File for Formality
+#@ #
+#@ 
+#@ 
+#@ #
+#@ # Enable stack trace output on fatal.  Not available for all architectures.
+#@ #
+#@ if { $sh_arch == "sparc" || $sh_arch == "sparcOS5" ||      $sh_arch == "hp700" || $sh_arch == "hpux10" } {
+#@   set_unix_variable SYNOPSYS_TRACE ""
+#@ }
+#@ 
+#@ #
+#@ # Variable settings
+#@ #
+#@ set sh_new_variable_message true
+#@ 
+#@ #
+#@ # Synopsys strongly recommends that you uncomment the following command
+#@ # in order to set sh_command_abbrev_mode to the value "Command-Line-Only".
+#@ # Command abbreviation is intended as an interactive convenience.  Using
+#@ # abbreviations in scripts can cause commands to fail in subsequent releases.
+#@ # 
+#@ #set sh_command_abbrev_mode "Command-Line-Only"
+#@ 
+#@ #
+#@ # Some useful aliases
+#@ #
+#@ alias list_commands		help
+#@ 
+#@ #
+#@ # The alias of q to quit is commented out.  Remove the comment 
+#@ # character if you want this alias.  Some users find that having 
+#@ # this particular alias causes problems when mixed with page-mode
+#@ # for reports - an accidental repeated 'q' not only cancels the
+#@ # output but exits the tool.
+#@ #
+#@ #alias q quit
+#@ # -- End source /opt/Synopsys/Formality2016/admin/setup/.synopsys_fm.setup
+
+# Formality DFT Verification Script
+# Version 1.1 - Enhanced 
+
+##############################################
+# 1. Environment Setup
+##############################################
+set STD_CELLS_DIR "/home/IC/standard_cell"
+set RTL_DIR       "/home/IC/Ahmed_Ashour/slave/ASIC_PART/formality"
+set GATE_NETLIST  "/home/IC/Ahmed_Ashour/slave/ASIC_PART/STA/golden_wrapper_netlist.v"
+set SVF_FILE      "/home/IC/Ahmed_Ashour/slave/ASIC_PART/STA/golden_wrapper.svf"
+set REPORT_DIR    "/home/IC/Ahmed_Ashour/slave/ASIC_PART/formality/formality_reports"
+set TOP_DESIGN "golden_wrapper"
+file mkdir $REPORT_DIR
+
+##############################################
+# 2. Library Setup
+##############################################
+set LIB_TT "${STD_CELLS_DIR}/scmetro_tsmc_cl013g_rvt_tt_1p2v_25c.db"
+set LIB_FF "${STD_CELLS_DIR}/scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c.db"
+set LIB_SS "${STD_CELLS_DIR}/scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c.db"
+
+set target_library [list $LIB_TT $LIB_FF $LIB_SS]
+set link_library   [list * $LIB_TT $LIB_FF $LIB_SS]
+
+
+# Synopsys setup variable
+set synopsys_auto_setup true
+##############################################
+# 3. Load SVF Guidance File
+##############################################
+set_svf $SVF_FILE
+
+##############################################
+# 4. Read Reference (RTL) Design
+##############################################
+read_verilog -container Ref[glob ${RTL_DIR}/*.v]
+
+elaborate $TOP_DESIGN
+current_design $TOP_DESIGN
+read_verilog -container Ref[glob ${RTL_DIR}/*.v]
+clear
+

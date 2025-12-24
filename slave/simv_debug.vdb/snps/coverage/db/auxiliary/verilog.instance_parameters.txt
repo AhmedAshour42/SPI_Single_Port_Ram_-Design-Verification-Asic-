@@ -1,0 +1,5 @@
+top.uut.spi_slave_inst.slave_ram_inst.HOLD_ADDRESS1
+top.uut.spi_slave_inst.slave_ram_inst.IDLE0
+top.uut.spi_slave_inst.slave_ram_inst.READ_ADDRESS3
+top.uut.spi_slave_inst.slave_ram_inst.READ_DATA4
+top.uut.spi_slave_inst.slave_ram_inst.WRITE_DATA2

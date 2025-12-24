@@ -1,0 +1,245 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 21:01:04 2025
+****************************************
+
+Operating Conditions: TYPICAL   Library: saed90nm_typ
+Wire Load Model Mode: enclosed
+
+  Startpoint: spi_slave_inst/deserializer_inst/LOCKUP1
+              (positive level-sensitive latch clocked by clk_dft')
+  Endpoint: deserialized_data[9]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  DEserializer_test_1
+                     8000                  saed90nm_typ
+  golden_wrapper     8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk_dft' (rise edge)                             10.00      10.00
+  clock network delay (ideal)                             1.00      11.00
+  spi_slave_inst/deserializer_inst/LOCKUP1/CLK (LATCHX1)
+                                                          0.00      11.00 r
+  spi_slave_inst/deserializer_inst/LOCKUP1/Q (LATCHX1) <-
+                                                          0.10      11.10 r
+  spi_slave_inst/deserializer_inst/test_so4 (DEserializer_test_1)
+                                                          0.00      11.10 r
+  spi_slave_inst/test_so3 (spi_slave_wrapper_test_1)      0.00      11.10 r
+  U1/Q (MUX21X1)                                          0.12      11.23 r
+  deserialized_data[9] (out)                              0.02      11.25 r
+  data arrival time                                                 11.25
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                -11.25
+  --------------------------------------------------------------------------
+  slack (MET)                                                        6.60
+
+
+  Startpoint: spi_slave_inst/deserializer_inst/LOCKUP
+              (positive level-sensitive latch clocked by clk_dft')
+  Endpoint: deserialized_data[8]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  DEserializer_test_1
+                     8000                  saed90nm_typ
+  golden_wrapper     8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk_dft' (rise edge)                             10.00      10.00
+  clock network delay (ideal)                             1.00      11.00
+  spi_slave_inst/deserializer_inst/LOCKUP/CLK (LATCHX1)
+                                                          0.00      11.00 r
+  spi_slave_inst/deserializer_inst/LOCKUP/Q (LATCHX1) <-
+                                                          0.10      11.10 r
+  spi_slave_inst/deserializer_inst/test_so2 (DEserializer_test_1)
+                                                          0.00      11.10 r
+  spi_slave_inst/test_so2 (spi_slave_wrapper_test_1)      0.00      11.10 r
+  U2/Q (MUX21X1)                                          0.12      11.23 r
+  deserialized_data[8] (out)                              0.02      11.25 r
+  data arrival time                                                 11.25
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                -11.25
+  --------------------------------------------------------------------------
+  slack (MET)                                                        6.60
+
+
+  Startpoint: spi_slave_inst/slave_ram_inst/current_state_reg[1]
+              (rising edge-triggered flip-flop clocked by clk_dft)
+  Endpoint: rx_valid (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  golden_wrapper     8000                  saed90nm_typ
+  slave_ram_test_1   8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk_dft (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  spi_slave_inst/slave_ram_inst/current_state_reg[1]/CLK (SDFFARX1)
+                                                          0.00       1.00 r
+  spi_slave_inst/slave_ram_inst/current_state_reg[1]/Q (SDFFARX1) <-
+                                                          0.21       1.21 f
+  spi_slave_inst/slave_ram_inst/U6/QN (NOR2X0)            0.10       1.31 r
+  spi_slave_inst/slave_ram_inst/U15/Q (AO21X1)            0.12       1.43 r
+  spi_slave_inst/slave_ram_inst/rx_valid (slave_ram_test_1)
+                                                          0.00       1.43 r
+  spi_slave_inst/rx_valid (spi_slave_wrapper_test_1)      0.00       1.43 r
+  rx_valid (out)                                          0.02       1.46 r
+  data arrival time                                                  1.46
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                 -1.46
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.39
+
+
+  Startpoint: spi_slave_inst/slave_ram_inst/current_state_reg[0]
+              (rising edge-triggered flip-flop clocked by clk_dft)
+  Endpoint: rx_valid (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  golden_wrapper     8000                  saed90nm_typ
+  slave_ram_test_1   8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk_dft (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  spi_slave_inst/slave_ram_inst/current_state_reg[0]/CLK (SDFFARX1)
+                                                          0.00       1.00 r
+  spi_slave_inst/slave_ram_inst/current_state_reg[0]/Q (SDFFARX1) <-
+                                                          0.21       1.21 f
+  spi_slave_inst/slave_ram_inst/U6/QN (NOR2X0)            0.09       1.31 r
+  spi_slave_inst/slave_ram_inst/U15/Q (AO21X1)            0.12       1.43 r
+  spi_slave_inst/slave_ram_inst/rx_valid (slave_ram_test_1)
+                                                          0.00       1.43 r
+  spi_slave_inst/rx_valid (spi_slave_wrapper_test_1)      0.00       1.43 r
+  rx_valid (out)                                          0.02       1.45 r
+  data arrival time                                                  1.45
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                 -1.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.40
+
+
+  Startpoint: spi_slave_inst/deserializer_inst/data_out_reg[8]
+              (rising edge-triggered flip-flop clocked by clk_dft)
+  Endpoint: deserialized_data[8]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  golden_wrapper     8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk_dft (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  spi_slave_inst/deserializer_inst/data_out_reg[8]/CLK (SDFFARX1)
+                                                          0.00       1.00 r
+  spi_slave_inst/deserializer_inst/data_out_reg[8]/Q (SDFFARX1) <-
+                                                          0.22       1.22 f
+  spi_slave_inst/deserializer_inst/data_out[8] (DEserializer_test_1)
+                                                          0.00       1.22 f
+  spi_slave_inst/data_out[8] (spi_slave_wrapper_test_1)
+                                                          0.00       1.22 f
+  U2/Q (MUX21X1)                                          0.13       1.34 f
+  deserialized_data[8] (out)                              0.02       1.36 f
+  data arrival time                                                  1.36
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                 -1.36
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.49
+
+
+  Startpoint: serializer_inst/LOCKUP
+              (positive level-sensitive latch clocked by clk_dft')
+  Endpoint: SO (output port clocked by clk_dft)
+  Path Group: clk_dft
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  serializer_test_1  8000                  saed90nm_typ
+  golden_wrapper     8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk_dft' (rise edge)                             10.00      10.00
+  clock network delay (ideal)                             1.00      11.00
+  serializer_inst/LOCKUP/CLK (LATCHX1)                    0.00      11.00 r
+  serializer_inst/LOCKUP/Q (LATCHX1) <-                   0.10      11.10 r
+  serializer_inst/test_so2 (serializer_test_1)            0.00      11.10 r
+  SO (out)                                                0.02      11.12 r
+  data arrival time                                                 11.12
+
+  clock clk_dft (rise edge)                              20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                -11.12
+  --------------------------------------------------------------------------
+  slack (MET)                                                        6.73
+
+
+1

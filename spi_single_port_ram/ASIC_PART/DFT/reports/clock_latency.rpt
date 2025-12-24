@@ -1,0 +1,25 @@
+ 
+****************************************
+Report : clock timing
+        -type latency
+        -launch
+        -nworst 1
+        -setup
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:41 2025
+****************************************
+
+  Clock: clk
+                                               --- Latency ---
+  Clock Pin                    Trans     Source    Network   Total
+----------------------------------------------------------------------------
+  golden_inst/serializer_inst/LOCKUP/CLK
+                               0.10      1.00      0.00      1.00      wri-
+----------------------------------------------------------------------------
+
+  Clock: scan_clk
+  No valid pins.
+
+
+1

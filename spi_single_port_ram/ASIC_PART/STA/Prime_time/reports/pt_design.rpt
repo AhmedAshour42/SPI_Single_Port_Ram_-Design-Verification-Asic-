@@ -1,0 +1,56 @@
+****************************************
+Report : design
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 05:30:48 2025
+****************************************
+
+Design Attribute                         Value
+---------------------------------------------------------------------------
+Operating Conditions:
+  analysis_type                          on_chip_variation
+  operating_condition_min_name           TYPICAL
+  process_min                            1
+  temperature_min                        25
+  voltage_min                            1.2
+  tree_type_min                          balanced_case
+
+  operating_condition_max_name           TYPICAL
+  process_max                            1
+  temperature_max                        25
+  voltage_max                            1.2
+  tree_type_max                          balanced_case
+
+Wire Load:                               (use report_wire_load for more information)
+  wire_load_mode                         enclosed
+  wire_load_model_max                    280000
+  wire_load_model_library_max            saed90nm_typ
+  wire_load_selection_type_max           automatic-by-area
+  wire_load_model_min                    280000
+  wire_load_model_library_min            saed90nm_typ
+  wire_load_selection_type_min           automatic-by-area
+  wire_load_selection_group_max          predcaps
+  wire_load_selection_group_min          predcaps
+  wire_load_min_block_size               0
+
+Design Rules:
+  max_capacitance                        10
+  min_capacitance                        --
+  max_fanout                             16
+  max_transition                         0.5
+  static_integrity                       --
+  dynamic_integrity                      --
+  max_area                               --
+
+Timing Ranges:
+  early_factor                           --
+  late_factor                            --
+
+Pin Input Delays:
+None specified.
+
+Pin Output Delays:
+None specified.
+Fast Analysis:                           disabled
+
+1

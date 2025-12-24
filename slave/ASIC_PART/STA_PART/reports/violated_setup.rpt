@@ -1,0 +1,17 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -slack_lesser_than 0.0000
+        -max_paths 100
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Thu Dec  4 05:03:45 2025
+****************************************
+
+Operating Conditions: WORST   Library: saed90nm_max_hvt
+Wire Load Model Mode: enclosed
+No paths.
+
+1

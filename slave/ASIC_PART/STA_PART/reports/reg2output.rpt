@@ -1,0 +1,205 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Thu Dec  4 05:03:45 2025
+****************************************
+
+Operating Conditions: WORST   Library: saed90nm_max_hvt
+Wire Load Model Mode: enclosed
+
+  Startpoint: spi_slave_inst/deserializer_inst/data_out_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: deserialized_data[0]
+            (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  golden_wrapper     8000                  saed90nm_max_hvt
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  spi_slave_inst/deserializer_inst/data_out_reg[0]/CLK (DFFARX1_HVT)
+                                                          0.00       1.00 r
+  spi_slave_inst/deserializer_inst/data_out_reg[0]/Q (DFFARX1_HVT) <-
+                                                          1.72       2.72 r
+  spi_slave_inst/deserializer_inst/data_out[0] (DEserializer)
+                                                          0.00       2.72 r
+  spi_slave_inst/data_out[0] (spi_slave_wrapper)          0.00       2.72 r
+  deserialized_data[0] (out)                              1.61       4.33 r
+  data arrival time                                                  4.33
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                 -4.33
+  --------------------------------------------------------------------------
+  slack (MET)                                                       13.52
+
+
+  Startpoint: spi_slave_inst/deserializer_inst/Done_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx_valid (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  golden_wrapper     8000                  saed90nm_max_hvt
+  spi_slave_wrapper  8000                  saed90nm_max_hvt
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  spi_slave_inst/deserializer_inst/Done_reg/CLK (DFFARX1_HVT)
+                                                          0.00       1.00 r
+  spi_slave_inst/deserializer_inst/Done_reg/Q (DFFARX1_HVT) <-
+                                                          1.70       2.70 r
+  spi_slave_inst/deserializer_inst/Done (DEserializer)
+                                                          0.00       2.70 r
+  spi_slave_inst/slave_ram_inst/Done (slave_ram)          0.00       2.70 r
+  spi_slave_inst/slave_ram_inst/U3/Q (AO21X1)             1.12       3.82 r
+  spi_slave_inst/slave_ram_inst/rx_valid (slave_ram)      0.00       3.82 r
+  spi_slave_inst/rx_valid (spi_slave_wrapper)             0.00       3.82 r
+  rx_valid (out)                                          0.02       3.84 r
+  data arrival time                                                  3.84
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                 -3.84
+  --------------------------------------------------------------------------
+  slack (MET)                                                       14.01
+
+
+  Startpoint: spi_slave_inst/slave_ram_inst/current_state_reg[1]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx_valid (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  golden_wrapper     8000                  saed90nm_max_hvt
+  slave_ram          8000                  saed90nm_max_hvt
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  spi_slave_inst/slave_ram_inst/current_state_reg[1]/CLK (DFFARX1_HVT)
+                                                          0.00       1.00 r
+  spi_slave_inst/slave_ram_inst/current_state_reg[1]/Q (DFFARX1_HVT) <-
+                                                          1.69       2.69 r
+  spi_slave_inst/slave_ram_inst/U8/QN (NOR2X0)            0.73       3.42 f
+  spi_slave_inst/slave_ram_inst/U3/Q (AO21X1)             0.28       3.71 f
+  spi_slave_inst/slave_ram_inst/rx_valid (slave_ram)      0.00       3.71 f
+  spi_slave_inst/rx_valid (spi_slave_wrapper)             0.00       3.71 f
+  rx_valid (out)                                          0.02       3.73 f
+  data arrival time                                                  3.73
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                 -3.73
+  --------------------------------------------------------------------------
+  slack (MET)                                                       14.12
+
+
+  Startpoint: spi_slave_inst/slave_ram_inst/current_state_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx_valid (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  golden_wrapper     8000                  saed90nm_max_hvt
+  slave_ram          8000                  saed90nm_max_hvt
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  spi_slave_inst/slave_ram_inst/current_state_reg[0]/CLK (DFFARX1_HVT)
+                                                          0.00       1.00 r
+  spi_slave_inst/slave_ram_inst/current_state_reg[0]/Q (DFFARX1_HVT) <-
+                                                          1.69       2.69 r
+  spi_slave_inst/slave_ram_inst/U8/QN (NOR2X0)            0.70       3.39 f
+  spi_slave_inst/slave_ram_inst/U3/Q (AO21X1)             0.28       3.68 f
+  spi_slave_inst/slave_ram_inst/rx_valid (slave_ram)      0.00       3.68 f
+  spi_slave_inst/rx_valid (spi_slave_wrapper)             0.00       3.68 f
+  rx_valid (out)                                          0.02       3.70 f
+  data arrival time                                                  3.70
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                 -3.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                       14.15
+
+
+  Startpoint: spi_slave_inst/slave_ram_inst/current_state_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rx_valid (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  golden_wrapper     8000                  saed90nm_max_hvt
+  slave_ram          8000                  saed90nm_max_hvt
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  spi_slave_inst/slave_ram_inst/current_state_reg[2]/CLK (DFFARX1_HVT)
+                                                          0.00       1.00 r
+  spi_slave_inst/slave_ram_inst/current_state_reg[2]/Q (DFFARX1_HVT) <-
+                                                          1.69       2.69 r
+  spi_slave_inst/slave_ram_inst/U3/Q (AO21X1)             0.77       3.47 r
+  spi_slave_inst/slave_ram_inst/rx_valid (slave_ram)      0.00       3.47 r
+  spi_slave_inst/rx_valid (spi_slave_wrapper)             0.00       3.47 r
+  rx_valid (out)                                          0.02       3.49 r
+  data arrival time                                                  3.49
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  output external delay                                  -3.00      17.85
+  data required time                                                17.85
+  --------------------------------------------------------------------------
+  data required time                                                17.85
+  data arrival time                                                 -3.49
+  --------------------------------------------------------------------------
+  slack (MET)                                                       14.36
+
+
+1

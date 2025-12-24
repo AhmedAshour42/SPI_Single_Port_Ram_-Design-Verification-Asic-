@@ -1,0 +1,6 @@
+@elabcom rc file Version 1.0
+[oh]
+invokeDir = /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave
+hostCommand = -lib /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/simv_debug.daidir/work -saveLevel -elab /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/simv_debug.daidir/kdb -simflow -simdir /home/ICer/Documents/Ahmed_Ashour/interviews_copy/sp\
+i/slave/simv_debug.daidir/kdb_libs -top "uvm_custom_install_recording uvm_custom_install_verdi_recording top" -Lf work +disable_message+C00380+C00381 +disable_message+C00388+C00389 -SNPS_ELABCOM -saveElab
+simType = VCS

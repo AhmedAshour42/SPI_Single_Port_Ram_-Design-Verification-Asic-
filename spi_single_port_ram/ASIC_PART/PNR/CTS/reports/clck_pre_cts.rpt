@@ -1,0 +1,20 @@
+****************************************
+Report : clock
+Design : spi_slave_spR
+Mode   : default
+Version: O-2018.06-SP1
+Date   : Thu Dec 25 06:32:53 2025
+****************************************
+
+
+Attributes:
+    p - Propagated clock
+    G - Generated  clock
+    U - Unexpanded generated clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+clk             20.00   {0 10}                        {clk}
+scan_clk        20.00   {0 10}                        {scan_clk}
+
+1

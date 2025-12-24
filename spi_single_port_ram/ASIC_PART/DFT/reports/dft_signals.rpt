@@ -1,0 +1,523 @@
+ 
+****************************************
+Report : DFT signals
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:06 2025
+****************************************
+
+========================================
+TEST MODE: all_dft_user
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: all_dft_protocol
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: all_dft
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Internal_scan_user
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Internal_scan_protocol
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Internal_scan
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+test_so211         ScanDataOut         -         -
+test_so210         ScanDataOut         -         -
+test_so209         ScanDataOut         -         -
+test_so208         ScanDataOut         -         -
+test_so207         ScanDataOut         -         -
+test_so206         ScanDataOut         -         -
+test_so205         ScanDataOut         -         -
+test_so204         ScanDataOut         -         -
+test_so203         ScanDataOut         -         -
+test_so202         ScanDataOut         -         -
+test_so201         ScanDataOut         -         -
+test_so200         ScanDataOut         -         -
+test_so199         ScanDataOut         -         -
+test_so198         ScanDataOut         -         -
+test_so197         ScanDataOut         -         -
+test_so196         ScanDataOut         -         -
+test_so195         ScanDataOut         -         -
+test_so194         ScanDataOut         -         -
+test_so193         ScanDataOut         -         -
+test_so192         ScanDataOut         -         -
+test_so191         ScanDataOut         -         -
+test_so190         ScanDataOut         -         -
+test_so189         ScanDataOut         -         -
+test_so188         ScanDataOut         -         -
+test_so187         ScanDataOut         -         -
+test_so186         ScanDataOut         -         -
+test_so185         ScanDataOut         -         -
+test_so184         ScanDataOut         -         -
+test_so183         ScanDataOut         -         -
+test_so182         ScanDataOut         -         -
+test_so181         ScanDataOut         -         -
+test_so180         ScanDataOut         -         -
+test_so179         ScanDataOut         -         -
+test_so178         ScanDataOut         -         -
+test_so177         ScanDataOut         -         -
+test_so176         ScanDataOut         -         -
+test_so175         ScanDataOut         -         -
+test_so174         ScanDataOut         -         -
+test_so173         ScanDataOut         -         -
+test_so172         ScanDataOut         -         -
+test_so171         ScanDataOut         -         -
+test_so170         ScanDataOut         -         -
+test_so169         ScanDataOut         -         -
+test_so168         ScanDataOut         -         -
+test_so167         ScanDataOut         -         -
+test_so166         ScanDataOut         -         -
+test_so165         ScanDataOut         -         -
+test_so164         ScanDataOut         -         -
+test_so163         ScanDataOut         -         -
+test_so162         ScanDataOut         -         -
+test_so161         ScanDataOut         -         -
+test_so160         ScanDataOut         -         -
+test_so159         ScanDataOut         -         -
+test_so158         ScanDataOut         -         -
+test_so157         ScanDataOut         -         -
+test_so156         ScanDataOut         -         -
+test_so155         ScanDataOut         -         -
+test_so154         ScanDataOut         -         -
+test_so153         ScanDataOut         -         -
+test_so152         ScanDataOut         -         -
+test_so151         ScanDataOut         -         -
+test_so150         ScanDataOut         -         -
+test_so149         ScanDataOut         -         -
+test_so148         ScanDataOut         -         -
+test_so147         ScanDataOut         -         -
+test_so146         ScanDataOut         -         -
+test_so145         ScanDataOut         -         -
+test_so144         ScanDataOut         -         -
+test_so143         ScanDataOut         -         -
+test_so142         ScanDataOut         -         -
+test_so141         ScanDataOut         -         -
+test_so140         ScanDataOut         -         -
+test_so139         ScanDataOut         -         -
+test_so138         ScanDataOut         -         -
+test_so137         ScanDataOut         -         -
+test_so136         ScanDataOut         -         -
+test_so135         ScanDataOut         -         -
+test_so134         ScanDataOut         -         -
+test_so133         ScanDataOut         -         -
+test_so132         ScanDataOut         -         -
+test_so131         ScanDataOut         -         -
+test_so130         ScanDataOut         -         -
+test_so129         ScanDataOut         -         -
+test_so128         ScanDataOut         -         -
+test_so127         ScanDataOut         -         -
+test_so126         ScanDataOut         -         -
+test_so125         ScanDataOut         -         -
+test_so124         ScanDataOut         -         -
+test_so123         ScanDataOut         -         -
+test_so122         ScanDataOut         -         -
+test_so121         ScanDataOut         -         -
+test_so120         ScanDataOut         -         -
+test_so119         ScanDataOut         -         -
+test_so118         ScanDataOut         -         -
+test_so117         ScanDataOut         -         -
+test_so116         ScanDataOut         -         -
+test_so115         ScanDataOut         -         -
+test_so114         ScanDataOut         -         -
+test_so113         ScanDataOut         -         -
+test_so112         ScanDataOut         -         -
+test_so111         ScanDataOut         -         -
+test_so110         ScanDataOut         -         -
+test_so109         ScanDataOut         -         -
+test_so108         ScanDataOut         -         -
+test_so107         ScanDataOut         -         -
+test_so106         ScanDataOut         -         -
+test_so105         ScanDataOut         -         -
+test_so104         ScanDataOut         -         -
+test_so103         ScanDataOut         -         -
+test_so102         ScanDataOut         -         -
+test_so101         ScanDataOut         -         -
+test_so100         ScanDataOut         -         -
+test_so99          ScanDataOut         -         -
+test_so98          ScanDataOut         -         -
+test_so97          ScanDataOut         -         -
+test_so96          ScanDataOut         -         -
+test_so95          ScanDataOut         -         -
+test_so94          ScanDataOut         -         -
+test_so93          ScanDataOut         -         -
+test_so92          ScanDataOut         -         -
+test_so91          ScanDataOut         -         -
+test_so90          ScanDataOut         -         -
+test_so89          ScanDataOut         -         -
+test_so88          ScanDataOut         -         -
+test_so87          ScanDataOut         -         -
+test_so86          ScanDataOut         -         -
+test_so85          ScanDataOut         -         -
+test_so84          ScanDataOut         -         -
+test_so83          ScanDataOut         -         -
+test_so82          ScanDataOut         -         -
+test_so81          ScanDataOut         -         -
+test_so80          ScanDataOut         -         -
+test_so79          ScanDataOut         -         -
+test_so78          ScanDataOut         -         -
+test_so77          ScanDataOut         -         -
+test_so76          ScanDataOut         -         -
+test_so75          ScanDataOut         -         -
+test_so74          ScanDataOut         -         -
+test_so73          ScanDataOut         -         -
+test_so72          ScanDataOut         -         -
+test_so71          ScanDataOut         -         -
+test_so70          ScanDataOut         -         -
+test_so69          ScanDataOut         -         -
+test_so68          ScanDataOut         -         -
+test_so67          ScanDataOut         -         -
+test_so66          ScanDataOut         -         -
+test_so65          ScanDataOut         -         -
+test_so64          ScanDataOut         -         -
+test_so63          ScanDataOut         -         -
+test_so62          ScanDataOut         -         -
+test_so61          ScanDataOut         -         -
+test_so60          ScanDataOut         -         -
+test_so59          ScanDataOut         -         -
+test_so58          ScanDataOut         -         -
+test_so57          ScanDataOut         -         -
+test_so56          ScanDataOut         -         -
+test_so55          ScanDataOut         -         -
+test_so54          ScanDataOut         -         -
+test_so53          ScanDataOut         -         -
+test_so52          ScanDataOut         -         -
+test_so51          ScanDataOut         -         -
+test_so50          ScanDataOut         -         -
+test_so49          ScanDataOut         -         -
+test_so48          ScanDataOut         -         -
+test_so47          ScanDataOut         -         -
+test_so46          ScanDataOut         -         -
+test_so45          ScanDataOut         -         -
+test_so44          ScanDataOut         -         -
+test_so43          ScanDataOut         -         -
+test_so42          ScanDataOut         -         -
+test_so41          ScanDataOut         -         -
+test_so40          ScanDataOut         -         -
+test_so39          ScanDataOut         -         -
+test_so38          ScanDataOut         -         -
+test_so37          ScanDataOut         -         -
+test_so36          ScanDataOut         -         -
+test_so35          ScanDataOut         -         -
+test_so34          ScanDataOut         -         -
+test_so33          ScanDataOut         -         -
+test_so32          ScanDataOut         -         -
+test_so31          ScanDataOut         -         -
+test_so30          ScanDataOut         -         -
+test_so29          ScanDataOut         -         -
+test_so28          ScanDataOut         -         -
+test_so27          ScanDataOut         -         -
+test_so26          ScanDataOut         -         -
+test_so25          ScanDataOut         -         -
+test_so24          ScanDataOut         -         -
+test_so23          ScanDataOut         -         -
+test_so22          ScanDataOut         -         -
+test_so21          ScanDataOut         -         -
+test_so20          ScanDataOut         -         -
+test_so19          ScanDataOut         -         -
+test_so18          ScanDataOut         -         -
+test_so17          ScanDataOut         -         -
+test_so16          ScanDataOut         -         -
+test_so15          ScanDataOut         -         -
+test_so14          ScanDataOut         -         -
+test_so13          ScanDataOut         -         -
+test_so12          ScanDataOut         -         -
+test_so11          ScanDataOut         -         -
+test_so10          ScanDataOut         -         -
+test_so9           ScanDataOut         -         -
+test_so8           ScanDataOut         -         -
+test_so7           ScanDataOut         -         -
+test_so6           ScanDataOut         -         -
+test_so5           ScanDataOut         -         -
+test_so4           ScanDataOut         -         -
+test_so3           ScanDataOut         -         -
+test_so2           ScanDataOut         -         -
+SO                 ScanDataOut         -         -
+test_si211         ScanDataIn          -         -
+test_si210         ScanDataIn          -         -
+test_si209         ScanDataIn          -         -
+test_si208         ScanDataIn          -         -
+test_si207         ScanDataIn          -         -
+test_si206         ScanDataIn          -         -
+test_si205         ScanDataIn          -         -
+test_si204         ScanDataIn          -         -
+test_si203         ScanDataIn          -         -
+test_si202         ScanDataIn          -         -
+test_si201         ScanDataIn          -         -
+test_si200         ScanDataIn          -         -
+test_si199         ScanDataIn          -         -
+test_si198         ScanDataIn          -         -
+test_si197         ScanDataIn          -         -
+test_si196         ScanDataIn          -         -
+test_si195         ScanDataIn          -         -
+test_si194         ScanDataIn          -         -
+test_si193         ScanDataIn          -         -
+test_si192         ScanDataIn          -         -
+test_si191         ScanDataIn          -         -
+test_si190         ScanDataIn          -         -
+test_si189         ScanDataIn          -         -
+test_si188         ScanDataIn          -         -
+test_si187         ScanDataIn          -         -
+test_si186         ScanDataIn          -         -
+test_si185         ScanDataIn          -         -
+test_si184         ScanDataIn          -         -
+test_si183         ScanDataIn          -         -
+test_si182         ScanDataIn          -         -
+test_si181         ScanDataIn          -         -
+test_si180         ScanDataIn          -         -
+test_si179         ScanDataIn          -         -
+test_si178         ScanDataIn          -         -
+test_si177         ScanDataIn          -         -
+test_si176         ScanDataIn          -         -
+test_si175         ScanDataIn          -         -
+test_si174         ScanDataIn          -         -
+test_si173         ScanDataIn          -         -
+test_si172         ScanDataIn          -         -
+test_si171         ScanDataIn          -         -
+test_si170         ScanDataIn          -         -
+test_si169         ScanDataIn          -         -
+test_si168         ScanDataIn          -         -
+test_si167         ScanDataIn          -         -
+test_si166         ScanDataIn          -         -
+test_si165         ScanDataIn          -         -
+test_si164         ScanDataIn          -         -
+test_si163         ScanDataIn          -         -
+test_si162         ScanDataIn          -         -
+test_si161         ScanDataIn          -         -
+test_si160         ScanDataIn          -         -
+test_si159         ScanDataIn          -         -
+test_si158         ScanDataIn          -         -
+test_si157         ScanDataIn          -         -
+test_si156         ScanDataIn          -         -
+test_si155         ScanDataIn          -         -
+test_si154         ScanDataIn          -         -
+test_si153         ScanDataIn          -         -
+test_si152         ScanDataIn          -         -
+test_si151         ScanDataIn          -         -
+test_si150         ScanDataIn          -         -
+test_si149         ScanDataIn          -         -
+test_si148         ScanDataIn          -         -
+test_si147         ScanDataIn          -         -
+test_si146         ScanDataIn          -         -
+test_si145         ScanDataIn          -         -
+test_si144         ScanDataIn          -         -
+test_si143         ScanDataIn          -         -
+test_si142         ScanDataIn          -         -
+test_si141         ScanDataIn          -         -
+test_si140         ScanDataIn          -         -
+test_si139         ScanDataIn          -         -
+test_si138         ScanDataIn          -         -
+test_si137         ScanDataIn          -         -
+test_si136         ScanDataIn          -         -
+test_si135         ScanDataIn          -         -
+test_si134         ScanDataIn          -         -
+test_si133         ScanDataIn          -         -
+test_si132         ScanDataIn          -         -
+test_si131         ScanDataIn          -         -
+test_si130         ScanDataIn          -         -
+test_si129         ScanDataIn          -         -
+test_si128         ScanDataIn          -         -
+test_si127         ScanDataIn          -         -
+test_si126         ScanDataIn          -         -
+test_si125         ScanDataIn          -         -
+test_si124         ScanDataIn          -         -
+test_si123         ScanDataIn          -         -
+test_si122         ScanDataIn          -         -
+test_si121         ScanDataIn          -         -
+test_si120         ScanDataIn          -         -
+test_si119         ScanDataIn          -         -
+test_si118         ScanDataIn          -         -
+test_si117         ScanDataIn          -         -
+test_si116         ScanDataIn          -         -
+test_si115         ScanDataIn          -         -
+test_si114         ScanDataIn          -         -
+test_si113         ScanDataIn          -         -
+test_si112         ScanDataIn          -         -
+test_si111         ScanDataIn          -         -
+test_si110         ScanDataIn          -         -
+test_si109         ScanDataIn          -         -
+test_si108         ScanDataIn          -         -
+test_si107         ScanDataIn          -         -
+test_si106         ScanDataIn          -         -
+test_si105         ScanDataIn          -         -
+test_si104         ScanDataIn          -         -
+test_si103         ScanDataIn          -         -
+test_si102         ScanDataIn          -         -
+test_si101         ScanDataIn          -         -
+test_si100         ScanDataIn          -         -
+test_si99          ScanDataIn          -         -
+test_si98          ScanDataIn          -         -
+test_si97          ScanDataIn          -         -
+test_si96          ScanDataIn          -         -
+test_si95          ScanDataIn          -         -
+test_si94          ScanDataIn          -         -
+test_si93          ScanDataIn          -         -
+test_si92          ScanDataIn          -         -
+test_si91          ScanDataIn          -         -
+test_si90          ScanDataIn          -         -
+test_si89          ScanDataIn          -         -
+test_si88          ScanDataIn          -         -
+test_si87          ScanDataIn          -         -
+test_si86          ScanDataIn          -         -
+test_si85          ScanDataIn          -         -
+test_si84          ScanDataIn          -         -
+test_si83          ScanDataIn          -         -
+test_si82          ScanDataIn          -         -
+test_si81          ScanDataIn          -         -
+test_si80          ScanDataIn          -         -
+test_si79          ScanDataIn          -         -
+test_si78          ScanDataIn          -         -
+test_si77          ScanDataIn          -         -
+test_si76          ScanDataIn          -         -
+test_si75          ScanDataIn          -         -
+test_si74          ScanDataIn          -         -
+test_si73          ScanDataIn          -         -
+test_si72          ScanDataIn          -         -
+test_si71          ScanDataIn          -         -
+test_si70          ScanDataIn          -         -
+test_si69          ScanDataIn          -         -
+test_si68          ScanDataIn          -         -
+test_si67          ScanDataIn          -         -
+test_si66          ScanDataIn          -         -
+test_si65          ScanDataIn          -         -
+test_si64          ScanDataIn          -         -
+test_si63          ScanDataIn          -         -
+test_si62          ScanDataIn          -         -
+test_si61          ScanDataIn          -         -
+test_si60          ScanDataIn          -         -
+test_si59          ScanDataIn          -         -
+test_si58          ScanDataIn          -         -
+test_si57          ScanDataIn          -         -
+test_si56          ScanDataIn          -         -
+test_si55          ScanDataIn          -         -
+test_si54          ScanDataIn          -         -
+test_si53          ScanDataIn          -         -
+test_si52          ScanDataIn          -         -
+test_si51          ScanDataIn          -         -
+test_si50          ScanDataIn          -         -
+test_si49          ScanDataIn          -         -
+test_si48          ScanDataIn          -         -
+test_si47          ScanDataIn          -         -
+test_si46          ScanDataIn          -         -
+test_si45          ScanDataIn          -         -
+test_si44          ScanDataIn          -         -
+test_si43          ScanDataIn          -         -
+test_si42          ScanDataIn          -         -
+test_si41          ScanDataIn          -         -
+test_si40          ScanDataIn          -         -
+test_si39          ScanDataIn          -         -
+test_si38          ScanDataIn          -         -
+test_si37          ScanDataIn          -         -
+test_si36          ScanDataIn          -         -
+test_si35          ScanDataIn          -         -
+test_si34          ScanDataIn          -         -
+test_si33          ScanDataIn          -         -
+test_si32          ScanDataIn          -         -
+test_si31          ScanDataIn          -         -
+test_si30          ScanDataIn          -         -
+test_si29          ScanDataIn          -         -
+test_si28          ScanDataIn          -         -
+test_si27          ScanDataIn          -         -
+test_si26          ScanDataIn          -         -
+test_si25          ScanDataIn          -         -
+test_si24          ScanDataIn          -         -
+test_si23          ScanDataIn          -         -
+test_si22          ScanDataIn          -         -
+test_si21          ScanDataIn          -         -
+test_si20          ScanDataIn          -         -
+test_si19          ScanDataIn          -         -
+test_si18          ScanDataIn          -         -
+test_si17          ScanDataIn          -         -
+test_si16          ScanDataIn          -         -
+test_si15          ScanDataIn          -         -
+test_si14          ScanDataIn          -         -
+test_si13          ScanDataIn          -         -
+test_si12          ScanDataIn          -         -
+test_si11          ScanDataIn          -         -
+test_si10          ScanDataIn          -         -
+test_si9           ScanDataIn          -         -
+test_si8           ScanDataIn          -         -
+test_si7           ScanDataIn          -         -
+test_si6           ScanDataIn          -         -
+test_si5           ScanDataIn          -         -
+test_si4           ScanDataIn          -         -
+test_si3           ScanDataIn          -         -
+test_si2           ScanDataIn          -         -
+SI                 ScanDataIn          -         -
+SE                 ScanEnable          1         -
+========================================
+TEST MODE: Mission_mode_user
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Mission_mode_protocol
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Mission_mode
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+
+1

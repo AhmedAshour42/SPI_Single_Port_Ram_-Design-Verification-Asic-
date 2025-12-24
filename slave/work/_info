@@ -1,0 +1,321 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave
+T_opt
+!s110 1759266121
+VdZJTH48G[kJoDQ2z=;N?70
+04 3 4 work top fast 0
+=9-000c2967fe8c-68dc4548-e9b88-1a44e
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.7c;67
+vDEserializer
+Z2 !s110 1759266105
+!i10b 1
+!s100 MVMd3KYB=65Ca;@z;ZmzZ1
+IE5JlGX6<5ZB4;5c=M:f0A0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1758738688
+8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/DEserializer.v
+F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/DEserializer.v
+L0 1
+Z4 OL;L;10.7c;67
+r1
+!s85 0
+31
+Z5 !s108 1759266105.000000
+!s107 /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/DEserializer.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/DEserializer.v|
+!i113 0
+Z6 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+n@d@eserializer
+vgolden_wrapper
+Z7 !s110 1759266107
+!i10b 1
+!s100 `ZT4LP?c]7HRAo3OPTe3;2
+ImAg@`eFIjg_2PDTTfb6N52
+R3
+R0
+w1758754987
+8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper.v
+F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper.v
+L0 1
+R4
+r1
+!s85 0
+31
+Z8 !s108 1759266107.000000
+!s107 /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper.v|
+!i113 0
+R6
+R1
+Xpackages
+!s115 slave_interface
+Z9 DXx6 sv_std 3 std 0 22 d=_JfHTnXCN[H5FjiaJJc0
+Z10 DXx6 mtiUvm 7 uvm_pkg 0 22 3zPkj@YUcM=M^m3zCLh<H1
+R2
+!i10b 1
+!s100 HCF4jfXTMHO7>hWCl4?OY2
+I[4LW?0=0zjY_zM5U:Aa470
+V[4LW?0=0zjY_zM5U:Aa470
+S1
+R0
+w1759265981
+8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/packages.sv
+F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/packages.sv
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+F/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+Fsequense_item.sv
+Fsequencer.sv
+Fdriver.sv
+Fmonitor.sv
+Fagent.sv
+Fenv.sv
+Fsequence.sv
+Ftest.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 test.sv|sequence.sv|env.sv|agent.sv|monitor.sv|driver.sv|sequencer.sv|sequense_item.sv|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/home/mentor/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/packages.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/packages.sv|
+!i113 0
+Z11 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vserializer
+Z12 !s110 1759266106
+!i10b 1
+!s100 AfX>LRU[ISa2oUlZ74YgZ0
+I^NLi4ljTY5PBJL<QJQ;:Z1
+R3
+R0
+w1758754684
+8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/serializer.v
+F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/serializer.v
+L0 1
+R4
+r1
+!s85 0
+31
+Z13 !s108 1759266106.000000
+!s107 /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/serializer.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/serializer.v|
+!i113 0
+R6
+R1
+Yslave_interface
+R9
+R10
+Z14 DXx4 work 8 packages 0 22 [4LW?0=0zjY_zM5U:Aa470
+Z15 DXx4 work 11 top_sv_unit 0 22 iKgBXRmNz?X=>?XC`lGfX3
+R3
+r1
+!s85 0
+!i10b 1
+!s100 VYhM1?k[S2T4TncIom8Gn3
+ICcO5`<S5BH`KSYd:AmP_i1
+Z16 !s105 top_sv_unit
+S1
+R0
+w1759186947
+8interface.sv
+Z17 Finterface.sv
+L0 1
+R4
+31
+R13
+Z18 !s107 interface.sv|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/top.sv|
+Z19 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/top.sv|
+!i113 0
+R11
+R1
+vslave_ram
+R12
+!i10b 1
+!s100 <agkez:;<VU0L5K<Z]>eS1
+IcPK3;WI1:6k3imY:SRLJi1
+R3
+R0
+w1758747360
+8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/slave_ram.v
+F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/slave_ram.v
+L0 1
+R4
+r1
+!s85 0
+31
+R13
+!s107 /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/slave_ram.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/slave_ram.v|
+!i113 0
+R6
+R1
+vspi_slave_wrapper
+R12
+!i10b 1
+!s100 6^OFT45HGXQI>Efi=Z_Xo3
+I0zHoc`QU5F7<AU_W`CV[T1
+R3
+R0
+w1758747560
+8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/spi_slave_wrapper.v
+F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/spi_slave_wrapper.v
+L0 1
+R4
+r1
+!s85 0
+31
+R13
+!s107 /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/spi_slave_wrapper.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/spi_slave_wrapper.v|
+!i113 0
+R6
+R1
+vtb_DEserializer
+R9
+R12
+!i10b 1
+!s100 Ihh4ISCQS5jbnGa9:_lEM2
+I9=Eo:FdD5oan3R44mQWE02
+R3
+!s105 tb_DEserializer_sv_unit
+S1
+R0
+w1758738298
+8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_DEserializer.sv
+F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_DEserializer.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R13
+!s107 /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_DEserializer.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_DEserializer.sv|
+!i113 0
+R11
+R1
+ntb_@d@eserializer
+vtb_golden_wrapper_simple
+R9
+R7
+!i10b 1
+!s100 g>e?aWd`8cHde;>HQFjbJ2
+IdcJ=fA9PCQMeZhR0Y67_f2
+R3
+!s105 Wrapper_tb_sv_unit
+S1
+R0
+w1758794643
+8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper_tb.sv
+F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper_tb.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R8
+!s107 /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper_tb.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/Wrapper_tb.sv|
+!i113 0
+R11
+R1
+vtb_spi_slave_wrapper
+R9
+R12
+!i10b 1
+!s100 kT_HN>7WVCg2?SKnRg5Sd0
+I5GJ3i?6M0XR^K:O`<E;c20
+R3
+!s105 tb_spi_slave_wrapper_sv_unit
+S1
+R0
+w1758747622
+8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_spi_slave_wrapper.sv
+F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_spi_slave_wrapper.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R13
+!s107 /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_spi_slave_wrapper.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/tb_spi_slave_wrapper.sv|
+!i113 0
+R11
+R1
+vtop
+R9
+R10
+R14
+R15
+R3
+r1
+!s85 0
+!i10b 1
+!s100 XV[ooz`EPn:Gkd;zJ7Mb=2
+IMQE5k7QgLgZ]MiP>gcFOS2
+R16
+S1
+R0
+Z20 w1759187965
+Z21 8/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/top.sv
+Z22 F/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/top.sv
+L0 6
+R4
+31
+R13
+R18
+R19
+!i113 0
+R11
+R1
+Xtop_sv_unit
+R9
+R10
+R14
+ViKgBXRmNz?X=>?XC`lGfX3
+r1
+!s85 0
+!i10b 1
+!s100 giURN>;MT`GJ1N<E8o^Uj0
+IiKgBXRmNz?X=>?XC`lGfX3
+!i103 1
+S1
+R0
+R20
+R21
+R22
+R17
+L0 3
+R4
+31
+R13
+R18
+R19
+!i113 0
+R11
+R1

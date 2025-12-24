@@ -1,0 +1,151 @@
+Information: Choosing a test methodology will restrict the optimization of sequential cells. (UIO-12)
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | O-2018.06-DWBB_201806.1 |     *     |
+| Licensed DW Building Blocks        |                         |           |
+============================================================================
+
+
+Information: There are 5 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+
+Warning: The nextstate or clock_on object of the test_cell definition of the library cell 'SDFFSSRX2' has scan pins. (OPT-1209)
+Warning: The nextstate or clock_on object of the test_cell definition of the library cell 'SDFFSSRX1' has scan pins. (OPT-1209)
+Warning: Operating condition TYPICAL set on design spi_slave_spR has different process,
+voltage and temperatures parameters than the parameters at which target library 
+saed90nm_min is characterized. Delays may be inaccurate as a result. (OPT-998)
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'serializer'
+  Processing 'slave_ram'
+  Processing 'DEserializer'
+  Processing 'spi_slave_wrapper'
+  Processing 'golden_wrapper'
+  Processing 'Ram_MEM_DEPTH256_ADDRESS_SIZE8'
+  Processing 'MUX_dft_0'
+  Processing 'MUX_dft_1'
+  Processing 'spi_slave_spR'
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+
+  Beginning Implementation Selection
+  ----------------------------------
+
+  Beginning Mapping Optimizations  (Medium effort)
+  -------------------------------
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:14  172371.5      0.00       0.0    5691.7                          
+    0:00:14  172371.5      0.00       0.0    5691.7                          
+    0:00:14  172371.5      0.00       0.0    5691.7                          
+    0:00:14  172371.5      0.00       0.0    5691.7                          
+    0:00:14  172371.5      0.00       0.0    5691.7                          
+    0:00:15  157097.8      0.00       0.0    3220.8                          
+    0:00:15  157097.8      0.00       0.0    3220.8                          
+    0:00:15  157097.8      0.00       0.0    3220.8                          
+    0:00:15  157097.8      0.00       0.0    3220.8                          
+    0:00:15  157097.8      0.00       0.0    3220.8                          
+    0:00:21  157142.9      0.00       0.0    3207.5                          
+    0:00:26  157148.5      0.00       0.0    3203.8                          
+    0:00:26  157148.5      0.00       0.0    3203.8                          
+    0:00:26  157148.5      0.00       0.0    3203.8                          
+    0:00:26  157148.5      0.00       0.0    3203.8                          
+
+
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:26  157148.5      0.00       0.0    3203.8                          
+    0:00:26  157148.5      0.00       0.0    3203.8                          
+    0:00:27  157067.4      0.00       0.0    3205.2                          
+
+
+  Beginning Design Rule Fixing  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:27  157067.4      0.00       0.0    3205.2                          
+    0:00:27  157498.7      0.00       0.0    2932.4 ram_inst/n16             
+    0:00:27  157852.6      0.00       0.0    2691.7 ram_inst/n5              
+    0:00:28  158153.0      0.00       0.0    2570.6 ram_inst/n521            
+    0:00:28  158484.8      0.00       0.0    2459.9 ram_inst/n311            
+    0:00:28  158816.6      0.00       0.0    2349.2 ram_inst/n101            
+    0:00:28  159148.3      0.00       0.0    2238.4 ram_inst/n380            
+    0:00:28  159480.1      0.00       0.0    2127.7 ram_inst/n170            
+    0:00:28  159811.9      0.00       0.0    2017.0 ram_inst/n441            
+    0:00:28  160143.7      0.00       0.0    1906.3 ram_inst/n230            
+    0:00:28  160475.4      0.00       0.0    1795.6 ram_inst/n511            
+    0:00:28  160807.2      0.00       0.0    1684.8 ram_inst/n301            
+    0:00:28  161139.0      0.00       0.0    1574.1 ram_inst/n123            
+    0:00:28  161470.8      0.00       0.0    1463.4 ram_inst/n463            
+    0:00:28  161802.5      0.00       0.0    1352.7 ram_inst/n3              
+    0:00:28  162134.3      0.00       0.0    1242.0 ram_inst/n154            
+    0:00:29  162423.7      0.00       0.0    1154.2 ram_inst/net32213        
+    0:00:29  162755.5      0.00       0.0    1059.8 ram_inst/net32155        
+    0:00:29  163087.3      0.00       0.0     965.4 ram_inst/net32127        
+    0:00:29  163419.0      0.00       0.0     871.0 ram_inst/net32112        
+    0:00:29  163750.8      0.00       0.0     776.6 ram_inst/net32145        
+    0:00:29  164082.6      0.00       0.0     682.2 ram_inst/net32134        
+    0:00:29  164414.4      0.00       0.0     587.8 ram_inst/net32045        
+    0:00:29  164746.1      0.00       0.0     493.4 ram_inst/net32032        
+    0:00:29  165077.9      0.00       0.0     399.0 ram_inst/net32039        
+    0:00:29  165409.7      0.00       0.0     304.7 ram_inst/net32074        
+    0:00:29  165741.5      0.00       0.0     210.3 ram_inst/net32076        
+    0:00:29  166073.2      0.00       0.0     115.9 ram_inst/net32067        
+    0:00:29  166405.0      0.00       0.0      21.5 ram_inst/net32130        
+    0:00:30  166479.7      0.00       0.0       3.2 golden_inst/spi_slave_inst/deserializer_inst/counter[2]
+    0:00:30  166526.7      0.00       0.0       0.0                          
+
+
+  Beginning Area-Recovery Phase  (cleanup)
+  -----------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:30  166526.7      0.00       0.0       0.0                          
+    0:00:30  166526.7      0.00       0.0       0.0                          
+    0:00:36  164822.6      0.00       0.0       0.0                          
+    0:00:36  163384.0      0.00       0.0       0.0                          
+    0:00:36  161948.2      0.00       0.0       0.0                          
+    0:00:37  161942.6      0.00       0.0       0.0                          
+    0:00:37  161942.6      0.00       0.0       0.0                          
+    0:00:37  161942.6      0.00       0.0       0.0                          
+    0:00:37  161942.6      0.00       0.0       0.0                          
+    0:00:37  161921.4      0.00       0.0       0.0                          
+    0:00:37  161921.4      0.00       0.0       0.0                          
+    0:00:37  161921.4      0.00       0.0       0.0                          
+    0:00:37  161921.4      0.00       0.0       0.0                          
+    0:00:37  161921.4      0.00       0.0       0.0                          
+    0:00:37  161921.4      0.00       0.0       0.0                          
+    0:00:37  161921.4      0.00       0.0       0.0                          
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Warning: Design 'spi_slave_spR' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+     Net 'golden_inst/spi_slave_inst/slave_ram_inst/clk': 2102 load(s), 1 driver(s)
+1

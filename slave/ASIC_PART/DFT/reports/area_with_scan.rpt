@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 21:01:03 2025
+****************************************
+
+Library(s) Used:
+
+    saed90nm_typ (File: /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db)
+
+Number of ports:                          122
+Number of nets:                           289
+Number of cells:                          164
+Number of combinational cells:            126
+Number of sequential cells:                32
+Number of macros/black boxes:               0
+Number of buf/inv:                         56
+Number of references:                       6
+
+Combinational area:               1118.822398
+Buf/Inv area:                      453.427202
+Noncombinational area:            1123.430367
+Macro/Black Box area:                0.000000
+Net Interconnect area:              87.243984
+
+Total cell area:                  2242.252765
+Total area:                       2329.496749
+1

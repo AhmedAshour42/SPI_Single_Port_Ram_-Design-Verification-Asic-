@@ -1,0 +1,16 @@
+ 
+****************************************
+check_design summary:
+Version:     O-2018.06-SP1
+Date:        Thu Dec  4 05:03:41 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                               2
+    Cells do not drive (LINT-1)                                     2
+--------------------------------------------------------------------------------
+
+Warning: In design 'serializer', cell 'C59' does not drive any nets. (LINT-1)
+Warning: In design 'DEserializer', cell 'C237' does not drive any nets. (LINT-1)
+1

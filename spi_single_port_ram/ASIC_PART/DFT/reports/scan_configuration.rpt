@@ -1,0 +1,40 @@
+ 
+****************************************
+Report : Scan configuration
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:06 2025
+****************************************
+
+========================================
+TEST MODE: all_dft
+VIEW     : Specification
+========================================
+Chain count:                           4
+Scan Style:                            Multiplexed flip-flop
+Maximum scan chain length:             10
+Exact scan chain length:               Undefined
+Physical Partitioning:                 Horizontal
+Replace:                               True
+Preserve multibit segments:            False
+Clock mixing:                          No mix
+Internal clocks:                       none
+Retiming Flops:                        none
+Add lockup:                            True
+Lockup type:                           latch
+Insert terminal lockup:                True
+Create dedicated scan out ports:       False
+Shared scan in:                        0
+Bidirectional mode:                    No bidirectional type
+Internal Clock Mixing:                 False
+Test Clocks by System Clocks:          False
+Hierarchical Isolation:                False
+Multiple Scan Enable:                  Disable
+Pipeline Scan Enable:                  Disable
+Voltage Mixing:                        True
+Identify Shift Register:               False
+Power Domain Mixing:                   True
+Reuse MV Isolation Cells:              True
+Multi LSSD:                            Disable
+
+1

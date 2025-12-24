@@ -1,0 +1,73 @@
+ 
+****************************************
+Report : port
+        -verbose
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Sun Dec 21 18:13:37 2025
+****************************************
+
+
+                       Pin      Wire     Max     Max     Connection
+Port           Dir     Load     Load     Trans   Cap     Class      Attrs
+--------------------------------------------------------------------------------
+MOSI           in      0.0000   0.0000    0.16   48.00   --         
+SS_n           in      0.0000   0.0000    0.16   48.00   --         
+clk            in      0.0000   0.0000    0.23   96.00   --         
+rst_n          in      0.0000   0.0000   --      --      --         
+MISO           out     1.0000   0.0000   --      --      --         
+
+
+              External  Max             Min                Min       Min
+              Number    Wireload        Wireload           Pin       Wire
+Port          Points    Model           Model              Load      Load
+--------------------------------------------------------------------------------
+MOSI               1      --              --              --        -- 
+SS_n               1      --              --              --        -- 
+clk                1      --              --              --        -- 
+rst_n              1      --              --              --        -- 
+MISO               1      --              --              --        -- 
+
+                    Input Delay
+                  Min             Max       Related   Max
+Input Port    Rise    Fall    Rise    Fall   Clock  Fanout
+--------------------------------------------------------------------------------
+MOSI          0.50    0.50    3.00    3.00  clk       --    
+SS_n          0.50    0.50    3.00    3.00  clk       --    
+clk           --      --      --      --      --      -- 
+rst_n         --      --      --      --      --      -- 
+
+
+                    Driving Cell
+Input Port   Rise(min/max)      Fall(min/max)      Mult(min/max)  Attrs(min/max)
+--------------------------------------------------------------------------------
+MOSI         NBUFFX2            NBUFFX2              -- /  --     
+SS_n         NBUFFX2            NBUFFX2              -- /  --     
+clk          NBUFFX4            NBUFFX4              -- /  --     
+
+
+               Max Drive      Min Drive      Resistance    Min    Min       Cell
+Input Port    Rise    Fall   Rise    Fall   Max     Min    Cap    Fanout    Deg
+--------------------------------------------------------------------------------
+MOSI          --      --     --      --     --      --     --     --        -- 
+SS_n          --      --     --      --     --      --     --     --        -- 
+clk           --      --     --      --     --      --     --     --        -- 
+rst_n         --      --     --      --     --      --     --     --        -- 
+
+
+               Max Tran        Min Tran
+Input Port    Rise    Fall    Rise    Fall
+--------------------------------------------------------------------------------
+MOSI          --      --      --      -- 
+SS_n          --      --      --      -- 
+clk           --      --      --      -- 
+rst_n         --      --      --      -- 
+
+
+                    Output Delay
+                  Min             Max      Related  Fanout
+Output Port   Rise    Fall    Rise    Fall  Clock     Load
+--------------------------------------------------------------------------------
+MISO          0.50    0.50    3.00    3.00  clk       0.00  
+
+1

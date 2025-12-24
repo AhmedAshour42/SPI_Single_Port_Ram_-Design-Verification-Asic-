@@ -1,0 +1,153 @@
+**************************************************
+Report         : passing_points
+
+Reference      : Ref:/WORK/golden_wrapper
+Implementation : Imp:/WORK/golden_wrapper
+Version        : L-2016.03-SP1
+Date           : Sat Dec  6 00:05:04 2025
+**************************************************
+
+39 Passing compare points:
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/serializer_inst/MISO_reg
+  Impl DFF        Imp:/WORK/golden_wrapper/serializer_inst/MISO_reg
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/serializer_inst/counter_reg[0]
+  Impl DFF        Imp:/WORK/golden_wrapper/serializer_inst/counter_reg[0]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/serializer_inst/counter_reg[1]
+  Impl DFF        Imp:/WORK/golden_wrapper/serializer_inst/counter_reg[1]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/serializer_inst/counter_reg[2]
+  Impl DFF        Imp:/WORK/golden_wrapper/serializer_inst/counter_reg[2]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/serializer_inst/counter_reg[3]
+  Impl DFF        Imp:/WORK/golden_wrapper/serializer_inst/counter_reg[3]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/Done_reg
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/Done_reg
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/counter_reg[0]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/counter_reg[0]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/counter_reg[1]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/counter_reg[1]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/counter_reg[2]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/counter_reg[2]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/counter_reg[3]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/counter_reg[3]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[0]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[0]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[1]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[1]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[2]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[2]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[3]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[3]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[4]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[4]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[5]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[5]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[6]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[6]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[7]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[7]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[8]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[8]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[9]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/data_out_reg[9]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/enable_hold_address_reg
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/enable_hold_address_reg
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/enable_read_address_reg
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/enable_read_address_reg
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/enable_read_data_reg
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/enable_read_data_reg
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/enable_write_data_reg
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/deserializer_inst/enable_write_data_reg
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/slave_ram_inst/current_state_reg[0]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/slave_ram_inst/current_state_reg[0]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/slave_ram_inst/current_state_reg[1]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/slave_ram_inst/current_state_reg[1]
+
+  Ref  DFF        Ref:/WORK/golden_wrapper/spi_slave_inst/slave_ram_inst/current_state_reg[2]
+  Impl DFF        Imp:/WORK/golden_wrapper/spi_slave_inst/slave_ram_inst/current_state_reg[2]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/MISO
+  Impl Port       Imp:/WORK/golden_wrapper/MISO
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[0]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[0]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[1]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[1]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[2]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[2]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[3]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[3]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[4]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[4]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[5]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[5]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[6]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[6]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[7]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[7]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[8]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[8]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/deserialized_data[9]
+  Impl Port       Imp:/WORK/golden_wrapper/deserialized_data[9]
+
+  Ref  Port       Ref:/WORK/golden_wrapper/rx_valid
+  Impl Port       Imp:/WORK/golden_wrapper/rx_valid
+
+ [BBNet: multiply-driven net
+  BBPin: black-box pin
+  Cut:   cut-point
+  DFF:   non-constant DFF register
+  DFF0:  constant 0 DFF register
+  DFF1:  constant 1 DFF register
+  DFFX:  constant X DFF register
+  DFF0X: constrained 0X DFF register
+  DFF1X: constrained 1X DFF register
+  LAT:   non-constant latch register
+  LAT0:  constant 0 latch register
+  LAT1:  constant 1 latch register
+  LATX:  constant X latch register
+  LAT0X: constrained 0X latch register
+  LAT1X: constrained 1X latch register
+  LATCG: clock-gating latch register
+  TLA:   transparent latch register
+  TLA0X: transparent constrained 0X latch register
+  TLA1X: transparent constrained 1X latch register
+  Loop:  cycle break point
+  Port:  primary (top-level) port
+  Und:   undriven signal cut-point
+  Unk:   unknown signal cut-point]
+
+1

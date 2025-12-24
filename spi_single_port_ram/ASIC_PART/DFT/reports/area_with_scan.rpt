@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:08 2025
+****************************************
+
+Library(s) Used:
+
+    saed90nm_typ (File: /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db)
+
+Number of ports:                          990
+Number of nets:                         14281
+Number of cells:                        11412
+Number of combinational cells:           9091
+Number of sequential cells:              2313
+Number of macros/black boxes:               0
+Number of buf/inv:                       5375
+Number of references:                       6
+
+Combinational area:              97804.799090
+Buf/Inv area:                    55459.123129
+Noncombinational area:           84098.762306
+Macro/Black Box area:                0.000000
+Net Interconnect area:           14438.132001
+
+Total cell area:                181903.561397
+Total area:                     196341.693397
+1

@@ -1,0 +1,46 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -report_by design
+        -nosplit
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Thu Dec 25 06:41:22 2025
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Startpoint: ram_inst/mem_reg[86][1] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: ram_inst/LOCKUP147 (positive level-sensitive latch clocked by clk')
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 5.93      5.93
+
+  ram_inst/mem_reg[86][1]/CLK (SDFFARX1)           0.00      5.93 r
+  ram_inst/mem_reg[86][1]/QN (SDFFARX1)            0.52      6.45 r
+  ram_inst/LOCKUP147/D (LATCHX1)                   0.00      6.45 r
+  data arrival time                                          6.45
+
+  clock clk' (fall edge)                           0.00      0.00
+  clock network delay (propagated)                 6.29      6.29
+  clock reconvergence pessimism                   -0.03      6.27
+  ram_inst/LOCKUP147/CLK (LATCHX1)                 0.00      6.27 f
+  clock uncertainty                                0.15      6.42
+  library hold time                               -0.00      6.41
+  data required time                                         6.41
+  ------------------------------------------------------------------------
+  data required time                                         6.41
+  data arrival time                                         -6.45
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.04
+
+
+1

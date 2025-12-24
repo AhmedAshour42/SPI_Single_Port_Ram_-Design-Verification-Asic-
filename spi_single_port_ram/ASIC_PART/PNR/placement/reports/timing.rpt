@@ -1,0 +1,54 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Thu Dec 25 06:28:01 2025
+****************************************
+
+  Startpoint: ram_inst/saved_reg_read_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: ram_inst/data_out_reg[7] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      1.00      1.00
+
+  ram_inst/saved_reg_read_reg[0]/CLK (SDFFARX1)    0.00      1.00 r
+  ram_inst/saved_reg_read_reg[0]/Q (SDFFARX1)      1.03      2.03 r
+  ram_inst/U8605/QN (NOR2X0)                       0.42      2.45 f
+  ram_inst/U8630/Q (AND2X1)                        0.66      3.11 f
+  ram_inst/PLACE_HFSBUF_1722_10260/Z (DELLN1X2)    1.22      4.33 f
+  ram_inst/PLACE_HFSBUF_1497_10257/Z (NBUFFX2)     0.28      4.62 f
+  ram_inst/U9850/Q (AO221X1)                       0.46      5.07 f
+  ram_inst/U9851/QN (NOR4X0)                       0.67      5.74 r
+  ram_inst/U9861/Q (OA22X1)                        0.57      6.31 r
+  ram_inst/U9862/Q (OA221X1)                       0.33      6.64 r
+  ram_inst/U9863/Q (OA22X1)                        0.33      6.97 r
+  ram_inst/U9864/QN (OAI221X1)                     0.45      7.41 f
+  ram_inst/U2493/Q (AO22X1)                        0.27      7.68 f
+  ram_inst/data_out_reg[7]/D (SDFFARX1)            0.00      7.68 f
+  data arrival time                                          7.68
+
+  clock clk (rise edge)                           20.00     20.00
+  clock network delay (ideal)                      1.00     21.00
+  ram_inst/data_out_reg[7]/CLK (SDFFARX1)          0.00     21.00 r
+  clock uncertainty                               -0.15     20.85
+  library setup time                              -0.60     20.25
+  data required time                                        20.25
+  ------------------------------------------------------------------------
+  data required time                                        20.25
+  data arrival time                                         -7.68
+  ------------------------------------------------------------------------
+  slack (MET)                                               12.56
+
+
+1

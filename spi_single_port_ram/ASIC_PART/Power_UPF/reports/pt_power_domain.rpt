@@ -1,0 +1,46 @@
+****************************************
+Report : power domains
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Wed Dec 24 05:24:38 2025
+****************************************
+
+  Total of 4 power domains defined for design 'spi_slave_spR'.
+
+    Power Domain : pd_top
+    Scope : <top level>
+    Elements : <top level>
+    Supply Sets : {primary pd_top.primary} {default_retention pd_top.default_retention} {default_isolation pd_top.default_isolation}
+
+    Connections :       -- Power --           -- Ground --
+    Primary             VCCL                  GND
+  --------------------------------------------------------------------------------------------------------------------
+
+    Power Domain : pd_aon
+    Scope : <top level>
+    Elements :  golden_inst
+    Supply Sets : {primary pd_aon.primary} {default_retention pd_aon.default_retention} {default_isolation pd_aon.default_isolation}
+
+    Connections :       -- Power --           -- Ground --
+    Primary             VCCL                  GND
+  --------------------------------------------------------------------------------------------------------------------
+
+    Power Domain : pd_gated
+    Scope : <top level>
+    Elements :  ram_inst
+    Supply Sets : {primary pd_gated.primary} {default_retention pd_gated.default_retention} {default_isolation pd_gated.default_isolation}
+
+    Connections :       -- Power --           -- Ground --
+    Primary             VCCL_gated            GND
+  --------------------------------------------------------------------------------------------------------------------
+
+    Power Domain : pd_gated_aon
+    Scope : <top level>
+    Elements :  golden_inst/spi_slave_inst
+    Supply Sets : {primary pd_gated_aon.primary} {default_retention pd_gated_aon.default_retention} {default_isolation pd_gated_aon.default_isolation}
+
+    Connections :       -- Power --           -- Ground --
+    Primary             VCCH_gated            GND
+  --------------------------------------------------------------------------------------------------------------------
+
+1

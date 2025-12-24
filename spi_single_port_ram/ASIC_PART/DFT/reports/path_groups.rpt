@@ -1,0 +1,22 @@
+ 
+****************************************
+Report : path_group
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:41 2025
+****************************************
+
+                        Critical
+Group Name    Weight    Range
+--------------------------------------------------------------------------------
+**default**   1.00      0.00                 
+clk           1.00      0.00                 
+scan_clk      1.00      0.00                 
+
+Path Group clk:
+	-to      clk
+
+Path Group scan_clk:
+	-to      scan_clk
+
+1

@@ -1,0 +1,217 @@
+****************************************
+Report : cell
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 22:22:52 2025
+****************************************
+
+Attributes
+    b - black-box (unknown)
+    h - hierarchical
+    n - noncombinational
+    u - contains unmapped logic
+    E - extracted timing model
+    Q - Quick timing model
+    U - Unbound (missing)
+    s - user size_only
+    S - implicit size_only
+    d - user dont_touch
+    D - derived dont_touch
+    o - synthetic operator
+
+
+Cell                      Reference       Library          Attributes
+--------------------------------------------------------------------------------
+MUX_dft_clk               MUX_dft_1                        h
+MUX_dft_rst               MUX_dft_0                        h
+PLACE_HFSBUF_172_363      NBUFFX2         saed90nm_max     
+PLACE_HFSBUF_41_364       NBUFFX2         saed90nm_max     
+PLACE_HFSBUF_89_370       NBUFFX2         saed90nm_max     
+PLACE_optlc_1002          TIEL            saed90nm_max     
+PLACE_optlc_1003          TIEL            saed90nm_max     
+PLACE_optlc_1007          TIEL            saed90nm_max     
+PLACE_optlc_1008          TIEL            saed90nm_max     
+PLACE_optlc_1009          TIEL            saed90nm_max     
+PLACE_optlc_1010          TIEL            saed90nm_max     
+PLACE_optlc_1012          TIEL            saed90nm_max     
+PLACE_optlc_1017          TIEL            saed90nm_max     
+PLACE_optlc_1026          TIEL            saed90nm_max     
+PLACE_optlc_1027          TIEL            saed90nm_max     
+PLACE_optlc_1028          TIEL            saed90nm_max     
+PLACE_optlc_1033          TIEL            saed90nm_max     
+PLACE_optlc_1034          TIEL            saed90nm_max     
+PLACE_optlc_1035          TIEL            saed90nm_max     
+PLACE_optlc_1037          TIEL            saed90nm_max     
+PLACE_optlc_1039          TIEL            saed90nm_max     
+PLACE_optlc_1045          TIEL            saed90nm_max     
+PLACE_optlc_1046          TIEL            saed90nm_max     
+PLACE_optlc_1053          TIEL            saed90nm_max     
+PLACE_optlc_1054          TIEL            saed90nm_max     
+PLACE_optlc_1055          TIEL            saed90nm_max     
+PLACE_optlc_1056          TIEL            saed90nm_max     
+PLACE_optlc_1057          TIEL            saed90nm_max     
+PLACE_optlc_1058          TIEL            saed90nm_max     
+PLACE_optlc_1062          TIEL            saed90nm_max     
+PLACE_optlc_1063          TIEL            saed90nm_max     
+PLACE_optlc_1065          TIEL            saed90nm_max     
+PLACE_optlc_1068          TIEL            saed90nm_max     
+PLACE_optlc_1076          TIEL            saed90nm_max     
+PLACE_optlc_1078          TIEL            saed90nm_max     
+PLACE_optlc_1079          TIEL            saed90nm_max     
+PLACE_optlc_1080          TIEL            saed90nm_max     
+PLACE_optlc_1082          TIEL            saed90nm_max     
+PLACE_optlc_1086          TIEL            saed90nm_max     
+PLACE_optlc_1089          TIEL            saed90nm_max     
+PLACE_optlc_1092          TIEL            saed90nm_max     
+PLACE_optlc_1093          TIEL            saed90nm_max     
+PLACE_optlc_1094          TIEL            saed90nm_max     
+PLACE_optlc_1095          TIEL            saed90nm_max     
+PLACE_optlc_1099          TIEL            saed90nm_max     
+PLACE_optlc_1102          TIEL            saed90nm_max     
+PLACE_optlc_1103          TIEL            saed90nm_max     
+PLACE_optlc_1104          TIEL            saed90nm_max     
+PLACE_optlc_1105          TIEL            saed90nm_max     
+PLACE_optlc_1106          TIEL            saed90nm_max     
+PLACE_optlc_1108          TIEL            saed90nm_max     
+PLACE_optlc_1111          TIEL            saed90nm_max     
+PLACE_optlc_1112          TIEL            saed90nm_max     
+PLACE_optlc_1113          TIEL            saed90nm_max     
+PLACE_optlc_1116          TIEL            saed90nm_max     
+PLACE_optlc_1118          TIEL            saed90nm_max     
+PLACE_optlc_1119          TIEL            saed90nm_max     
+PLACE_optlc_1120          TIEL            saed90nm_max     
+PLACE_optlc_1121          TIEL            saed90nm_max     
+PLACE_optlc_857           TIEL            saed90nm_max     
+PLACE_optlc_860           TIEL            saed90nm_max     
+PLACE_optlc_863           TIEL            saed90nm_max     
+PLACE_optlc_866           TIEL            saed90nm_max     
+PLACE_optlc_867           TIEL            saed90nm_max     
+PLACE_optlc_869           TIEL            saed90nm_max     
+PLACE_optlc_880           TIEL            saed90nm_max     
+PLACE_optlc_883           TIEL            saed90nm_max     
+PLACE_optlc_884           TIEL            saed90nm_max     
+PLACE_optlc_888           TIEL            saed90nm_max     
+PLACE_optlc_890           TIEL            saed90nm_max     
+PLACE_optlc_891           TIEL            saed90nm_max     
+PLACE_optlc_893           TIEL            saed90nm_max     
+PLACE_optlc_900           TIEL            saed90nm_max     
+PLACE_optlc_901           TIEL            saed90nm_max     
+PLACE_optlc_904           TIEL            saed90nm_max     
+PLACE_optlc_906           TIEL            saed90nm_max     
+PLACE_optlc_909           TIEL            saed90nm_max     
+PLACE_optlc_911           TIEL            saed90nm_max     
+PLACE_optlc_913           TIEL            saed90nm_max     
+PLACE_optlc_915           TIEL            saed90nm_max     
+PLACE_optlc_916           TIEL            saed90nm_max     
+PLACE_optlc_917           TIEL            saed90nm_max     
+PLACE_optlc_918           TIEL            saed90nm_max     
+PLACE_optlc_920           TIEL            saed90nm_max     
+PLACE_optlc_923           TIEL            saed90nm_max     
+PLACE_optlc_925           TIEL            saed90nm_max     
+PLACE_optlc_927           TIEL            saed90nm_max     
+PLACE_optlc_928           TIEL            saed90nm_max     
+PLACE_optlc_929           TIEL            saed90nm_max     
+PLACE_optlc_930           TIEL            saed90nm_max     
+PLACE_optlc_931           TIEL            saed90nm_max     
+PLACE_optlc_933           TIEL            saed90nm_max     
+PLACE_optlc_935           TIEL            saed90nm_max     
+PLACE_optlc_942           TIEL            saed90nm_max     
+PLACE_optlc_948           TIEL            saed90nm_max     
+PLACE_optlc_960           TIEL            saed90nm_max     
+PLACE_optlc_962           TIEL            saed90nm_max     
+PLACE_optlc_964           TIEL            saed90nm_max     
+PLACE_optlc_966           TIEL            saed90nm_max     
+PLACE_optlc_967           TIEL            saed90nm_max     
+PLACE_optlc_968           TIEL            saed90nm_max     
+PLACE_optlc_969           TIEL            saed90nm_max     
+PLACE_optlc_973           TIEL            saed90nm_max     
+PLACE_optlc_974           TIEL            saed90nm_max     
+PLACE_optlc_977           TIEL            saed90nm_max     
+PLACE_optlc_979           TIEL            saed90nm_max     
+PLACE_optlc_985           TIEL            saed90nm_max     
+PLACE_optlc_989           TIEL            saed90nm_max     
+PLACE_optlc_993           TIEL            saed90nm_max     
+PLACE_optlc_996           TIEL            saed90nm_max     
+SpareCell_0               NAND2X2         saed90nm_max     d
+SpareCell_0_0             INVX2           saed90nm_max     d
+SpareCell_0_1             INVX2           saed90nm_max     d
+SpareCell_0_10            INVX2           saed90nm_max     d
+SpareCell_0_11            INVX2           saed90nm_max     d
+SpareCell_0_12            INVX2           saed90nm_max     d
+SpareCell_0_13            INVX2           saed90nm_max     d
+SpareCell_0_14            INVX2           saed90nm_max     d
+SpareCell_0_15            INVX2           saed90nm_max     d
+SpareCell_0_16            INVX2           saed90nm_max     d
+SpareCell_0_17            INVX2           saed90nm_max     d
+SpareCell_0_18            INVX2           saed90nm_max     d
+SpareCell_0_19            INVX2           saed90nm_max     d
+SpareCell_0_2             INVX2           saed90nm_max     d
+SpareCell_0_20            INVX2           saed90nm_max     d
+SpareCell_0_21            INVX2           saed90nm_max     d
+SpareCell_0_22            INVX2           saed90nm_max     d
+SpareCell_0_23            INVX2           saed90nm_max     d
+SpareCell_0_24            INVX2           saed90nm_max     d
+SpareCell_0_3             INVX2           saed90nm_max     d
+SpareCell_0_4             INVX2           saed90nm_max     d
+SpareCell_0_5             INVX2           saed90nm_max     d
+SpareCell_0_6             INVX2           saed90nm_max     d
+SpareCell_0_7             INVX2           saed90nm_max     d
+SpareCell_0_8             INVX2           saed90nm_max     d
+SpareCell_0_9             INVX2           saed90nm_max     d
+SpareCell_1               NAND2X2         saed90nm_max     d
+SpareCell_10              NAND2X2         saed90nm_max     d
+SpareCell_11              NAND2X2         saed90nm_max     d
+SpareCell_12              NAND2X2         saed90nm_max     d
+SpareCell_13              NAND2X2         saed90nm_max     d
+SpareCell_14              NAND2X2         saed90nm_max     d
+SpareCell_15              NAND2X2         saed90nm_max     d
+SpareCell_16              NAND2X2         saed90nm_max     d
+SpareCell_17              NAND2X2         saed90nm_max     d
+SpareCell_18              NAND2X2         saed90nm_max     d
+SpareCell_19              NAND2X2         saed90nm_max     d
+SpareCell_1_0             XOR2X1          saed90nm_max     d
+SpareCell_1_1             XOR2X1          saed90nm_max     d
+SpareCell_1_10            XOR2X1          saed90nm_max     d
+SpareCell_1_11            XOR2X1          saed90nm_max     d
+SpareCell_1_12            XOR2X1          saed90nm_max     d
+SpareCell_1_13            XOR2X1          saed90nm_max     d
+SpareCell_1_14            XOR2X1          saed90nm_max     d
+SpareCell_1_15            XOR2X1          saed90nm_max     d
+SpareCell_1_16            XOR2X1          saed90nm_max     d
+SpareCell_1_17            XOR2X1          saed90nm_max     d
+SpareCell_1_18            XOR2X1          saed90nm_max     d
+SpareCell_1_19            XOR2X1          saed90nm_max     d
+SpareCell_1_2             XOR2X1          saed90nm_max     d
+SpareCell_1_20            XOR2X1          saed90nm_max     d
+SpareCell_1_21            XOR2X1          saed90nm_max     d
+SpareCell_1_22            XOR2X1          saed90nm_max     d
+SpareCell_1_23            XOR2X1          saed90nm_max     d
+SpareCell_1_24            XOR2X1          saed90nm_max     d
+SpareCell_1_3             XOR2X1          saed90nm_max     d
+SpareCell_1_4             XOR2X1          saed90nm_max     d
+SpareCell_1_5             XOR2X1          saed90nm_max     d
+SpareCell_1_6             XOR2X1          saed90nm_max     d
+SpareCell_1_7             XOR2X1          saed90nm_max     d
+SpareCell_1_8             XOR2X1          saed90nm_max     d
+SpareCell_1_9             XOR2X1          saed90nm_max     d
+SpareCell_2               NAND2X2         saed90nm_max     d
+SpareCell_20              NAND2X2         saed90nm_max     d
+SpareCell_21              NAND2X2         saed90nm_max     d
+SpareCell_22              NAND2X2         saed90nm_max     d
+SpareCell_23              NAND2X2         saed90nm_max     d
+SpareCell_24              NAND2X2         saed90nm_max     d
+SpareCell_3               NAND2X2         saed90nm_max     d
+SpareCell_4               NAND2X2         saed90nm_max     d
+SpareCell_5               NAND2X2         saed90nm_max     d
+SpareCell_6               NAND2X2         saed90nm_max     d
+SpareCell_7               NAND2X2         saed90nm_max     d
+SpareCell_8               NAND2X2         saed90nm_max     d
+SpareCell_9               NAND2X2         saed90nm_max     d
+U1                        MUX21X1         saed90nm_max     
+U2                        MUX21X1         saed90nm_max     
+serializer_inst           serializer_test_1                h
+spi_slave_inst            spi_slave_wrapper_test_1         h
+--------------------------------------------------------------------------------
+Total 189 cells
+
+1

@@ -1,0 +1,19 @@
+#@ # 
+#@ # Running icc2_shell Version O-2018.06-SP1 for linux64 -- Jul 17, 2018
+#@ # Date:   Wed Dec 17 03:53:52 2025
+#@ # Run by: ICer@IC_EDA
+#@ 
+
+puts "==============================================="
+puts "STARTING FLOORPLAN CREATION FOR SLAVE DESIGN"
+puts "==============================================="
+set design "Slave"
+set design_lib_path "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup"
+# Remove lock file if exists
+set lock_file "${design_lib_path}/Slave.dlib/Slave_setup/design.ndm.lock"
+if {[file exists $lock_file]} {
+    puts "INFO: Removing lock file: $lock_file"
+    sh rm -f $lock_file
+} else {
+    puts "INFO: No lock file found at: $lock_file"
+}

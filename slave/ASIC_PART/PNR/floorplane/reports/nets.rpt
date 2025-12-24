@@ -1,0 +1,79 @@
+****************************************
+Report : net
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 22:19:27 2025
+****************************************
+
+Attributes
+    d - user dont_touch
+    D - derived dont_touch
+
+
+Net                 Fanout    Fanin   Pins         Attributes
+--------------------------------------------------------------------------------
+CLK_MUX                 31        1     32         
+MISO                     2        1      3         
+MOSI                     5        1      6         
+RST_MUX                  7        1      8         
+SE                       1        1      2         
+SI                       1        1      2         
+SO                       1        1      2         
+SS_n                     3        1      4         
+clk                      1        1      2         
+data_out[0]              1        1      2         
+data_out[1]              1        1      2         
+data_out[2]              1        1      2         
+data_out[3]              1        1      2         
+data_out[4]              1        1      2         
+data_out[5]              1        1      2         
+data_out[6]              1        1      2         
+data_out[7]              1        1      2         
+deserialized_data[0]
+                         5        1      6         
+deserialized_data[1]
+                         3        1      4         
+deserialized_data[2]
+                         3        1      4         
+deserialized_data[3]
+                         3        1      4         
+deserialized_data[4]
+                         3        1      4         
+deserialized_data[5]
+                         3        1      4         
+deserialized_data[6]
+                         3        1      4         
+deserialized_data[7]
+                         3        1      4         
+deserialized_data[8]
+                         1        1      2         
+deserialized_data[9]
+                         1        1      2         
+n10                      1        1      2         
+n12                      3        1      4         
+n13                      4        1      5         
+n14                      3        1      4         
+n15                      2        1      3         
+n16                      4        1      5         
+n17                      3        1      4         
+n2                       1        1      2         
+n5                       1        1      2         
+n9                       2        1      3         
+rst_n                    1        1      2         
+rx_valid                 1        1      2         
+scan_clk                 1        1      2         
+scan_rst                 1        1      2         
+test_mode                2        1      3         
+test_si2                 1        1      2         
+test_si3                 1        1      2         
+tx_valid                 1        1      2         
+
+Attributes
+    d - user dont_touch
+    D - derived dont_touch
+
+--------------------------------------------------------------------------------
+Total 45 nets          121       45    166
+Maximum                 31        1     32
+Average               2.69     1.00   3.69
+1

@@ -1,0 +1,20 @@
+ 
+****************************************
+Report : clock timing
+        -type latency
+        -launch
+        -nworst 1
+        -setup
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Thu Dec  4 05:03:45 2025
+****************************************
+
+  Clock: clk
+                                               --- Latency ---
+  Clock Pin                    Trans     Source    Network   Total
+----------------------------------------------------------------------------
+  serializer_inst/MISO_reg/CLK 0.10      1.00      0.00      1.00      wr-+
+----------------------------------------------------------------------------
+
+1

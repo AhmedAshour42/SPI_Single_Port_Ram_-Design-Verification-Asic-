@@ -1,0 +1,133 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version O-2018.06-SP1 for linux64 - Jul 19, 2018 
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+Initializing gui preferences from file  /home/ICer/.synopsys_dv_prefs.tcl
+# ============================================================================
+# PrimeTime STA Script (Matched to your code)
+# ============================================================================
+##############################################
+# 1. Paths & Design Setup
+##############################################
+set STD_CELLS_DIR "/home/ICer/Downloads/Lib/synopsys/models"
+/home/ICer/Downloads/Lib/synopsys/models
+set RTL_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/Designs
+set REPORT_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/Prime_time/reports"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/Prime_time/reports
+set OUT_DIR "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs
+set TOP_DESIGN "spi_slave_spR"
+spi_slave_spR
+set NETLIST_FILE "$OUT_DIR/spi_slave_spR_netlist.v"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR_netlist.v
+set SDC_FILE      "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/SDC.tcl"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/SDC.tcl
+set SVF_FILE "$OUT_DIR/spi_slave_spR.svf"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR.svf
+file mkdir $REPORT_DIR
+##############################################
+# 2. Technology Libraries
+##############################################
+set LIB_TYP     "${STD_CELLS_DIR}/saed90nm_typ.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db
+set LIB_MIN     "${STD_CELLS_DIR}/saed90nm_min.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db
+set LIB_MAX     "${STD_CELLS_DIR}/saed90nm_max.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+set target_library [list $LIB_TYP $LIB_MIN $LIB_MAX]
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+set link_library   [concat * $target_library]
+* /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+##############################################
+# 3. Read Netlist
+##############################################
+read_verilog $NETLIST_FILE
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+Loading db file '/home/synopsys/syn/O-2018.06-SP1/libraries/syn/gtech.db'
+Loading db file '/home/synopsys/syn/O-2018.06-SP1/libraries/syn/standard.sldb'
+  Loading link library 'saed90nm_typ'
+  Loading link library 'saed90nm_min'
+  Loading link library 'saed90nm_max'
+  Loading link library 'gtech'
+Loading verilog file '/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR_netlist.v'
+Detecting input file type automatically (-rtl or -netlist).
+Running DC verilog reader
+Performing 'read' command.
+Compiling source file /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR_netlist.v
+Reading with netlist reader (equivalent to -netlist option).
+Verilog netlist reader completed successfully.
+Current design is now '/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/Ram_MEM_DEPTH256_ADDRESS_SIZE8.db:Ram_MEM_DEPTH256_ADDRESS_SIZE8'
+Loaded 7 designs.
+Current design is 'Ram_MEM_DEPTH256_ADDRESS_SIZE8'.
+Ram_MEM_DEPTH256_ADDRESS_SIZE8 DEserializer slave_ram spi_slave_wrapper serializer golden_wrapper spi_slave_spR
+current_design $TOP_DESIGN
+Current design is 'spi_slave_spR'.
+{spi_slave_spR}
+link
+
+  Linking design 'spi_slave_spR'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (7 designs)               /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/STA/outputs/spi_slave_spR.db, etc
+  saed90nm_typ (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db
+  saed90nm_min (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db
+  saed90nm_max (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+
+1
+##############################################
+# 4. Read Constraints
+##############################################
+read_sdc $SDC_FILE
+
+Reading SDC version 2.1...
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Current design is 'spi_slave_spR'.
+Current design is 'spi_slave_spR'.
+Current design is 'spi_slave_spR'.
+1
+##############################################
+# 5. Basic Sanity Checks (Recommended)
+##############################################
+check_design  > "$REPORT_DIR/pt_check_design.rpt"
+check_timing  > "$REPORT_DIR/pt_check_timing.rpt"
+report_clocks > "$REPORT_DIR/pt_clocks.rpt"
+report_ports  > "$REPORT_DIR/pt_ports.rpt"
+Error: unknown command 'report_ports' (CMD-005)
+##############################################
+# 6. Timing Reports
+##############################################
+report_timing -delay max -max_paths 20 > "$REPORT_DIR/pt_setup.rpt"
+report_timing -delay min -max_paths 20 > "$REPORT_DIR/pt_hold.rpt"
+##############################################
+# 7. Launch PrimeTime GUI
+##############################################
+gui_start
+Current design is 'spi_slave_spR'.
+4.1
+4.1
+dc_shell> dc_shell> dc_shell> 

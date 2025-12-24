@@ -1,0 +1,19 @@
+****************************************
+Report : clock
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 05:33:58 2025
+****************************************
+
+
+Attributes:
+    p - Propagated clock
+    G - Generated  clock
+    I - Inactive   clock
+
+Clock          Period   Waveform            Attrs     Sources        Voltage Config
+-----------------------------------------------------------------------------------
+clk             20.00   {0 10}                        {clk}
+scan_clk        20.00   {0 10}                        {scan_clk}
+
+1

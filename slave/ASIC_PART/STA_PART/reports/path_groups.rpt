@@ -1,0 +1,18 @@
+ 
+****************************************
+Report : path_group
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Thu Dec  4 05:03:45 2025
+****************************************
+
+                        Critical
+Group Name    Weight    Range
+--------------------------------------------------------------------------------
+**default**   1.00      0.00                 
+clk           1.00      0.00                 
+
+Path Group clk:
+	-to      clk
+
+1

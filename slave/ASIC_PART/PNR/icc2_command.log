@@ -1,0 +1,27 @@
+#@ # 
+#@ # Running icc2_shell Version O-2018.06-SP1 for linux64 -- Jul 17, 2018
+#@ # Date:   Sat Dec 20 16:27:04 2025
+#@ # Run by: ICer@IC_EDA
+#@ 
+
+start_gui
+gui_set_pref_value -category {SelectByNamePalette} -key {ObjectType} -value {Logical Cells}
+set design Slave
+#sh rm /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+/Slave.dlib/Slave_fp/design.ndm.lock
+set design_lib_path /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+set design Slave
+#sh rm /home/ICer/Downloads/mips/pnr/setup/Slave.dlib/Slave_fp/design.ndm.lock
+set design_lib_path set design Slave
+#sh rm /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup/Slave.dlib/Slave_fp/design.ndm.lock
+set design_lib_path /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+clear
+set design Slave
+#sh rm /home/ICer/Downloads/mips/pnr/setup/Slave.dlib/Slave_fp/design.ndm.lock
+set design_lib_path set design Slave
+#sh rm /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup/Slave.dlib/Slave_fp/design.ndm.lock
+set design_lib_path /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+set design mips_16
+set design_lib_path /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+open_block $design_lib_path/${design}.dlib:FP_DONE.design
+open_block $design_lib_path/${design}.dlib:FP_DONE.design

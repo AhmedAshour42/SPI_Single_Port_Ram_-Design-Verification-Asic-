@@ -1,0 +1,13 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+        -verbose
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Thu Dec  4 05:03:45 2025
+****************************************
+
+This design has no violated constraints.
+
+1

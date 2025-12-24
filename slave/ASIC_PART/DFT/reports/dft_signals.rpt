@@ -1,0 +1,107 @@
+ 
+****************************************
+Report : DFT signals
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 21:01:03 2025
+****************************************
+
+========================================
+TEST MODE: all_dft_user
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: all_dft_protocol
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: all_dft
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Internal_scan_user
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Internal_scan_protocol
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Internal_scan
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+deserialized_data[9] ScanDataOut       -         -
+deserialized_data[8] ScanDataOut       -         -
+SO                 ScanDataOut         -         -
+test_si3           ScanDataIn          -         -
+test_si2           ScanDataIn          -         -
+SI                 ScanDataIn          -         -
+SE                 ScanEnable          1         -
+========================================
+TEST MODE: Mission_mode_user
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Mission_mode_protocol
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+========================================
+TEST MODE: Mission_mode
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          Constant            1         -
+scan_clk           ScanMasterClock     1         -         P 100.0 R 3.0 F 6.0
+scan_clk           MasterClock         1         -         P 100.0 R 3.0 F 6.0
+scan_rst           Reset               0         -         P 100.0 R 6.0 F 3.0
+
+1

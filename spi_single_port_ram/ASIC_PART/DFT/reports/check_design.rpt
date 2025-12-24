@@ -1,0 +1,42 @@
+ 
+****************************************
+check_design summary:
+Version:     O-2018.06-SP1
+Date:        Tue Dec 23 06:10:16 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      3
+    Unconnected ports (LINT-28)                                     3
+
+Cells                                                               2
+    Cells do not drive (LINT-1)                                     2
+--------------------------------------------------------------------------------
+
+Warning: In design 'serializer', cell 'C59' does not drive any nets. (LINT-1)
+Warning: In design 'DEserializer', cell 'C237' does not drive any nets. (LINT-1)
+Warning: In design 'spi_slave_spR', port 'SE' is not connected to any nets. (LINT-28)
+Warning: In design 'spi_slave_spR', port 'SI' is not connected to any nets. (LINT-28)
+Warning: In design 'spi_slave_spR', port 'SO' is not connected to any nets. (LINT-28)
+1
+ 
+****************************************
+check_design summary:
+Version:     O-2018.06-SP1
+Date:        Tue Dec 23 06:10:16 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      3
+    Unconnected ports (LINT-28)                                     3
+
+Cells                                                               2
+    Cells do not drive (LINT-1)                                     2
+--------------------------------------------------------------------------------
+
+Information: Use the 'check_design' command for 
+	 more information about warnings. (LINT-98)
+
+1

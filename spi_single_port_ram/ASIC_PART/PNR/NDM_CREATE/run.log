@@ -1,0 +1,1619 @@
+
+# ============================================================
+#                 NDM LIBRARY CREATION SCRIPT
+# ============================================================
+# File: NDM_Create.tcl
+# Description: Creates NDM libraries from SAED 90nm files
+#              in ICC2 Library Manager (icc2_lm_shell)
+# ============================================================
+# Run:
+#   icc2_lm_shell -f NDM_Create.tcl -output_log_file run.log
+# ------------------------------------------------------------
+# ------------------------------------------------------------
+# 1. VARIABLE DEFINITIONS
+# ------------------------------------------------------------
+set worst_case_lib   "saed90nm_max.db"
+saed90nm_max.db
+set lib_name         "saed90nm_ndm"
+saed90nm_ndm
+set common_path      "/home/ICer/Downloads/Lib"
+/home/ICer/Downloads/Lib
+set std_cell_path    "synopsys/models"
+synopsys/models
+set tech_file_path   "process/astro/tech/astroTechFile.tf"
+process/astro/tech/astroTechFile.tf
+# ------------------------------------------------------------
+# 2. GLOBAL OPTIONS
+# ------------------------------------------------------------
+puts "INFO: Setting Library Manager options..."
+INFO: Setting Library Manager options...
+set_app_options -name lib.workspace.allow_missing_related_pg_pins -value true
+lib.workspace.allow_missing_related_pg_pins true
+set_app_options -name lib.workspace.remove_frame_bus_properties -value true
+lib.workspace.remove_frame_bus_properties true
+set_app_options -name lib.workspace.save_design_views -value true
+lib.workspace.save_design_views true
+set_app_options -name file.lef.allow_empty_pin -value true
+Warning: Allowing no geometry for signal PIN because of app option 'file.lef.allow_empty_pin' was set to 'true'. (LEFR-058)
+file.lef.allow_empty_pin true
+set_app_options -name lib.workspace.keep_all_physical_cells -value true
+lib.workspace.keep_all_physical_cells true
+set_app_options -name lib.workspace.save_layout_views -value true
+lib.workspace.save_layout_views true
+set_app_options -name design.enable_lib_cell_editing -value mutable
+design.enable_lib_cell_editing mutable
+# ------------------------------------------------------------
+# 3. CREATE WORKSPACE
+# ------------------------------------------------------------
+puts "INFO: Creating workspace '$lib_name'..."
+INFO: Creating workspace 'saed90nm_ndm'...
+create_workspace -flow exploration   -technology ${common_path}/${tech_file_path}   $lib_name
+Warning: ContactCode has an invalid maskName. Layer 'active' is not a pre-defined maskName. (line 1929) (TECH-258w)
+Warning: astroTechFile.tf line 2387, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2401, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2415, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2429, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2443, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2457, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2471, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2485, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2499, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2513, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2527, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2541, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2555, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2569, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2583, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2597, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2611, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2625, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2639, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2653, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2667, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2681, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2695, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2709, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2723, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2737, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2751, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2765, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2779, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2793, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2807, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2821, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2835, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2849, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2863, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2877, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2891, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2905, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2919, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2933, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2947, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2961, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2975, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 2989, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3003, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3017, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3031, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3045, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3059, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3073, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3087, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3101, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3115, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3129, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3143, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3157, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3171, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3185, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3199, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3213, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3227, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3241, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3255, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3269, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3283, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3297, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3311, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3325, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3339, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3353, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3367, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3381, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3395, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3409, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3423, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3437, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3451, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3465, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3479, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3493, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3507, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3521, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3535, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3549, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3563, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3577, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3591, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3605, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3619, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3633, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3647, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3661, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3675, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3689, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3703, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3717, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3731, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3745, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3759, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3773, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3787, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3801, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3815, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3829, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3843, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3857, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3871, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3885, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3899, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3913, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3927, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3941, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3955, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3969, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3983, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 3997, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4011, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4025, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4039, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4053, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4067, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4081, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4095, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4109, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4123, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4137, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4151, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4165, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4179, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4193, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4207, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4221, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4235, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4249, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4263, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4277, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4291, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4305, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4319, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4333, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4347, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4361, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4375, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4389, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4403, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4417, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4431, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4445, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4459, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4473, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4487, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4501, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4515, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4529, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4543, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4557, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4571, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4585, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4599, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4613, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4627, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4641, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4655, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4669, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4683, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4697, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4711, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4725, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4739, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4753, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4767, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4781, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4795, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4809, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4823, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4837, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4851, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4865, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4879, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4893, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4907, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4921, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4935, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4949, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4963, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4977, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 4991, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5005, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5019, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5033, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5047, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5061, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5075, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5089, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5103, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5117, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5131, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5145, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5159, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5173, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5187, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5201, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5215, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5229, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5243, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5257, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5271, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5285, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5299, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5313, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5327, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5341, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5355, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5369, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5383, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5397, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5411, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5425, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5439, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5453, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5467, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5481, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5495, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5509, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5523, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5537, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5551, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5565, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5579, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5593, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5607, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5621, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5635, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5649, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5663, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5677, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5691, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5705, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5719, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5733, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5747, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5761, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5775, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5789, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5803, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5817, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5831, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5845, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5859, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5873, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5887, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5901, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5915, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5929, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5943, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5957, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5971, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5985, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 5999, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6013, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6027, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6041, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6055, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6069, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6083, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6097, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6111, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6125, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6139, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6153, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6167, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6181, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6195, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6209, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6223, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6237, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6251, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6265, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6279, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6293, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6307, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6321, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6335, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6349, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6363, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6377, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6391, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6405, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6419, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6433, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6447, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6461, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6475, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6489, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6503, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6517, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6531, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6545, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6559, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6573, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6587, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6601, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6615, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6629, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6643, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6657, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6671, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6685, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6699, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6713, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6727, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6741, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6755, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6769, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6783, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6797, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6811, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6825, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6839, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6853, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6867, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6881, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6895, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6909, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6923, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6937, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6951, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6965, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6979, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 6993, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7007, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7021, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7035, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7049, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7063, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7077, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7091, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7105, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7119, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7133, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7147, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7161, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7175, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7189, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7203, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7217, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7231, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7245, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7259, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7273, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7287, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7301, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7315, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7329, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7343, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7357, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7371, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7385, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7399, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7413, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7427, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7441, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7455, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7469, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7483, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7497, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7511, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7525, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7539, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7553, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7567, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7581, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7595, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7609, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7623, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7637, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7651, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7665, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7679, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7693, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7707, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7721, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7735, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7749, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7763, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7777, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7791, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7805, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7819, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7833, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7847, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7861, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7875, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7889, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7903, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7917, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7931, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7945, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7959, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7973, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 7987, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8001, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8015, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8029, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8043, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8057, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8071, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8085, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8099, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8113, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8127, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8141, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8155, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8169, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8183, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8197, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8211, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8225, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8239, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8253, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8267, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8281, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8295, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8309, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8323, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8337, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8351, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8365, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8379, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8393, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8407, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8421, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8435, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8449, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8463, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8477, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8491, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8505, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8519, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8533, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8547, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8561, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8575, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8589, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8603, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8617, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8631, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8645, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8659, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8673, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8687, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8701, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8715, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8729, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8743, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8757, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8771, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8785, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8799, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8813, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8827, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8841, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8855, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8869, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8883, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8897, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8911, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8925, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8939, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8953, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8967, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8981, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 8995, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9009, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9023, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9037, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9051, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9065, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9079, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9093, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9107, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9121, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9135, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9149, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9163, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9177, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9191, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9205, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9219, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9233, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9247, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9261, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9275, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9289, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9303, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9317, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9331, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9345, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9359, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9373, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9387, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9401, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9415, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9429, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9443, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9457, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9471, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9485, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9499, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9513, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9527, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9541, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9555, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9569, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9583, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9597, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9611, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9625, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9639, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9653, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9667, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9681, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9695, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9709, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9723, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9737, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9751, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9765, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9779, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9793, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9807, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9821, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9835, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9849, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9863, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9877, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9891, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9905, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9919, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9933, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9947, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9961, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9975, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 9989, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10003, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10017, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10031, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10045, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10059, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10073, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10087, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10101, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10115, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10129, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10143, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10157, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10171, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10185, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10199, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10213, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10227, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10241, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10255, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10269, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10283, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10297, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10311, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10325, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10339, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10353, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10367, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10381, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10395, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10409, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10423, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10437, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10451, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10465, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10479, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10493, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10507, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10521, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10535, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10549, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10563, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10577, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10591, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10605, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10619, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10633, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10647, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10661, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10675, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10689, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10703, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10717, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10731, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10745, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10759, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10773, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10787, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10801, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10815, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10829, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10843, unsupported technology file section 'CapTable'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10857, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10875, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10893, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10911, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10929, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10947, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10965, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 10983, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11001, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11019, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11037, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11055, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11073, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11091, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11109, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11127, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11145, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11163, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11181, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11199, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11217, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11235, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11253, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11271, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11289, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11307, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11325, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11343, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11361, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11379, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11397, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11415, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11433, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11451, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11469, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11487, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11505, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11523, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11541, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11559, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11577, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11595, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11613, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11631, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11649, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11667, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11685, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11703, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11721, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11739, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11757, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11775, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11793, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11811, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11829, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11847, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11865, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11883, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11901, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11919, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11937, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11955, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11973, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 11991, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12009, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12027, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12045, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12063, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12081, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12099, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12117, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12135, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12153, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12171, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12189, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12207, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12225, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12243, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12261, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12279, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12297, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12315, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12333, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12351, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12369, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12387, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12405, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12423, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12441, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12459, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12477, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12495, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12513, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12531, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12549, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12567, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12585, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12603, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12621, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12639, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12657, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12675, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12693, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12711, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12729, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12747, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12765, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12783, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12801, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12819, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12837, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12855, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12873, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12891, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12909, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12927, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12945, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12963, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12981, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 12999, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13017, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13035, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13053, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13071, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13089, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13107, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13125, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13143, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13161, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13179, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13197, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13215, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13233, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13251, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13269, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13287, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13305, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13323, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13341, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13359, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13377, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13395, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13413, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13431, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13449, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13467, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13485, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13503, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13521, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13539, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13557, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13575, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13593, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13611, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13629, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13647, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13665, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13683, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13701, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13719, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13737, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13755, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13773, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13791, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13809, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13827, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13845, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13863, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13881, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13899, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13917, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13935, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13953, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13971, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 13989, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14007, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14025, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14043, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14061, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14079, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14097, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14115, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14133, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14151, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14169, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14187, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14205, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14223, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14241, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14259, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14277, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14295, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14313, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14331, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14349, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14367, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14385, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14403, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14421, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14439, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14457, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14475, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14493, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14511, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14529, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14547, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14565, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14583, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14601, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14619, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14637, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14655, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14673, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14691, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14709, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14727, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14745, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14763, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14781, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: astroTechFile.tf line 14799, unsupported technology file section 'CapModel'. It will be ignored. (TECH-001)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'NWELL' and 'DIFF'. (astroTechFile.tf line 1968). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'NWELL' and 'DNW'. (astroTechFile.tf line 1981). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'PO' and 'DIFF'. (astroTechFile.tf line 1988). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'DIFF' and 'CO'. (astroTechFile.tf line 1995). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'PIMP' and 'DIFF'. (astroTechFile.tf line 2191). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'NIMP' and 'DIFF'. (astroTechFile.tf line 2197). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'DIFF_25' and 'DIFF'. (astroTechFile.tf line 2203). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'HVTIMP' and 'DIFF'. (astroTechFile.tf line 2209). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'LVTIMP' and 'DIFF'. (astroTechFile.tf line 2215). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'SBLK' and 'DIFF'. (astroTechFile.tf line 2221). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'SBLK' and 'PO'. (astroTechFile.tf line 2228). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'PIMP' and 'PO'. (astroTechFile.tf line 2241). (TECH-035)
+Warning: DesignRule is defined with invalid metal-to-via enclosure layers 'NIMP' and 'PO'. (astroTechFile.tf line 2247). (TECH-035)
+Information: Loading technology file '/home/ICer/Downloads/Lib/process/astro/tech/astroTechFile.tf' (FILE-007)
+... created workspace saed90nm_ndm in exploration flow
+# ------------------------------------------------------------
+# 4. SELECT WORKSPACE
+# ------------------------------------------------------------
+change_selection [get_workspaces $lib_name]
+# ------------------------------------------------------------
+# 5. LOAD TIMING LIBRARIES
+# ------------------------------------------------------------
+puts "INFO: Loading timing library..."
+INFO: Loading timing library...
+read_db ${common_path}/${std_cell_path}/${worst_case_lib}
+Information: Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db' (FILE-007)
+{saed90nm_max}
+# ------------------------------------------------------------
+# 6. LOAD PHYSICAL LEF
+# ------------------------------------------------------------
+puts "INFO: Loading LEF..."
+INFO: Loading LEF...
+read_lef ${common_path}/lef/saed90nmEditted.lef
+Information: The default value of lib.workspace.library_developer_mode will be 'true' in future release. (LMUI-054)
+Information: Loading LEF file '/home/ICer/Downloads/Lib/lef/saed90nmEditted.lef' (FILE-007)
+Information: Read LEF into a new library 'saed90nmEditted'. (LEFR-022)
+{saed90nmEditted}
+# ------------------------------------------------------------
+# 7. SITE DEFINITIONS
+# ------------------------------------------------------------
+puts "INFO: Configuring site definitions..."
+INFO: Configuring site definitions...
+set site_list [get_site_defs unit]
+{unit}
+if {[llength $site_list] > 0} {
+    set_attribute $site_list symmetry Y
+    set_attribute $site_list is_default true
+} else {
+    puts "WARNING: Site 'unit' not found."
+}
+{unit}
+# ------------------------------------------------------------
+# 8. ROUTING DIRECTIONS
+# ------------------------------------------------------------
+puts "INFO: Setting routing directions..."
+INFO: Setting routing directions...
+foreach layer {M2 M4 M6} {
+    set_attribute [get_layers $layer] routing_direction vertical
+}
+foreach layer {M1 M3 M5} {
+    set_attribute [get_layers $layer] routing_direction horizontal
+}
+# ------------------------------------------------------------
+# 9. GROUP LIBRARIES
+# ------------------------------------------------------------
+group_libs
+...Created 2 lib groups
+...Created sub-workspace saed90nm_max with type normal: 1 logical lib, 1 physical lib, 0 scaling groups.
+...Created sub-workspace saed90nm_ndm_physical_only with type physical_only.
+...Created 2 sub-workspaces
+# ------------------------------------------------------------
+# 10. VALIDATE
+# ------------------------------------------------------------
+check_workspace -details {all arcs_progress breakpoint_comparisons}
+Warning: The command check_workspace (in the EXPLORATION flow) is deprecated. Use process_workspaces. (LMUI-050)
+
+Checking workspace saed90nm_max ...
+Checking libraries...
+Information: Only one logical library loaded - internal checks only (LM-005)
+Using saed90nm_max as the base library.
+Search for missing cells...
+Base Logical lib 1 (saed90nm_max)
+Information: Duplicate arc: BSLEX1 INOUT1 INOUT2 positive_unate (LM-007)
+Information: Duplicate arc: BSLEX2 INOUT1 INOUT2 positive_unate (LM-007)
+Information: Duplicate arc: BSLEX4 INOUT1 INOUT2 positive_unate (LM-007)
+Warning: Library saed90nm_max has 3 duplicate arc(s) (LM-006)
+...verifying arcs for saed90nm_max
+Group 0:
+  library 'saed90nm_max' - process = <none> (1), V=0.70, VL=0.70, t=125.00
+
+
+--> Arcs and Checks are OK
+--> No leakage power issues
+--> No dynamic power issues
+--> No cell em issues
+--> No receiver cap issues
+--> No ccsn issues
+Combining physical data into workspace ...
+Warning: Application option 'lib.workspace.keep_all_physical_cells' will be ignored in the exploration flow. (LMUI-061)
+...combining data from physical library saed90nmEditted
+Information: Combined physical view AND2X1/design
+             (without port reordering) (LM-037)
+Information: Combined physical view AND2X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AND2X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AND3X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AND3X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AND3X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AND4X1/design
+             (without port reordering) (LM-037)
+Information: Combined physical view AND4X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AND4X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view ANTENNA/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AO21X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AO21X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AO221X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AO221X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AO222X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AO222X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AO22X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AO22X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOBUFX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOBUFX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOBUFX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AODFFARX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AODFFARX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AODFFNARX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AODFFNARX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOI21X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOI21X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOI221X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOI221X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOI222X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOI222X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOI22X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOI22X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOINVX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOINVX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view AOINVX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view BSLEX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view BSLEX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view BSLEX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view BUSKP/design
+             (with port reordering) (LM-037)
+Information: Combined physical view CLOAD1/design
+             (without port reordering) (LM-037)
+Information: Combined physical view DCAP/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DEC24X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DEC24X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DELLN1X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DELLN2X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DELLN3X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFARX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFARX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFASRX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFASRX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFASX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFASX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNARX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNARX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNASRNX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNASRNX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNASRQX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNASRQX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNASRX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNASRX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNASX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNASX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFNX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFSSRX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFSSRX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DFFX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DHFILLHLH2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DHFILLHLHLS11/design
+             (with port reordering) (LM-037)
+Information: Combined physical view DHFILLLHL2/design
+             (without port reordering) (LM-037)
+Information: Combined physical view FADDX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view FADDX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view HADDX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view HADDX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view HEAD2X16/design
+             (without port reordering) (LM-037)
+Information: Combined physical view HEAD2X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view HEAD2X32/design
+             (without port reordering) (LM-037)
+Information: Combined physical view HEAD2X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view HEAD2X8/design
+             (without port reordering) (LM-037)
+Information: Combined physical view HEADX16/design
+             (with port reordering) (LM-037)
+Information: Combined physical view HEADX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view HEADX32/design
+             (with port reordering) (LM-037)
+Information: Combined physical view HEADX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view HEADX8/design
+             (with port reordering) (LM-037)
+Information: Combined physical view IBUFFX16/design
+             (with port reordering) (LM-037)
+Information: Combined physical view IBUFFX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view IBUFFX32/design
+             (with port reordering) (LM-037)
+Information: Combined physical view IBUFFX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view IBUFFX8/design
+             (with port reordering) (LM-037)
+Information: Combined physical view INVX0/design
+             (with port reordering) (LM-037)
+Information: Combined physical view INVX1/design
+             (without port reordering) (LM-037)
+Information: Combined physical view INVX16/design
+             (with port reordering) (LM-037)
+Information: Combined physical view INVX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view INVX32/design
+             (with port reordering) (LM-037)
+Information: Combined physical view INVX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view INVX8/design
+             (with port reordering) (LM-037)
+Information: Combined physical view ISOLANDX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view ISOLANDX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view ISOLANDX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view ISOLANDX8/design
+             (with port reordering) (LM-037)
+Information: Combined physical view ISOLORX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view ISOLORX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view ISOLORX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view ISOLORX8/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LARX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LARX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LASRNX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LASRNX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LASRQX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LASRQX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LASRX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LASRX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LASX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LASX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LATCHX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LATCHX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LNANDX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view LNANDX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view MUX21X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view MUX21X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view MUX41X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view MUX41X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND2X0/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND2X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND2X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND2X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND3X0/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND3X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND3X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND3X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND4X0/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NAND4X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NBUFFX16/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NBUFFX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NBUFFX32/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NBUFFX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NBUFFX8/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NMT1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NMT2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NMT3/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR2X0/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR2X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR2X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR2X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR3X0/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR3X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR3X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR3X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR4X0/design
+             (with port reordering) (LM-037)
+Information: Combined physical view NOR4X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OA21X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OA21X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OA221X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OA221X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OA222X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OA222X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OA22X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OA22X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OAI21X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OAI21X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OAI221X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OAI221X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OAI222X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OAI222X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OAI22X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OAI22X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OR2X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OR2X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OR2X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OR3X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OR3X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OR3X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OR4X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OR4X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view OR4X4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view PGX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view PGX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view PGX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view PMT1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view PMT2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view PMT3/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFARX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFARX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFASRSX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFASRSX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFASRX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFASRX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFASX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFASX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFNARX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFNARX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFNASRX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFNASRX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFNASX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFNASX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFNX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFNX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFSSRX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFSSRX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SDFFX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SHFILL1/design
+             (without port reordering) (LM-037)
+Information: Combined physical view SHFILL128/design
+             (with port reordering) (LM-037)
+Information: Combined physical view SHFILL2/design
+             (without port reordering) (LM-037)
+Information: Combined physical view SHFILL3/design
+             (without port reordering) (LM-037)
+Information: Combined physical view SHFILL64/design
+             (with port reordering) (LM-037)
+Information: Combined physical view TIEH/design
+             (with port reordering) (LM-037)
+Information: Combined physical view TIEL/design
+             (with port reordering) (LM-037)
+Information: Combined physical view TNBUFFX1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view TNBUFFX16/design
+             (with port reordering) (LM-037)
+Information: Combined physical view TNBUFFX2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view TNBUFFX32/design
+             (without port reordering) (LM-037)
+Information: Combined physical view TNBUFFX4/design
+             (with port reordering) (LM-037)
+Information: Combined physical view TNBUFFX8/design
+             (with port reordering) (LM-037)
+Information: Combined physical view XNOR2X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view XNOR2X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view XNOR3X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view XNOR3X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view XOR2X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view XOR2X2/design
+             (with port reordering) (LM-037)
+Information: Combined physical view XOR3X1/design
+             (with port reordering) (LM-037)
+Information: Combined physical view XOR3X2/design
+             (with port reordering) (LM-037)
+Information: Combined 224 physical designs:224 with a design view (212 had ports reordered); (LM-034)
+Information: Skipped 116 physical designs (LM-052)
+... copying operating conditions...
+... combining file history...
+... merging NLDM data panes...
+... creating frames for saed90nm_max
+Warning: Block AND4X2.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block AO221X2.frame has a very large regular routing blockage RB_8 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block AO222X1.frame has a very large regular routing blockage RB_9 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block AO222X2.frame has a very large regular routing blockage RB_9 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block AOI222X2.frame has a very large regular routing blockage RB_10 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block BSLEX2.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block BSLEX4.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: There is no via region created in block 'DCAP.frame'. Please check your design and settings. (FRAM-069)
+Warning: Block DFFASRX1.frame has a very large regular routing blockage RB_18 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFASRX2.frame has a very large regular routing blockage RB_18 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRNX1.frame has a very large regular routing blockage RB_17 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRNX2.frame has a very large regular routing blockage RB_17 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRQX1.frame has a very large regular routing blockage RB_17 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRQX2.frame has a very large regular routing blockage RB_17 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRX1.frame has a very large regular routing blockage RB_18 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRX2.frame has a very large regular routing blockage RB_18 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASX1.frame has a very large regular routing blockage RB_16 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASX2.frame has a very large regular routing blockage RB_16 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: There is no via region created in block 'DHFILLHLH2.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'DHFILLLHL2.frame'. Please check your design and settings. (FRAM-069)
+Warning: Block FADDX1.frame has a very large regular routing blockage RB_2 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block FADDX2.frame has a very large regular routing blockage RB_2 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HADDX1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HADDX2.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HEAD2X16.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HEAD2X32.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HEAD2X8.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block IBUFFX16.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block IBUFFX32.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block IBUFFX8.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block ISOLANDX8.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block ISOLORX1.frame has a very large regular routing blockage RB_3 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block ISOLORX8.frame has a very large regular routing blockage RB_2 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block MUX21X1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block MUX41X1.frame has a very large regular routing blockage RB_10 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block MUX41X2.frame has a very large regular routing blockage RB_10 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NAND4X1.frame has a very large regular routing blockage RB_7 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NBUFFX16.frame has a very large regular routing blockage RB_16 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NBUFFX32.frame has a very large regular routing blockage RB_37 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NBUFFX4.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NBUFFX8.frame has a very large regular routing blockage RB_8 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block OA222X2.frame has a very large regular routing blockage RB_7 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block OR2X1.frame has a very large regular routing blockage RB_3 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block OR3X1.frame has a very large regular routing blockage RB_4 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block OR4X1.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block PGX4.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block SDFFNASRX1.frame has a very large regular routing blockage RB_22 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: There is no via region created in block 'SHFILL1.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'SHFILL128.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'SHFILL2.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'SHFILL3.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'SHFILL64.frame'. Please check your design and settings. (FRAM-069)
+Warning: Block TNBUFFX1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX16.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX16.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX2.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX32.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX32.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX8.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX8.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block XNOR2X1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block XOR2X1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block XOR2X2.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+... created 224 frames
+
+Workspace check succeeded!
+
+Checking workspace saed90nm_ndm_physical_only ...
+Checking libraries...
+Building a physical-only workspace...
+Using saed90nm_max as the base library.
+... looking for physical-only designs ...
+... All DB design names found in physical library
+Physical-only cells:
+ CGLNPRX2 CGLNPRX8 CGLNPSX16 CGLNPSX2 CGLNPSX4 CGLNPSX8 CGLPPRX2 CGLPPRX8 CGLPPSX16 CGLPPSX2 CGLPPSX4 CGLPPSX8 ISOLANDAOX1 ISOLANDAOX2 ISOLANDAOX4 ISOLANDAOX8 ISOLORAOX1 ISOLORAOX2 ISOLORAOX4 ISOLORAOX8 LSDNENCLSSX1 LSDNENCLSSX2 LSDNENCLSSX4 LSDNENCLSSX8 LSDNENCLX1 LSDNENCLX2 LSDNENCLX4 LSDNENCLX8 LSDNENSSX1 LSDNENSSX2 LSDNENSSX4 LSDNENSSX8 LSDNENX1 LSDNENX2 LSDNENX4 LSDNENX8 LSDNSSX1 LSDNSSX2 LSDNSSX4 LSDNSSX8 LSDNX1 LSDNX2 LSDNX4 LSDNX8 LSUPENCLX1 LSUPENCLX2 LSUPENCLX4 LSUPENCLX8 LSUPENX1 LSUPENX2 LSUPENX4 LSUPENX8 LSUPX1 LSUPX2 LSUPX4 LSUPX8 RDFFARX1 RDFFARX2 RDFFNARX1 RDFFNARX2 RDFFNSRARX1 RDFFNSRARX2 RDFFNSRASRNX1 RDFFNSRASRNX2 RDFFNSRASRQX1 RDFFNSRASRQX2 RDFFNSRASRX1 RDFFNSRASRX2 RDFFNSRASX1 RDFFNSRASX2 RDFFNSRX1 RDFFNSRX2 RDFFNX1 RDFFNX2 RDFFSRARX1 RDFFSRARX2 RDFFSRASRX1 RDFFSRASRX2 RDFFSRASX1 RDFFSRASX2 RDFFSRSSRX1 RDFFSRSSRX2 RDFFSRX1 RDFFSRX2 RDFFX1 RDFFX2 RSDFFARX1 RSDFFARX2 RSDFFNARX1 RSDFFNARX2 RSDFFNSRARX1 RSDFFNSRARX2 RSDFFNSRASRNX1 RSDFFNSRASRNX2 RSDFFNSRASRQX1 RSDFFNSRASRQX2 RSDFFNSRASRX1 RSDFFNSRASRX2 RSDFFNSRASX1 RSDFFNSRASX2 RSDFFNSRX1 RSDFFNSRX2 RSDFFNX1 RSDFFNX2 RSDFFSRARX1 RSDFFSRARX2 RSDFFSRASRX1 RSDFFSRASRX2 RSDFFSRASX1 RSDFFSRASX2 RSDFFSRSSRX1 RSDFFSRSSRX2 RSDFFSRX1 RSDFFSRX2 RSDFFX1 RSDFFX2
+...combining data from physical library saed90nmEditted
+Information: Copied 116 physical designs (LM-050)
+Information: Skipped 224 physical designs (LM-052)
+... creating frames for saed90nm_ndm_physical_only
+Warning: Block ISOLANDAOX8.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+... created 116 frames
+
+Workspace check succeeded!
+Information: 2/2 workspaces checked successfully (LMUI-044)
+# ------------------------------------------------------------
+# 11. PROCESS TO NDM
+# ------------------------------------------------------------
+process_workspaces -force -version O-2018.06
+
+Checking workspace saed90nm_max ...
+Checking libraries...
+Information: Only one logical library loaded - internal checks only (LM-005)
+Using saed90nm_max as the base library.
+Warning: Application option 'lib.workspace.keep_all_physical_cells' will be ignored in the exploration flow. (LMUI-061)
+Information: Combined 224 physical designs:224 with a design view (212 had ports reordered); (LM-034)
+Information: Skipped 116 physical designs (LM-052)
+... creating frames for saed90nm_max
+Warning: Block AND4X2.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block AO221X2.frame has a very large regular routing blockage RB_8 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block AO222X1.frame has a very large regular routing blockage RB_9 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block AO222X2.frame has a very large regular routing blockage RB_9 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block AOI222X2.frame has a very large regular routing blockage RB_10 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block BSLEX2.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block BSLEX4.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: There is no via region created in block 'DCAP.frame'. Please check your design and settings. (FRAM-069)
+Warning: Block DFFASRX1.frame has a very large regular routing blockage RB_18 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFASRX2.frame has a very large regular routing blockage RB_18 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRNX1.frame has a very large regular routing blockage RB_17 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRNX2.frame has a very large regular routing blockage RB_17 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRQX1.frame has a very large regular routing blockage RB_17 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRQX2.frame has a very large regular routing blockage RB_17 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRX1.frame has a very large regular routing blockage RB_18 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASRX2.frame has a very large regular routing blockage RB_18 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASX1.frame has a very large regular routing blockage RB_16 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block DFFNASX2.frame has a very large regular routing blockage RB_16 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: There is no via region created in block 'DHFILLHLH2.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'DHFILLLHL2.frame'. Please check your design and settings. (FRAM-069)
+Warning: Block FADDX1.frame has a very large regular routing blockage RB_2 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block FADDX2.frame has a very large regular routing blockage RB_2 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HADDX1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HADDX2.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HEAD2X16.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HEAD2X32.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block HEAD2X8.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block IBUFFX16.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block IBUFFX32.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block IBUFFX8.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block ISOLANDX8.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block ISOLORX1.frame has a very large regular routing blockage RB_3 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block ISOLORX8.frame has a very large regular routing blockage RB_2 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block MUX21X1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block MUX41X1.frame has a very large regular routing blockage RB_10 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block MUX41X2.frame has a very large regular routing blockage RB_10 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NAND4X1.frame has a very large regular routing blockage RB_7 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NBUFFX16.frame has a very large regular routing blockage RB_16 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NBUFFX32.frame has a very large regular routing blockage RB_37 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NBUFFX4.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block NBUFFX8.frame has a very large regular routing blockage RB_8 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block OA222X2.frame has a very large regular routing blockage RB_7 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block OR2X1.frame has a very large regular routing blockage RB_3 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block OR3X1.frame has a very large regular routing blockage RB_4 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block OR4X1.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block PGX4.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block SDFFNASRX1.frame has a very large regular routing blockage RB_22 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: There is no via region created in block 'SHFILL1.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'SHFILL128.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'SHFILL2.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'SHFILL3.frame'. Please check your design and settings. (FRAM-069)
+Warning: There is no via region created in block 'SHFILL64.frame'. Please check your design and settings. (FRAM-069)
+Warning: Block TNBUFFX1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX16.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX16.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX2.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX32.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX32.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX8.frame has a very large regular routing blockage RB_0 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block TNBUFFX8.frame has a very large regular routing blockage RB_5 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block XNOR2X1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block XOR2X1.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+Warning: Block XOR2X2.frame has a very large regular routing blockage RB_6 on the M1 metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+... created 224 frames
+
+Workspace check succeeded!
+... wrote saed90nm_max.ndm
+... removing library 'saed90nm_max'
+... removing library 'saed90nmEditted'
+... lib workspace removed!
+
+Checking workspace saed90nm_ndm_physical_only ...
+Checking libraries...
+Building a physical-only workspace...
+Using saed90nm_max as the base library.
+... looking for physical-only designs ...
+Information: Combined 0 physical designs: (LM-034)
+Information: Skipped 340 physical designs (LM-052)
+... creating frames for saed90nm_ndm_physical_only
+Warning: Block ISOLANDAOX8.frame has a very large regular routing blockage RB_1 on the PO metal layer; this might prevent the router from connecting to nearby terminals. (FRAM-066)
+... created 116 frames
+
+Workspace check succeeded!
+... wrote saed90nm_ndm_physical_only.ndm
+... removing library 'saed90nm_max'
+... removing library 'saed90nmEditted'
+... lib workspace removed!
+
+Warning: EMS database "check_workspace.ems" already exists, over-writing it. (EMS-040)
+Information: 2/2 workspaces processed successfully (LMUI-044)
+puts "INFO: NDM creation complete."
+INFO: NDM creation complete.

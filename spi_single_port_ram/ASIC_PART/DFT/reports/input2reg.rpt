@@ -1,0 +1,294 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:09 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: TYPICAL   Library: saed90nm_typ
+Wire Load Model Mode: enclosed
+
+  Startpoint: SS_n (input port clocked by clk)
+  Endpoint: golden_inst/spi_slave_inst/deserializer_inst/counter_reg[2]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+  DEserializer_test_1
+                     8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  input external delay                                    3.00       4.00 f
+  SS_n (in)                                               0.00       4.00 f
+  golden_inst/SS_n (golden_wrapper_test_1)                0.00       4.00 f
+  golden_inst/spi_slave_inst/SS_n (spi_slave_wrapper_test_1)
+                                                          0.00       4.00 f
+  golden_inst/spi_slave_inst/deserializer_inst/SS_n (DEserializer_test_1)
+                                                          0.00       4.00 f
+  golden_inst/spi_slave_inst/deserializer_inst/U98/ZN (INVX0)
+                                                          0.52       4.53 r
+  golden_inst/spi_slave_inst/deserializer_inst/U27/QN (NAND3X1)
+                                                          0.14       4.67 f
+  golden_inst/spi_slave_inst/deserializer_inst/U32/ZN (INVX0)
+                                                          0.09       4.76 r
+  golden_inst/spi_slave_inst/deserializer_inst/U26/Q (OR2X1)
+                                                          0.15       4.91 r
+  golden_inst/spi_slave_inst/deserializer_inst/U35/ZN (INVX0)
+                                                          0.10       5.00 f
+  golden_inst/spi_slave_inst/deserializer_inst/U57/QN (NAND3X0)
+                                                          0.12       5.13 r
+  golden_inst/spi_slave_inst/deserializer_inst/U90/QN (NOR2X0)
+                                                          0.11       5.23 f
+  golden_inst/spi_slave_inst/deserializer_inst/U54/Q (AO22X1)
+                                                          0.11       5.34 f
+  golden_inst/spi_slave_inst/deserializer_inst/counter_reg[2]/D (SDFFARX1)
+                                                          0.03       5.37 f
+  data arrival time                                                  5.37
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  golden_inst/spi_slave_inst/deserializer_inst/counter_reg[2]/CLK (SDFFARX1)
+                                                          0.00      20.85 r
+  library setup time                                     -0.11      20.74
+  data required time                                                20.74
+  --------------------------------------------------------------------------
+  data required time                                                20.74
+  data arrival time                                                 -5.37
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.37
+
+
+  Startpoint: SS_n (input port clocked by clk)
+  Endpoint: golden_inst/spi_slave_inst/deserializer_inst/counter_reg[3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+  DEserializer_test_1
+                     8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  input external delay                                    3.00       4.00 f
+  SS_n (in)                                               0.00       4.00 f
+  golden_inst/SS_n (golden_wrapper_test_1)                0.00       4.00 f
+  golden_inst/spi_slave_inst/SS_n (spi_slave_wrapper_test_1)
+                                                          0.00       4.00 f
+  golden_inst/spi_slave_inst/deserializer_inst/SS_n (DEserializer_test_1)
+                                                          0.00       4.00 f
+  golden_inst/spi_slave_inst/deserializer_inst/U98/ZN (INVX0)
+                                                          0.52       4.53 r
+  golden_inst/spi_slave_inst/deserializer_inst/U27/QN (NAND3X1)
+                                                          0.14       4.67 f
+  golden_inst/spi_slave_inst/deserializer_inst/U32/ZN (INVX0)
+                                                          0.09       4.76 r
+  golden_inst/spi_slave_inst/deserializer_inst/U26/Q (OR2X1)
+                                                          0.15       4.91 r
+  golden_inst/spi_slave_inst/deserializer_inst/U35/ZN (INVX0)
+                                                          0.10       5.00 f
+  golden_inst/spi_slave_inst/deserializer_inst/U57/QN (NAND3X0)
+                                                          0.12       5.13 r
+  golden_inst/spi_slave_inst/deserializer_inst/U91/QN (NOR2X0)
+                                                          0.10       5.23 f
+  golden_inst/spi_slave_inst/deserializer_inst/U56/Q (AO22X1)
+                                                          0.10       5.33 f
+  golden_inst/spi_slave_inst/deserializer_inst/counter_reg[3]/D (SDFFARX1)
+                                                          0.03       5.37 f
+  data arrival time                                                  5.37
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  golden_inst/spi_slave_inst/deserializer_inst/counter_reg[3]/CLK (SDFFARX1)
+                                                          0.00      20.85 r
+  library setup time                                     -0.11      20.74
+  data required time                                                20.74
+  --------------------------------------------------------------------------
+  data required time                                                20.74
+  data arrival time                                                 -5.37
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.37
+
+
+  Startpoint: SS_n (input port clocked by clk)
+  Endpoint: golden_inst/spi_slave_inst/deserializer_inst/counter_reg[1]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+  DEserializer_test_1
+                     8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  input external delay                                    3.00       4.00 r
+  SS_n (in)                                               0.00       4.00 r
+  golden_inst/SS_n (golden_wrapper_test_1)                0.00       4.00 r
+  golden_inst/spi_slave_inst/SS_n (spi_slave_wrapper_test_1)
+                                                          0.00       4.00 r
+  golden_inst/spi_slave_inst/deserializer_inst/SS_n (DEserializer_test_1)
+                                                          0.00       4.00 r
+  golden_inst/spi_slave_inst/deserializer_inst/U98/ZN (INVX0)
+                                                          0.54       4.55 f
+  golden_inst/spi_slave_inst/deserializer_inst/U27/QN (NAND3X1)
+                                                          0.14       4.69 r
+  golden_inst/spi_slave_inst/deserializer_inst/U32/ZN (INVX0)
+                                                          0.10       4.78 f
+  golden_inst/spi_slave_inst/deserializer_inst/U26/Q (OR2X1)
+                                                          0.14       4.92 f
+  golden_inst/spi_slave_inst/deserializer_inst/U35/ZN (INVX0)
+                                                          0.09       5.01 r
+  golden_inst/spi_slave_inst/deserializer_inst/U57/QN (NAND3X0)
+                                                          0.12       5.13 f
+  golden_inst/spi_slave_inst/deserializer_inst/U97/ZN (INVX0)
+                                                          0.07       5.21 r
+  golden_inst/spi_slave_inst/deserializer_inst/U55/Q (AO22X1)
+                                                          0.10       5.31 r
+  golden_inst/spi_slave_inst/deserializer_inst/counter_reg[1]/D (SDFFARX1)
+                                                          0.03       5.35 r
+  data arrival time                                                  5.35
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  golden_inst/spi_slave_inst/deserializer_inst/counter_reg[1]/CLK (SDFFARX1)
+                                                          0.00      20.85 r
+  library setup time                                     -0.11      20.74
+  data required time                                                20.74
+  --------------------------------------------------------------------------
+  data required time                                                20.74
+  data arrival time                                                 -5.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.39
+
+
+  Startpoint: SS_n (input port clocked by clk)
+  Endpoint: golden_inst/spi_slave_inst/deserializer_inst/counter_reg[0]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+  DEserializer_test_1
+                     8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  input external delay                                    3.00       4.00 r
+  SS_n (in)                                               0.00       4.00 r
+  golden_inst/SS_n (golden_wrapper_test_1)                0.00       4.00 r
+  golden_inst/spi_slave_inst/SS_n (spi_slave_wrapper_test_1)
+                                                          0.00       4.00 r
+  golden_inst/spi_slave_inst/deserializer_inst/SS_n (DEserializer_test_1)
+                                                          0.00       4.00 r
+  golden_inst/spi_slave_inst/deserializer_inst/U98/ZN (INVX0)
+                                                          0.54       4.55 f
+  golden_inst/spi_slave_inst/deserializer_inst/U27/QN (NAND3X1)
+                                                          0.14       4.69 r
+  golden_inst/spi_slave_inst/deserializer_inst/U32/ZN (INVX0)
+                                                          0.10       4.78 f
+  golden_inst/spi_slave_inst/deserializer_inst/U26/Q (OR2X1)
+                                                          0.14       4.92 f
+  golden_inst/spi_slave_inst/deserializer_inst/U35/ZN (INVX0)
+                                                          0.09       5.01 r
+  golden_inst/spi_slave_inst/deserializer_inst/U60/Q (AO22X1)
+                                                          0.13       5.14 r
+  golden_inst/spi_slave_inst/deserializer_inst/counter_reg[0]/D (SDFFARX1)
+                                                          0.03       5.17 r
+  data arrival time                                                  5.17
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  golden_inst/spi_slave_inst/deserializer_inst/counter_reg[0]/CLK (SDFFARX1)
+                                                          0.00      20.85 r
+  library setup time                                     -0.11      20.74
+  data required time                                                20.74
+  --------------------------------------------------------------------------
+  data required time                                                20.74
+  data arrival time                                                 -5.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.56
+
+
+  Startpoint: SS_n (input port clocked by clk)
+  Endpoint: golden_inst/spi_slave_inst/deserializer_inst/Done_reg
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+  DEserializer_test_1
+                     8000                  saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  input external delay                                    3.00       4.00 r
+  SS_n (in)                                               0.00       4.00 r
+  golden_inst/SS_n (golden_wrapper_test_1)                0.00       4.00 r
+  golden_inst/spi_slave_inst/SS_n (spi_slave_wrapper_test_1)
+                                                          0.00       4.00 r
+  golden_inst/spi_slave_inst/deserializer_inst/SS_n (DEserializer_test_1)
+                                                          0.00       4.00 r
+  golden_inst/spi_slave_inst/deserializer_inst/U98/ZN (INVX0)
+                                                          0.54       4.55 f
+  golden_inst/spi_slave_inst/deserializer_inst/U27/QN (NAND3X1)
+                                                          0.14       4.69 r
+  golden_inst/spi_slave_inst/deserializer_inst/U32/ZN (INVX0)
+                                                          0.10       4.78 f
+  golden_inst/spi_slave_inst/deserializer_inst/U26/Q (OR2X1)
+                                                          0.14       4.92 f
+  golden_inst/spi_slave_inst/deserializer_inst/U35/ZN (INVX0)
+                                                          0.09       5.01 r
+  golden_inst/spi_slave_inst/deserializer_inst/U53/Q (AO22X1)
+                                                          0.13       5.14 r
+  golden_inst/spi_slave_inst/deserializer_inst/Done_reg/D (SDFFARX1)
+                                                          0.03       5.17 r
+  data arrival time                                                  5.17
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  golden_inst/spi_slave_inst/deserializer_inst/Done_reg/CLK (SDFFARX1)
+                                                          0.00      20.85 r
+  library setup time                                     -0.11      20.74
+  data required time                                                20.74
+  --------------------------------------------------------------------------
+  data required time                                                20.74
+  data arrival time                                                 -5.17
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.56
+
+
+1

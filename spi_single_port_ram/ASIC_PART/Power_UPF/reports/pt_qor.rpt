@@ -1,0 +1,86 @@
+****************************************
+Report : qor
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Wed Dec 24 05:24:38 2025
+****************************************
+
+  Timing Path Group '**async_default**' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            8
+  Critical Path Length:                   14.76
+  Critical Path Slack:                     6.20
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'clk' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            1
+  Critical Path Length:                    1.88
+  Critical Path Slack:                     8.97
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'clk_dft' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            1
+  Critical Path Length:                    1.33
+  Critical Path Slack:                     6.52
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group '**async_default**' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            3
+  Critical Path Length:                    4.21
+  Critical Path Slack:                     2.94
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'clk' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            1
+  Critical Path Length:                    1.19
+  Critical Path Slack:                     0.04
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'clk_dft' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            1
+  Critical Path Length:                    1.19
+  Critical Path Slack:                     0.04
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Cell Count
+  ---------------------------------------------
+  Hierarchical Cell Count:                    8
+  Hierarchical Port Count:                  559
+  Leaf Cell Count:                        11404
+  ---------------------------------------------
+
+
+  Area
+  ---------------------------------------------
+  Net Interconnect area:               14439.11
+  Total cell area:                    181915.58
+  Design Area:                        196354.69
+  ---------------------------------------------
+
+
+  Design Rule Violations
+  ---------------------------------------------
+  Total No. of Pins in Design:            44698
+  max_capacitance Count:                    677
+  max_capacitance Cost:                 -596.02
+  Total DRC Cost:                       -596.02
+  ---------------------------------------------
+
+1

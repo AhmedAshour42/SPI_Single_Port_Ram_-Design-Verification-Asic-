@@ -1,0 +1,80 @@
+{
+    "_vcs_DPI_package": [
+        "_vcs_DPI_package",
+        "uM9F1",
+        "module",
+        1
+    ],
+    "_vcs_unit__1478018189": [
+        "_vcs_unit__1478018189",
+        "G57sa",
+        "module",
+        3
+    ],
+    "packages": [
+        "packages",
+        "CvP8v",
+        "module",
+        10
+    ],
+    "vcs_paramclassrepository": [
+        "vcs_paramclassrepository",
+        "hEeZs",
+        "module",
+        2
+    ],
+    "uvm_pkg": [
+        "uvm_pkg",
+        "zr7M1",
+        "module",
+        5
+    ],
+    "std": [
+        "std",
+        "reYIK",
+        "module",
+        4
+    ],
+    "_vcs_msglog": [
+        "_vcs_msglog",
+        "zQBzV",
+        "module",
+        6
+    ],
+    "uvm_custom_install_recording": [
+        "uvm_custom_install_recording",
+        "nhiwz",
+        "module",
+        7
+    ],
+    "slave_interface": [
+        "slave_interface",
+        "FNGUB",
+        "module",
+        11
+    ],
+    "uvm_custom_install_verdi_recording": [
+        "uvm_custom_install_verdi_recording",
+        "EbjT3",
+        "module",
+        8
+    ],
+    "golden_wrapper": [
+        "golden_wrapper",
+        "VnKRE",
+        "module",
+        9
+    ],
+    "top": [
+        "top",
+        "Emx8S",
+        "module",
+        12
+    ],
+    "...MASTER...": [
+        "SIM",
+        "amcQw",
+        "module",
+        13
+    ]
+}

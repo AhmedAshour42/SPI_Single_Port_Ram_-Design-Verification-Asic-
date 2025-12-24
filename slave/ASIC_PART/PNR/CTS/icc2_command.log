@@ -1,0 +1,222 @@
+#@ # 
+#@ # Running icc2_shell Version O-2018.06-SP1 for linux64 -- Jul 17, 2018
+#@ # Date:   Sun Dec 21 00:19:17 2025
+#@ # Run by: ICer@IC_EDA
+#@ 
+
+set DESIGN Slave
+set SETUP_PATH /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/Setup
+# Remove stale lock file
+#sh rm -f $SETUP_PATH/${DESIGN}.dlib/PL_DONE/design.ndm.lock
+# Open previous floorplan block
+open_block $SETUP_PATH/${DESIGN}.dlib:PL_DONE.design
+copy_block -from_block ${DESIGN}.dlib:PL_DONE.design -to_block PL_DONE
+current_block PL_DONE.design
+start_gui
+gui_set_pref_value -category {SelectByNamePalette} -key {ObjectType} -value {Logical Cells}
+link_block
+win_set_filter -visible -class cell -filter {hard_macro_margin hard_margin route_blockage_margin soft_margin}
+win_set_filter -visible -class placement_blockage -filter {wiring} -layer {0-77}
+win_set_filter -expand_cell_types {soft_macro  }
+win_set_select_class -visible {cell port bound routing_blockage shaping_blockage pg_region pin_blockage block_shielding topology_node topology_edge core_area die_area edit_group shape via terminal fill_cell placement_blockage }
+win_set_filter -class cell -filter {cell_array hard_macro_margin hard_margin route_blockage_margin soft_margin}
+win_set_filter -class placement_blockage -filter {wiring} -layer {0-77}
+win_set_select_class {cell port bound routing_blockage shaping_blockage pg_region pin_blockage topology_node topology_edge edit_group shape via placement_blockage }
+# Create directories if they do not exist
+sh mkdir -p reports
+sh mkdir -p outputs
+check_design -checks pre_clock_tree_stage
+suppress_message -force CMD-013
+suppress_message -force CMD-013; report_design_mismatch -check_design >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002032.log
+suppress_message -force CMD-013; check_scan_chain >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002032.log
+suppress_message -force CMD-013; check_mv_design >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002032.log
+suppress_message -force CMD-013; check_legality >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002032.log
+suppress_message -force CMD-013; design_extraction_check >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002032.log
+suppress_message -force CMD-013; check_timing >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002032.log
+suppress_message -force CMD-013; check_clock_trees >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002032.log
+suppress_message -force CMD-013; check_hier_design -stage pre_clock_tree >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002032.log
+unsuppress_message CMD-013
+check_design -checks pre_clock_tree_stage > reports/ check_Pre-CTS.rpt
+check_design -checks pre_clock_tree_stage > reports/check_Pre-CTS.rpt
+suppress_message -force CMD-013
+suppress_message -force CMD-013; report_design_mismatch -check_design >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002143.log
+suppress_message -force CMD-013; check_scan_chain >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002143.log
+suppress_message -force CMD-013; check_mv_design >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002143.log
+suppress_message -force CMD-013; check_legality >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002143.log
+suppress_message -force CMD-013; design_extraction_check >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002143.log
+suppress_message -force CMD-013; check_timing >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002143.log
+suppress_message -force CMD-013; check_clock_trees >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002143.log
+suppress_message -force CMD-013; check_hier_design -stage pre_clock_tree >> /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/slave/ASIC_PART/PNR/CTS/check_design2025Dec21002143.log
+unsuppress_message CMD-013
+set_ignored_layers -max_routing_layer M9 -min_routing_layer M1 -verbose
+remove_clock_tree_options -all -target_skew -target_latency
+report_clocks
+report_clocks > reports/clck_pre_cts
+report_clock_qor
+report_clock_qor -type structure > reports/report_clock_qor.rpt
+# set_driving_cell -lib_cell */*_BUF_2 -pin Z [get_ports clk_i]
+set_input_transition -rise 0.3 {clk scan_clk}
+set_input_transition -fall 0.2 {clk scan_clk}
+report_clock_qor
+# ================================================ #
+set_lib_cell_purpose -exclude cts [get_lib_cells -of [get_cells *]]
+# ----- INV Prefred to resisitance of wire interconnect and trainstions
+set_lib_cell_purpose -include cts */INVX2 ; # This prefred Cell high Drive strength
+set_lib_cell_purpose -include cts */INVX4
+set_lib_cell_purpose -include cts */*INVX8 ;
+set_lib_cell_purpose -include cts */*INVX16 ;
+# ================================================ #
+set_clock_tree_options -target_skew 0.01
+set_clock_tree_options -target_latency 0.5
+# defines non-default routing rules in the design.
+create_routing_rule clk_network_NDR -multiplier_spacing 2 -multiplier_width 2
+create_routing_rule clk_network_NDR -multiplier_spacing 2 -multiplier_width 2
+# ----- root:from port to first buffer
+set_clock_routing_rules -net_type root -rules clk_network_NDR -max_routing_layer M9 -min_routing_layer M3
+# ----- internal : from first buffer to last buffer before sink
+set_clock_routing_rules -net_type internal -rules clk_network_NDR -max_routing_layer M9 -min_routing_layer M3
+# ----- Sink >> from last buffer to sink(leaf) without NDR
+set_clock_routing_rules -net_type sink -default_rule -max_routing_layer M9 -min_routing_layer M3
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {55.430 57.435}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {55.390 57.470}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {55.400 57.460}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {55.535 57.195}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {55.565 56.330}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {56.225 50.715}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {56.260 49.775}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {57.080 47.935}
+# over all Rules
+report_routing_rules -verbose
+report_clock_routing_rules
+# ================================================ #
+set_max_transition -clock_path 0.100 [get_clocks ]
+set_app_options -as_user_default -list {cts.common.max_fanout 25}
+set_app_options -name cts.common.user_instance_name_prefix -value "CTS_"
+set_app_options -name time.remove_clock_reconvergence_pessimism -value true
+report_clock_settings
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {70.185 81.930}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {70.185 81.930}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {72.030 75.785}
+clock_opt -from build_clock -to build_clock
+synthesize_clock_trees
+redirect $::sh_dev_null { set_app_options -name opt.internal.current_block_utilization -value [report_utilization] }
+
+clock_opt -from route_clock -to route_clock
+set_app_options -as_user_default -list {route.global.global_route_topology_style 1}
+route_group -all_clock_nets -reuse_existing_global_route true
+set_app_options -as_user_default -list {route.global.global_route_topology_style 0}
+clock_opt -from route_clock -to final_opto
+set_app_options -as_user_default -list {route.global.global_route_topology_style 1}
+route_group -all_clock_nets -reuse_existing_global_route true
+set_app_options -as_user_default -list {route.global.global_route_topology_style 0}
+
+redirect $::sh_dev_null { set_app_options -name opt.internal.current_block_utilization -value [report_utilization] }
+
+redirect $::sh_dev_null { set_app_options -name opt.internal.current_block_utilization -value [report_utilization] }
+
+
+set_app_options -as_user_default -list {route.global.debug_compact_coef 4}
+set_app_options -as_user_default -list {route.global.debug_compact_coef 1}
+
+
+set_app_options -as_user_default -list {route.global.debug_compact_coef 4}
+set_app_options -as_user_default -list {route.global.debug_compact_coef 1}
+
+
+set_app_options -as_user_default -list {route.global.debug_compact_coef 4}
+set_app_options -as_user_default -list {route.global.debug_compact_coef 1}
+route_group -all_clock_nets
+gui_zoom -window [gui_get_current_window -view] -full
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {39.170 36.155}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {39.140 36.105}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {41.015 45.330}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {40.980 45.120}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {40.490 44.860}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {45.610 38.510}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {45.610 38.510}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {40.765 51.865}
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showWiringGrid -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectWiringGrid -value true
+win_set_filter -visible -class trackdef -filter {non_preferred} -layer {}
+win_set_select_class -visible {cell port bound routing_blockage shaping_blockage pg_region pin_blockage block_shielding topology_node topology_edge core_area die_area edit_group shape via terminal fill_cell trackdef placement_blockage }
+win_set_filter -class trackdef -filter {non_preferred} -layer {}
+win_set_select_class {cell port bound routing_blockage shaping_blockage pg_region pin_blockage topology_node topology_edge edit_group shape via trackdef placement_blockage }
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {66.295 46.295}
+gui_zoom -window [gui_get_current_window -view] -full
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {58.240 72.490}
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectWiringGrid -value false
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showWiringGrid -value false
+win_set_select_class -visible {cell port bound routing_blockage shaping_blockage pg_region pin_blockage block_shielding topology_node topology_edge core_area die_area edit_group shape via terminal fill_cell placement_blockage }
+win_set_select_class {cell port bound routing_blockage shaping_blockage pg_region pin_blockage topology_node topology_edge edit_group shape via placement_blockage }
+sizeof_collection [get_cells "CTS_*"]
+connect_pg_net -net "VDD" [get_pins -hierarchical "*/VDD*"]
+connect_pg_net -net "VSS" [get_pins -hierarchical "*/VSS"]
+check_pg_drc
+check_routes -drc true
+report_clock_tree_options  > reports/clock_tree_options.rpt
+report_routing_rules -verbose > reports/cts_routing_rules.rpt
+report_clock_routing_rules > reports/cts_clock_routing_rules.rpt
+report_ports -verbose [get_ports *clk*] > reports/cts_ports.rpt
+report_clock_settings > reports/cts_clk_setting.rpt
+report_utilization -verbose >reports/utilization.rpt
+check_pg_drc  >reports/pg_drc_final.rpt
+check_routes -drc true >reports/DRC.rpt
+report_design >reports/design.rpt
+report_cell   >reports/cells.rpt
+report_qor    >reports/qor.rpt
+report_timing -delay_type min -nosplit >reports/timing_min.rpt
+report_timing -delay_type max -nosplit >reports/timing_max.rpt
+check_pg_drc  > reports/pg_drc_final.rpt
+check_routes -drc true > reports/DRC.rpt
+report_design > reports/design.rpt
+report_cell   > reports/cells.rpt
+report_qor    > reports/qor.rpt
+report_timing -delay_type min -nosplit > reports/timing_min.rpt
+report_timing -delay_type max -nosplit > reports/timing_max.rpt
+write_def       outputs/${DESIGN}.def
+write_verilog   -include {all} outputs/${DESIGN}.v
+write_sdc       -output outputs/${DESIGN}.sdc
+save_block -as CTS_DONE
+gui_zoom -window [gui_get_current_window -view] -full
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showWiringGrid -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectWiringGrid -value true
+win_set_select_class -visible {cell port bound routing_blockage shaping_blockage pg_region pin_blockage block_shielding topology_node topology_edge core_area die_area edit_group shape via terminal fill_cell trackdef placement_blockage }
+win_set_select_class {cell port bound routing_blockage shaping_blockage pg_region pin_blockage topology_node topology_edge edit_group shape via trackdef placement_blockage }
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showTextObject -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRailAnalysisTap -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRouteCorridorShape -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showContactRegion -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRPGroup -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting showRPKeepout -value true
+gui_set_setting -window [gui_get_current_window -types Layout -mru] -setting selectRPGroup -value true
+win_set_select_class -visible {cell port bound rp_group rp_blockage tap routing_blockage shaping_blockage pg_region pin_blockage routing_corridor_shape block_shielding topology_node topology_edge core_area die_area text edit_group shape via via_region terminal fill_cell trackdef placement_blockage }
+win_set_select_class {cell port bound rp_group rp_blockage tap routing_blockage shaping_blockage pg_region pin_blockage routing_corridor_shape topology_node topology_edge edit_group shape via via_region trackdef placement_blockage }
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {47.400 77.110}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {47.365 77.130}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {96.605 98.520}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {96.640 98.525}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {94.885 98.075}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {94.895 98.085}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {96.660 97.215}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {96.665 97.215}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {96.665 97.215}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {96.460 97.105}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {96.410 97.070}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {96.350 97.030}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {96.320 97.015}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {96.295 97.010}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {80.730 92.185}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {80.725 92.175}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {86.035 92.935}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {85.875 92.555}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {85.890 92.540}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {85.930 92.555}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 0.5 -at_point {85.955 92.580}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {114.015 80.700}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {108.280 88.280}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {108.305 88.295}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {105.875 98.895}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {105.885 98.905}
+gui_zoom -window [gui_get_current_window -types Layout -view] -factor 2 -at_point {105.890 98.900}
+win_select_objects -slct_targets global -at {106.290 96.115} -radius 0.0064
+win_select_objects -slct_targets global -at {106.240 96.105} -radius 0.0064 -index 1

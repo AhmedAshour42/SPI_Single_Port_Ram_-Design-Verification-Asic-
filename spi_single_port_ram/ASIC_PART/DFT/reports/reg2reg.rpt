@@ -1,0 +1,248 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 06:11:10 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: TYPICAL   Library: saed90nm_typ
+Wire Load Model Mode: enclosed
+
+  Startpoint: ram_inst/saved_reg_read_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: ram_inst/LOCKUP207
+            (positive level-sensitive latch clocked by clk')
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+  Ram_MEM_DEPTH256_ADDRESS_SIZE8_test_1
+                     280000                saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  ram_inst/saved_reg_read_reg[7]/CLK (SDFFARX2)           0.00 #     1.00 r
+  ram_inst/saved_reg_read_reg[7]/Q (SDFFARX2) <-          0.24       1.24 r
+  ram_inst/LOCKUP207/D (LATCHX1)                          0.64       1.88 r
+  data arrival time                                                  1.88
+
+  clock clk' (rise edge)                                 10.00      10.00
+  clock network delay (ideal)                             1.00      11.00
+  clock uncertainty                                      -0.15      10.85
+  ram_inst/LOCKUP207/CLK (LATCHX1)                        0.00      10.85 r
+  time borrowed from endpoint                             0.00      10.85
+  data required time                                                10.85
+  --------------------------------------------------------------------------
+  data required time                                                10.85
+  data arrival time                                                 -1.88
+  --------------------------------------------------------------------------
+  slack (MET)                                                        8.97
+
+  Time Borrowing Information
+  --------------------------------------------------------------
+  clk' nominal pulse width                               10.00   
+  library setup time                                     -0.03   
+  --------------------------------------------------------------
+  max time borrow                                         9.97   
+  actual time borrow                                      0.00   
+  --------------------------------------------------------------
+
+
+  Startpoint: golden_inst/serializer_inst/MISO_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: golden_inst/serializer_inst/LOCKUP
+            (positive level-sensitive latch clocked by clk')
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  golden_inst/serializer_inst/MISO_reg/CLK (SDFFARX1)     0.00 #     1.00 r
+  golden_inst/serializer_inst/MISO_reg/Q (SDFFARX1) <-
+                                                          0.21       1.21 f
+  golden_inst/serializer_inst/LOCKUP/D (LATCHX1)          0.45       1.66 f
+  data arrival time                                                  1.66
+
+  clock clk' (rise edge)                                 10.00      10.00
+  clock network delay (ideal)                             1.00      11.00
+  clock uncertainty                                      -0.15      10.85
+  golden_inst/serializer_inst/LOCKUP/CLK (LATCHX1)        0.00      10.85 r
+  time borrowed from endpoint                             0.00      10.85
+  data required time                                                10.85
+  --------------------------------------------------------------------------
+  data required time                                                10.85
+  data arrival time                                                 -1.66
+  --------------------------------------------------------------------------
+  slack (MET)                                                        9.19
+
+  Time Borrowing Information
+  --------------------------------------------------------------
+  clk' nominal pulse width                               10.00   
+  library setup time                                     -0.06   
+  --------------------------------------------------------------
+  max time borrow                                         9.94   
+  actual time borrow                                      0.00   
+  --------------------------------------------------------------
+
+
+  Startpoint: ram_inst/saved_reg_read_reg[3]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: ram_inst/data_out_reg[7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+  Ram_MEM_DEPTH256_ADDRESS_SIZE8_test_1
+                     280000                saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  ram_inst/saved_reg_read_reg[3]/CLK (SDFFARX1)           0.00 #     1.00 r
+  ram_inst/saved_reg_read_reg[3]/Q (SDFFARX1) <-          0.22       1.22 f
+  ram_inst/U8615/QN (NOR2X0)                              0.88       2.10 r
+  ram_inst/U8619/Q (AND2X1)                               0.64       2.74 r
+  ram_inst/U8360/Z (NBUFFX2)                              1.24       3.98 r
+  ram_inst/U7112/Z (NBUFFX2)                              1.24       5.21 r
+  ram_inst/U6807/Z (NBUFFX2)                              1.48       6.70 r
+  ram_inst/U9845/Q (AO22X1)                               0.57       7.27 r
+  ram_inst/U9846/Q (AO221X1)                              0.66       7.93 r
+  ram_inst/U9851/QN (NOR4X0)                              0.74       8.67 f
+  ram_inst/U9861/Q (OA22X1)                               0.53       9.21 f
+  ram_inst/U9862/Q (OA221X1)                              0.41       9.62 f
+  ram_inst/U9863/Q (OA22X1)                               0.49      10.11 f
+  ram_inst/U9864/QN (OAI221X1)                            0.36      10.47 r
+  ram_inst/U2493/Q (AO22X1)                               0.48      10.95 r
+  ram_inst/data_out_reg[7]/D (SDFFARX1)                   0.34      11.29 r
+  data arrival time                                                 11.29
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  ram_inst/data_out_reg[7]/CLK (SDFFARX1)                 0.00      20.85 r
+  library setup time                                     -0.11      20.74
+  data required time                                                20.74
+  --------------------------------------------------------------------------
+  data required time                                                20.74
+  data arrival time                                                -11.29
+  --------------------------------------------------------------------------
+  slack (MET)                                                        9.45
+
+
+  Startpoint: ram_inst/saved_reg_read_reg[3]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: ram_inst/data_out_reg[6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+  Ram_MEM_DEPTH256_ADDRESS_SIZE8_test_1
+                     280000                saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  ram_inst/saved_reg_read_reg[3]/CLK (SDFFARX1)           0.00 #     1.00 r
+  ram_inst/saved_reg_read_reg[3]/Q (SDFFARX1) <-          0.22       1.22 f
+  ram_inst/U8615/QN (NOR2X0)                              0.88       2.10 r
+  ram_inst/U8619/Q (AND2X1)                               0.64       2.74 r
+  ram_inst/U8360/Z (NBUFFX2)                              1.24       3.98 r
+  ram_inst/U7116/Z (NBUFFX2)                              1.24       5.21 r
+  ram_inst/U6803/Z (NBUFFX2)                              1.48       6.70 r
+  ram_inst/U9700/Q (AO22X1)                               0.63       7.33 r
+  ram_inst/U9701/Q (AO221X1)                              0.66       7.99 r
+  ram_inst/U9706/QN (NOR4X0)                              0.74       8.74 f
+  ram_inst/U9707/Q (OA22X1)                               0.47       9.21 f
+  ram_inst/U9708/Q (OA221X1)                              0.41       9.62 f
+  ram_inst/U9709/Q (OA22X1)                               0.46      10.08 f
+  ram_inst/U9710/QN (OAI221X1)                            0.36      10.45 r
+  ram_inst/U2492/Q (AO22X1)                               0.48      10.92 r
+  ram_inst/data_out_reg[6]/D (SDFFARX1)                   0.34      11.26 r
+  data arrival time                                                 11.26
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  ram_inst/data_out_reg[6]/CLK (SDFFARX1)                 0.00      20.85 r
+  library setup time                                     -0.11      20.74
+  data required time                                                20.74
+  --------------------------------------------------------------------------
+  data required time                                                20.74
+  data arrival time                                                -11.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        9.47
+
+
+  Startpoint: ram_inst/saved_reg_read_reg[1]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: ram_inst/data_out_reg[7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_slave_spR      280000                saed90nm_typ
+  Ram_MEM_DEPTH256_ADDRESS_SIZE8_test_1
+                     280000                saed90nm_typ
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             1.00       1.00
+  ram_inst/saved_reg_read_reg[1]/CLK (SDFFARX1)           0.00 #     1.00 r
+  ram_inst/saved_reg_read_reg[1]/Q (SDFFARX1) <-          0.20       1.20 r
+  ram_inst/U8611/Q (AND2X1)                               0.68       1.88 r
+  ram_inst/U8619/Q (AND2X1)                               0.65       2.53 r
+  ram_inst/U8360/Z (NBUFFX2)                              1.24       3.77 r
+  ram_inst/U7112/Z (NBUFFX2)                              1.24       5.01 r
+  ram_inst/U6807/Z (NBUFFX2)                              1.48       6.49 r
+  ram_inst/U9845/Q (AO22X1)                               0.57       7.06 r
+  ram_inst/U9846/Q (AO221X1)                              0.66       7.72 r
+  ram_inst/U9851/QN (NOR4X0)                              0.74       8.47 f
+  ram_inst/U9861/Q (OA22X1)                               0.53       9.00 f
+  ram_inst/U9862/Q (OA221X1)                              0.41       9.41 f
+  ram_inst/U9863/Q (OA22X1)                               0.49       9.90 f
+  ram_inst/U9864/QN (OAI221X1)                            0.36      10.26 r
+  ram_inst/U2493/Q (AO22X1)                               0.48      10.74 r
+  ram_inst/data_out_reg[7]/D (SDFFARX1)                   0.34      11.08 r
+  data arrival time                                                 11.08
+
+  clock clk (rise edge)                                  20.00      20.00
+  clock network delay (ideal)                             1.00      21.00
+  clock uncertainty                                      -0.15      20.85
+  ram_inst/data_out_reg[7]/CLK (SDFFARX1)                 0.00      20.85 r
+  library setup time                                     -0.11      20.74
+  data required time                                                20.74
+  --------------------------------------------------------------------------
+  data required time                                                20.74
+  data arrival time                                                -11.08
+  --------------------------------------------------------------------------
+  slack (MET)                                                        9.66
+
+
+1

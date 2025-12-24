@@ -1,0 +1,140 @@
+Error: Library Compiler executable path is not set. (PT-063)
+
+                                 PrimeTime (R)
+
+               Version O-2018.06-SP1 for linux64 - Jul 19, 2018 
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+# ============================================================================ 
+# PrimeTime STA Script for DFT Scan-Inserted Design
+# Design    : spi_slave_spR_scan
+# Tool      : Synopsys PrimeTime
+# ============================================================================
+########### to run it pt_shell -f primetime.tcl > primetime_run.log 2>&1
+# ====================== 1. Paths & Design Setup =============================
+set STD_CELLS_DIR "/home/ICer/Downloads/Lib/synopsys/models"
+/home/ICer/Downloads/Lib/synopsys/models
+set NETLIST_DIR  "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/netlist"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/netlist
+set REPORT_DIR   "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/primetime/reports"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/primetime/reports
+set OUT_DIR      "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/primetime/outputs"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/primetime/outputs
+set TOP_DESIGN "spi_slave_spR"
+spi_slave_spR
+set NETLIST_FILE "$NETLIST_DIR/spi_slave_spR_scan.v"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/netlist/spi_slave_spR_scan.v
+set SDC_FILE     "/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/SDC.tcl"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/SDC.tcl
+set SVF_FILE     "$OUT_DIR/${TOP_DESIGN}.svf"
+/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/primetime/outputs/spi_slave_spR.svf
+# Make directories if not exist
+file mkdir $REPORT_DIR
+file mkdir $OUT_DIR
+puts "INFO: Directories created and paths set."
+INFO: Directories created and paths set.
+# ====================== 2. Technology Libraries ============================
+set LIB_TYP "${STD_CELLS_DIR}/saed90nm_typ.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db
+set LIB_MIN "${STD_CELLS_DIR}/saed90nm_min.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db
+set LIB_MAX "${STD_CELLS_DIR}/saed90nm_max.db"
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+set target_library [list $LIB_TYP $LIB_MIN $LIB_MAX]
+/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+set link_library   [concat * $target_library]
+* /home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+puts "INFO: Technology libraries loaded."
+INFO: Technology libraries loaded.
+# ====================== 3. Read Netlist & Link =============================
+read_verilog $NETLIST_FILE 
+1
+current_design $TOP_DESIGN
+Information: current_design won't return any data before link (DES-071)
+link
+Loading verilog file '/home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/netlist/spi_slave_spR_scan.v'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_typ.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_min.db'
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+Linking design spi_slave_spR...
+Information: Removing 8 unneeded designs..... (LNK-034)
+Information: 192 (85.71%) library cells are unused in library saed90nm_typ..... (LNK-045)
+Information: 224 (100.00%) library cells are unused in library saed90nm_min..... (LNK-045)
+Information: 224 (100.00%) library cells are unused in library saed90nm_max..... (LNK-045)
+Information: total 640 library cells are unused (LNK-046)
+Design 'spi_slave_spR' was successfully linked.
+Information: There are 11844 leaf cells, ports, hiers and 14286 nets in the design (LNK-047)
+1
+puts "INFO: DFT scan netlist loaded and design linked successfully."
+INFO: DFT scan netlist loaded and design linked successfully.
+# ====================== 5. Read Timing Constraints =========================
+# Optional: source SDC if matches port names
+if {[file exists $SDC_FILE]} {
+    source $SDC_FILE
+    puts "INFO: SDC constraints loaded successfully."
+} else {
+    puts "WARNING: SDC file not found, skipping."
+}
+Information: Performing logical update. (UITE-499)
+Information: Using automatic max wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Warning: Some timing arcs have been disabled for breaking timing loops or because of constant propagation. Use the 'report_disable_timing' command to get the list of these disabled timing arcs. (PTE-003)
+Information: SDC supports a subset of the constraints supported by PrimeTime. Some constraints cannot be preserved by the write_sdc command. (WSCR-002)
+1
+INFO: SDC constraints loaded successfully.
+# ====================== 6. PrimeTime Sanity Checks =========================
+check_timing > "$REPORT_DIR/pt_check_timing.rpt"
+report_design > "$REPORT_DIR/pt_design.rpt"
+report_clocks > "$REPORT_DIR/pt_clocks.rpt"
+set inputs [get_ports -filter "direction == in"]
+{"test_si170", "test_si171", "test_si172", "test_si173", "test_si174", "test_si50", "test_si175", "test_si51", "test_si176", "test_si52", "test_si177", "clk", "test_si53", "test_si178", "test_si54", "test_si179", "test_si55", "test_si56", "test_si57", "test_si58", "test_si59", "test_si180", "test_mode", "test_si181", "test_si182", "test_si183", "test_si184", "test_si60", "test_si185", "test_si61", "test_si186", "test_si62", "test_si187", "test_si63", "test_si188", "test_si64", "test_si189", "test_si65", "test_si66", "test_si67", "test_si68", "test_si69", "MOSI", "test_si190", "test_si191", "test_si192", "test_si193", "test_si194", "test_si70", "test_si195", "test_si71", "test_si196", "test_si72", "test_si197", "test_si73", "test_si198", "test_si74", "test_si199", "test_si75", "test_si76", "test_si77", "test_si78", "test_si79", "test_si80", "test_si81", "test_si82", "test_si100", "test_si83", "test_si101", "test_si84", "test_si102", "test_si85", "test_si103", "test_si86", "test_si104", "test_si87", "test_si105", "test_si88", "test_si106", "SE", "test_si89", "test_si107", "test_si108", "test_si109", "test_si200", "SI", "test_si201", "test_si202", "test_si203", "test_si204", "test_si205", "test_si206", "test_si207", "test_si208", "test_si209", "test_si90", "test_si91", "test_si92", "test_si110", "test_si93"...}
+report_timing -from $inputs -max_paths 5 > "$REPORT_DIR/pt_inputs.rpt"
+set outputs [get_ports -filter "direction == out"]
+{"test_so30", "test_so31", "test_so32", "test_so33", "test_so34", "test_so35", "test_so36", "test_so37", "test_so38", "test_so39", "test_so2", "test_so190", "test_so3", "test_so191", "test_so4", "test_so192", "test_so5", "test_so193", "test_so6", "test_so194", "test_so7", "test_so195", "test_so8", "test_so196", "test_so9", "test_so197", "test_so198", "test_so199", "test_so40", "test_so41", "test_so42", "test_so43", "test_so44", "test_so45", "test_so46", "test_so47", "test_so48", "test_so49", "test_so100", "test_so101", "test_so102", "test_so103", "test_so104", "test_so105", "test_so106", "test_so50", "test_so107", "test_so51", "test_so108", "test_so52", "test_so109", "test_so53", "test_so200", "test_so54", "test_so201", "test_so55", "test_so202", "test_so56", "test_so203", "test_so57", "test_so204", "test_so58", "test_so205", "test_so59", "test_so206", "test_so207", "test_so208", "test_so209", "test_so110", "test_so111", "test_so112", "test_so113", "test_so114", "test_so115", "test_so116", "test_so60", "test_so117", "test_so61", "test_so118", "test_so62", "test_so119", "test_so63", "test_so210", "test_so64", "test_so211", "test_so65", "test_so66", "test_so67", "test_so68", "test_so69", "SO", "test_so120", "test_so121", "test_so122", "test_so123", "test_so124", "test_so125", "test_so126", "test_so70", "test_so127"...}
+report_timing -to $outputs -max_paths 5 > "$REPORT_DIR/pt_outputs.rpt"
+report_constraints > "$REPORT_DIR/pt_constraints.rpt"
+puts "INFO: Sanity checks complete."
+INFO: Sanity checks complete.
+# ====================== 7. Timing Reports =================================
+report_timing -delay max -max_paths 20 > "$REPORT_DIR/pt_setup.rpt"
+report_timing -delay min -max_paths 20 > "$REPORT_DIR/pt_hold.rpt"
+report_timing -delay max -slack_lesser_than 0 -max_paths 20 > "$REPORT_DIR/pt_violated_setup.rpt"
+report_timing -delay min -slack_lesser_than 0 -max_paths 20 > "$REPORT_DIR/pt_violated_hold.rpt"
+puts "INFO: Timing reports generated."
+INFO: Timing reports generated.
+# ====================== 8. Save Outputs ===================================
+write_sdc -version 2.1 "$OUT_DIR/${TOP_DESIGN}_pt.sdc"
+Information: SDC supports a subset of the constraints supported by PrimeTime. Some constraints cannot be preserved by the write_sdc command. (WSCR-002)
+1
+puts "INFO: SDC file saved for next stage: $OUT_DIR/${TOP_DESIGN}_pt.sdc"
+INFO: SDC file saved for next stage: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/primetime/outputs/spi_slave_spR_pt.sdc
+# Optionally write SVF or other reports
+# write_svf "$SVF_FILE"
+# ====================== 9. Launch GUI (Optional) ==========================
+gui_start
+puts "INFO: PrimeTime GUI started. Ready for interactive analysis."
+INFO: PrimeTime GUI started. Ready for interactive analysis.
+# ====================== 10. Summary =======================================
+puts "INFO: PrimeTime STA flow for DFT scan design completed successfully!"
+INFO: PrimeTime STA flow for DFT scan design completed successfully!
+puts "Reports in: $REPORT_DIR"
+Reports in: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/primetime/reports
+puts "Outputs in: $OUT_DIR"
+Outputs in: /home/ICer/Documents/Ahmed_Ashour/interviews_copy/spi/spi_single_port_ram/ASIC_PART/DFT/primetime/outputs
+pt_shell> 
+pt_shell> 
+Received Signal 1 from: PID=65637 (UID=1000)
+
+
+Process terminated by hangup.
+
+
+Timing updates: 2 (2 implicit, 0 explicit) (0 incremental, 1 full, 1 logical)
+Noise updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full)
+Maximum memory usage for this session: 1068.73 MB
+CPU usage for this session: 3 seconds 
+Elapsed time for this session: 37 seconds

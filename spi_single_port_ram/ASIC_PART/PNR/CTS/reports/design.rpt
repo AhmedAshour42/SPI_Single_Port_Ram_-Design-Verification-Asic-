@@ -1,0 +1,62 @@
+****************************************
+Report : design
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Thu Dec 25 06:41:22 2025
+****************************************
+
+Total number of std cells in library : 223
+Total number of dont_use lib cells   : 11
+Total number of dont_touch lib cells : 11
+Total number of buffers              : 11
+Total number of inverters            : 15
+Total number of flip-flops           : 46
+Total number of latches              : 12
+Total number of ICGs                 : 0
+
+Cell Instance Type  Count         Area
+--------------------------------------
+TOTAL LEAF CELLS    12789   245254.349
+Standard cells      12789   245254.349
+Hard macro cells        0        0.000
+Soft macro cells        0        0.000
+Always on cells         0        0.000
+Physical only           0        0.000
+Fixed cells            75      737.280
+Moveable cells      12714   244517.069
+Sequential           2313    84091.392
+Buffer/inverter      6585   116687.462
+ICG cells               0        0.000
+
+Logic Hierarchies                    : 8
+Design Masters count                 : 49
+Total Flat nets count                : 15036
+Total FloatingNets count             : 1
+Total no of Ports                    : 433
+Number of Master Clocks in design    : 2
+Number of Generated Clocks in design : 0
+Number of Path Groups in design      : 8 (2 of them Non Default)
+Number of Scan Chains in design      : 211
+List of Modes                        : default
+List of Corners                      : default
+List of Scenarios                    : default
+
+Core Area                            : 362885.530
+Chip Area                            : 412677.530
+Total Site Row Area                  : 362885.530
+Number of Blockages                  : 0
+Total area of Blockages              : 0.000
+Number of Power Domains              : 1
+Number of Voltage Areas              : 1
+Number of Group Bounds               : 0
+Number of Exclusive MoveBounds       : 0
+Number of Hard or Soft MoveBounds    : 0
+Number of Multibit Registers         : 0
+Number of Multibit LS/ISO Cells      : 0
+Number of Top Level RP Groups        : 0
+Number of Tech Layers                : 66 (57 of them have unknown routing dir.)
+
+Total wire length                    : 362853.29 micron
+Total number of wires                : 51218
+Total number of contacts             : 77259
+1

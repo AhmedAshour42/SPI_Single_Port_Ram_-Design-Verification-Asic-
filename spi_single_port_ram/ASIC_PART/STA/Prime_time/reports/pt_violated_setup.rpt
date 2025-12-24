@@ -1,0 +1,15 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 0.00
+	-max_paths 20
+	-sort_by slack
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 05:30:48 2025
+****************************************
+
+No paths with slack less than 0.00.
+
+1

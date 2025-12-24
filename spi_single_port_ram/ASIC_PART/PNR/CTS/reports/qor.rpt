@@ -1,0 +1,65 @@
+****************************************
+Report : qor
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Thu Dec 25 06:41:22 2025
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+
+Scenario           'default'
+Timing Path Group  'clk'
+----------------------------------------
+Levels of Logic:                      9
+Critical Path Length:              6.95
+Critical Path Slack:              12.27
+Critical Path Clk Period:         20.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:              8
+Hierarchical Port Count:           2307
+Leaf Cell Count:                  12789
+Buf/Inv Cell Count:                6585
+Buf Cell Count:                    1512
+Inv Cell Count:                    5073
+CT Buf/Inv Cell Count:                0
+Combinational Cell Count:         10476
+Sequential Cell Count:             2313
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:           161162.96
+Noncombinational Area:         84091.39
+Buf/Inv Area:                 116687.46
+Total Buffer Area:             10640.79
+Total Inverter Area:          106046.67
+Macro/Black Box Area:              0.00
+Net Area:                             0
+Net XLength:                       0.00
+Net YLength:                       0.00
+----------------------------------------
+Cell Area (netlist):                         245254.35
+Cell Area (netlist and physical only):       245254.35
+Net Length:                        0.00
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:             15036
+Nets with Violations:                 0
+Max Trans Violations:                 0
+Max Cap Violations:                   0
+----------------------------------------
+
+1

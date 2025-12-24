@@ -1,0 +1,30 @@
+****************************************
+Report : supply sets
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Wed Dec 24 05:24:38 2025
+****************************************
+
+  Total of 4 supply sets defined for design 'spi_slave_spR'.
+
+-------------------------------------------------------------------------------
+    Supply Set : pd_top.primary
+    Scope      : <top level>
+    Function   : power, supply net association : VCCL
+    Function   : ground, supply net association : GND
+-------------------------------------------------------------------------------
+    Supply Set : pd_aon.primary
+    Scope      : <top level>
+    Function   : power, supply net association : VCCL
+    Function   : ground, supply net association : GND
+-------------------------------------------------------------------------------
+    Supply Set : pd_gated.primary
+    Scope      : <top level>
+    Function   : power, supply net association : VCCL_gated
+    Function   : ground, supply net association : GND
+-------------------------------------------------------------------------------
+    Supply Set : pd_gated_aon.primary
+    Scope      : <top level>
+    Function   : power, supply net association : VCCH_gated
+    Function   : ground, supply net association : GND
+1

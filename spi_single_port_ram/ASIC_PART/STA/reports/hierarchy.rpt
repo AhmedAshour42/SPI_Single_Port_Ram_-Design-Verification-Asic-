@@ -1,0 +1,71 @@
+ 
+****************************************
+Report : hierarchy
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Sun Dec 21 18:14:13 2025
+****************************************
+
+spi_slave_spR
+    NBUFFX2                                saed90nm_typ
+    Ram_MEM_DEPTH256_ADDRESS_SIZE8
+        AND2X1                             saed90nm_typ
+        AO21X1                             saed90nm_typ
+        AO22X1                             saed90nm_typ
+        AO221X1                            saed90nm_typ
+        DELLN1X2                           saed90nm_typ
+        DELLN2X2                           saed90nm_typ
+        DFFARX1                            saed90nm_typ
+        INVX0                              saed90nm_typ
+        NAND2X0                            saed90nm_typ
+        NAND3X0                            saed90nm_typ
+        NAND3X1                            saed90nm_typ
+        NBUFFX2                            saed90nm_typ
+        NOR2X0                             saed90nm_typ
+        NOR4X0                             saed90nm_typ
+        OA22X1                             saed90nm_typ
+        OA221X1                            saed90nm_typ
+        OAI221X1                           saed90nm_typ
+    golden_wrapper
+        serializer
+            AND2X1                         saed90nm_typ
+            AO22X1                         saed90nm_typ
+            AOI21X1                        saed90nm_typ
+            DELLN2X2                       saed90nm_typ
+            DFFARX1                        saed90nm_typ
+            INVX0                          saed90nm_typ
+            NAND4X0                        saed90nm_typ
+            NBUFFX4                        saed90nm_typ
+            NOR2X0                         saed90nm_typ
+            NOR4X0                         saed90nm_typ
+            OAI21X1                        saed90nm_typ
+            XNOR2X1                        saed90nm_typ
+        spi_slave_wrapper
+            DEserializer
+                AND2X1                     saed90nm_typ
+                AND2X2                     saed90nm_typ
+                AND3X1                     saed90nm_typ
+                AO21X1                     saed90nm_typ
+                AO22X1                     saed90nm_typ
+                AO22X2                     saed90nm_typ
+                DELLN1X2                   saed90nm_typ
+                DELLN2X2                   saed90nm_typ
+                DFFARX1                    saed90nm_typ
+                DFFASX2                    saed90nm_typ
+                INVX0                      saed90nm_typ
+                NAND2X0                    saed90nm_typ
+                NAND3X0                    saed90nm_typ
+                NOR2X0                     saed90nm_typ
+                OR2X1                      saed90nm_typ
+                OR4X1                      saed90nm_typ
+            slave_ram
+                AO21X1                     saed90nm_typ
+                AO22X1                     saed90nm_typ
+                DELLN2X2                   saed90nm_typ
+                DFFARX1                    saed90nm_typ
+                INVX0                      saed90nm_typ
+                NAND4X0                    saed90nm_typ
+                NOR2X0                     saed90nm_typ
+                NOR3X0                     saed90nm_typ
+                OA21X1                     saed90nm_typ
+1

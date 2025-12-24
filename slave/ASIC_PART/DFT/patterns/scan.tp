@@ -1,0 +1,518 @@
+STIL 1.0 {
+    Design 2005;
+}
+Header {
+    Title "Minimal STIL for design `golden_wrapper'";
+    Date "Sat Dec 20 21:00:54 2025";
+    Source "DFT Compiler O-2018.06-SP1";
+}
+Signals {
+    "MOSI" In;
+    "SE" In;
+    "SI" In;
+    "SS_n" In;
+    "clk" In;
+    "data_out[0]" In;
+    "data_out[1]" In;
+    "data_out[2]" In;
+    "data_out[3]" In;
+    "data_out[4]" In;
+    "data_out[5]" In;
+    "data_out[6]" In;
+    "data_out[7]" In;
+    "rst_n" In;
+    "scan_clk" In;
+    "scan_rst" In;
+    "test_mode" In;
+    "tx_valid" In;
+    "MISO" Out;
+    "SO" Out;
+    "deserialized_data[0]" Out;
+    "deserialized_data[1]" Out;
+    "deserialized_data[2]" Out;
+    "deserialized_data[3]" Out;
+    "deserialized_data[4]" Out;
+    "deserialized_data[5]" Out;
+    "deserialized_data[6]" Out;
+    "deserialized_data[7]" Out;
+    "deserialized_data[8]" Out;
+    "deserialized_data[9]" Out;
+    "rx_valid" Out;
+}
+SignalGroups {
+    "_clk" = '"scan_clk" + "scan_rst"';
+    "all_inputs" = '"MOSI" + "SE" + "SI" + "SS_n" + "clk" + "data_out[0]" + 
+    "data_out[1]" + "data_out[2]" + "data_out[3]" + "data_out[4]" + 
+    "data_out[5]" + "data_out[6]" + "data_out[7]" + "rst_n" + "scan_clk" + 
+    "scan_rst" + "test_mode" + "tx_valid"';
+    "all_outputs" = '"MISO" + "SO" + "deserialized_data[0]" + 
+    "deserialized_data[1]" + "deserialized_data[2]" + "deserialized_data[3]" + 
+    "deserialized_data[4]" + "deserialized_data[5]" + "deserialized_data[6]" + 
+    "deserialized_data[7]" + "deserialized_data[8]" + "deserialized_data[9]" + 
+    "rx_valid"';
+    "all_ports" = '"all_inputs" + "all_outputs"';
+    "_pi" = '"all_inputs"';
+    "_po" = '"all_outputs"';
+}
+ScanStructures {
+}
+Timing {
+    WaveformTable "_default_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "scan_clk" {
+                P {
+                    '0ns' D;
+                    '3ns' U;
+                    '6ns' D;
+                }
+            }
+            "scan_rst" {
+                P {
+                    '0ns' U;
+                    '3ns' D;
+                    '6ns' U;
+                }
+            }
+        }
+    }
+    WaveformTable "_multiclock_capture_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "scan_clk" {
+                P {
+                    '0ns' D;
+                    '3ns' U;
+                    '6ns' D;
+                }
+            }
+            "scan_rst" {
+                P {
+                    '0ns' U;
+                    '3ns' D;
+                    '6ns' U;
+                }
+            }
+        }
+    }
+    WaveformTable "_allclock_capture_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "scan_clk" {
+                P {
+                    '0ns' D;
+                    '3ns' U;
+                    '6ns' D;
+                }
+            }
+            "scan_rst" {
+                P {
+                    '0ns' U;
+                    '3ns' D;
+                    '6ns' U;
+                }
+            }
+        }
+    }
+    WaveformTable "_allclock_launch_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "scan_clk" {
+                P {
+                    '0ns' D;
+                    '3ns' U;
+                    '6ns' D;
+                }
+            }
+            "scan_rst" {
+                P {
+                    '0ns' U;
+                    '3ns' D;
+                    '6ns' U;
+                }
+            }
+        }
+    }
+    WaveformTable "_allclock_launch_capture_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "scan_clk" {
+                P {
+                    '0ns' D;
+                    '3ns' U;
+                    '6ns' D;
+                }
+            }
+            "scan_rst" {
+                P {
+                    '0ns' U;
+                    '3ns' D;
+                    '6ns' U;
+                }
+            }
+        }
+    }
+}
+Procedures {
+    "multiclock_capture" {
+        W "_multiclock_capture_WFT_";
+        C {
+            "scan_clk" = 0;
+            "scan_rst" = 1;
+            "MISO" = X;
+            "SO" = X;
+            "deserialized_data[0]" = X;
+            "deserialized_data[1]" = X;
+            "deserialized_data[2]" = X;
+            "deserialized_data[3]" = X;
+            "deserialized_data[4]" = X;
+            "deserialized_data[5]" = X;
+            "deserialized_data[6]" = X;
+            "deserialized_data[7]" = X;
+            "deserialized_data[8]" = X;
+            "deserialized_data[9]" = X;
+            "rx_valid" = X;
+        }
+        F {
+            "test_mode" = 1;
+        }
+        "forcePI" : V {
+            "_pi" = \r18 #;
+        }
+        "measurePO" : V {
+            "_po" = \r13 #;
+        }
+        "pulse" : V {
+            "_clk" = ##;
+        }
+    }
+    "allclock_capture" {
+        W "_allclock_capture_WFT_";
+        C {
+            "scan_clk" = 0;
+            "scan_rst" = 1;
+            "MISO" = X;
+            "SO" = X;
+            "deserialized_data[0]" = X;
+            "deserialized_data[1]" = X;
+            "deserialized_data[2]" = X;
+            "deserialized_data[3]" = X;
+            "deserialized_data[4]" = X;
+            "deserialized_data[5]" = X;
+            "deserialized_data[6]" = X;
+            "deserialized_data[7]" = X;
+            "deserialized_data[8]" = X;
+            "deserialized_data[9]" = X;
+            "rx_valid" = X;
+        }
+        F {
+            "test_mode" = 1;
+        }
+        "forcePI" : V {
+            "_pi" = \r18 #;
+        }
+        "measurePO" : V {
+            "_po" = \r13 #;
+        }
+        "pulse" : V {
+            "_clk" = ##;
+        }
+    }
+    "allclock_launch" {
+        W "_allclock_launch_WFT_";
+        C {
+            "scan_clk" = 0;
+            "scan_rst" = 1;
+            "MISO" = X;
+            "SO" = X;
+            "deserialized_data[0]" = X;
+            "deserialized_data[1]" = X;
+            "deserialized_data[2]" = X;
+            "deserialized_data[3]" = X;
+            "deserialized_data[4]" = X;
+            "deserialized_data[5]" = X;
+            "deserialized_data[6]" = X;
+            "deserialized_data[7]" = X;
+            "deserialized_data[8]" = X;
+            "deserialized_data[9]" = X;
+            "rx_valid" = X;
+        }
+        F {
+            "test_mode" = 1;
+        }
+        "forcePI" : V {
+            "_pi" = \r18 #;
+        }
+        "measurePO" : V {
+            "_po" = \r13 #;
+        }
+        "pulse" : V {
+            "_clk" = ##;
+        }
+    }
+    "allclock_launch_capture" {
+        W "_allclock_launch_capture_WFT_";
+        C {
+            "scan_clk" = 0;
+            "scan_rst" = 1;
+            "MISO" = X;
+            "SO" = X;
+            "deserialized_data[0]" = X;
+            "deserialized_data[1]" = X;
+            "deserialized_data[2]" = X;
+            "deserialized_data[3]" = X;
+            "deserialized_data[4]" = X;
+            "deserialized_data[5]" = X;
+            "deserialized_data[6]" = X;
+            "deserialized_data[7]" = X;
+            "deserialized_data[8]" = X;
+            "deserialized_data[9]" = X;
+            "rx_valid" = X;
+        }
+        F {
+            "test_mode" = 1;
+        }
+        "forcePI" : V {
+            "_pi" = \r18 #;
+        }
+        "measurePO" : V {
+            "_po" = \r13 #;
+        }
+        "pulse" : V {
+            "_clk" = ##;
+        }
+    }
+}
+MacroDefs {
+    "test_setup" {
+        W "_default_WFT_";
+        V {
+            "scan_clk" = 0;
+            "test_mode" = 1;
+        }
+        V {
+            "scan_rst" = 1;
+        }
+    }
+}
+

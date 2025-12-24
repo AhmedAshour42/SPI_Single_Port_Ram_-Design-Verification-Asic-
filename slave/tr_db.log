@@ -1,0 +1,16 @@
+  CREATE_STREAM @0.00ns {NAME:virtual_seq T:Transactions SCOPE:uvm_test_top.env.v_seqr STREAM:999}
+  CREATE_STREAM @0.00ns {NAME:Rst_seq T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1034}
+  CREATE_STREAM @20.00ns {NAME:No_trans T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1221}
+  CREATE_STREAM @40.00ns {NAME:Master_data T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1269}
+  CREATE_STREAM @40.00ns {NAME:Recieve_Data T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1511}
+  CREATE_STREAM @40.00ns {NAME:Both_Data T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1717}
+  CREATE_STREAM @40.00ns {NAME:mseq T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1725}
+  CREATE_STREAM @40.00ns {NAME:rseq T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1733}
+  CREATE_STREAM @0.00ns {NAME:virtual_seq T:Transactions SCOPE:uvm_test_top.env.v_seqr STREAM:999}
+  CREATE_STREAM @0.00ns {NAME:Rst_seq T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1034}
+  CREATE_STREAM @22.00ns {NAME:No_trans T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1225}
+  CREATE_STREAM @44.00ns {NAME:Master_data T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1277}
+  CREATE_STREAM @154.00ns {NAME:Recieve_Data T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:1739}
+  CREATE_STREAM @250.00ns {NAME:Both_Data T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:2137}
+  CREATE_STREAM @250.00ns {NAME:mseq T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:2145}
+  CREATE_STREAM @250.00ns {NAME:rseq T:Transactions SCOPE:uvm_test_top.env.agt.sequencer STREAM:2153}

@@ -1,0 +1,47 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -report_by design
+        -nosplit
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sun Dec 21 00:30:23 2025
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Startpoint: test_mode (input port clocked by clk_dft)
+  Endpoint: spi_slave_inst/deserializer_inst/counter_reg[2] (removal check against rising-edge clock clocked by clk_dft)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk_dft
+  Path Type: min
+
+  Point                                                              Incr      Path  
+  ------------------------------------------------------------------------------------------
+  clock clk_dft (rise edge)                                          0.00      0.00
+  clock network delay (ideal)                                        1.68      1.68
+  input external delay                                               0.50      2.18
+
+  test_mode (in)                                                     0.02      2.20 f
+  MUX_dft_rst/U1/Q (MUX21X2)                                         0.42      2.62 r
+  spi_slave_inst/deserializer_inst/counter_reg[2]/RSTB (SDFFARX1)    0.00      2.62 r
+  data arrival time                                                            2.62
+
+  clock clk_dft (rise edge)                                          0.00      0.00
+  clock network delay (propagated)                                   1.70      1.70
+  clock reconvergence pessimism                                     -0.00      1.70
+  spi_slave_inst/deserializer_inst/counter_reg[2]/CLK (SDFFARX1)     0.00      1.70 r
+  clock uncertainty                                                  0.15      1.85
+  library hold time                                                  0.48      2.33
+  data required time                                                           2.33
+  ------------------------------------------------------------------------------------------
+  data required time                                                           2.33
+  data arrival time                                                           -2.62
+  ------------------------------------------------------------------------------------------
+  slack (MET)                                                                  0.29
+
+
+1

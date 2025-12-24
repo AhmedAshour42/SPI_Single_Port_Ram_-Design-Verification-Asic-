@@ -1,0 +1,27 @@
+ 
+****************************************
+Report : clock timing
+        -type latency
+        -launch
+        -nworst 1
+        -setup
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 21:01:04 2025
+****************************************
+
+  Clock: clk
+                                               --- Latency ---
+  Clock Pin                    Trans     Source    Network   Total
+----------------------------------------------------------------------------
+  serializer_inst/LOCKUP/CLK   0.10      1.00      0.00      1.00      wri-
+----------------------------------------------------------------------------
+
+  Clock: clk_dft
+                                               --- Latency ---
+  Clock Pin                    Trans     Source    Network   Total
+----------------------------------------------------------------------------
+  serializer_inst/LOCKUP/CLK   0.10      1.00      0.00      1.00      wri-
+----------------------------------------------------------------------------
+
+1

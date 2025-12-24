@@ -1,0 +1,37 @@
+****************************************
+Report : port
+Module : golden_wrapper
+Mode   : default
+Corner : default
+Scenario: default
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 22:19:27 2025
+****************************************
+                      Pin Cap                    Wire Cap
+                   Min          Max           Min          Max
+Port      Dir    rise/fall    rise/fall     rise/fall    rise/fall    Attributes
+--------------------------------------------------------------------------------
+MISO      out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+SO        out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[0]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[1]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[2]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[3]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[4]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[5]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[6]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[7]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[8]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+deserialized_data[9]
+          out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+rx_valid  out    1.00/1.00    1.00/1.00     0.00/0.00    0.00/0.00
+1

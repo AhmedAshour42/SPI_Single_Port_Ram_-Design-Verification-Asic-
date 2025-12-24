@@ -1,0 +1,9 @@
+****************************************
+ Report : clock routing rules
+ Design : golden_wrapper
+ Date   : Sun Dec 21 00:29:50 2025
+****************************************
+   Design Base; Net Type: sink;     Rule: default rule; Min Layer: M3; Max Layer: M9
+   Design Base; Net Type: internal; Rule: clk_network_NDR; Min Layer: M3; Max Layer: M9
+   Design Base; Net Type: root;     Rule: clk_network_NDR; Min Layer: M3; Max Layer: M9
+

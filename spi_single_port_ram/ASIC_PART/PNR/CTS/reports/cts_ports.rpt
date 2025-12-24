@@ -1,0 +1,44 @@
+****************************************
+Report : port
+        -design_rule
+        -input_delay
+        -drive
+        -output_delay
+Module : spi_slave_spR
+Mode   : default
+Corner : default
+Scenario: default
+Version: O-2018.06-SP1
+Date   : Thu Dec 25 06:41:22 2025
+****************************************
+                      Pin Cap                    Wire Cap
+                   Min          Max           Min          Max
+Port      Dir    rise/fall    rise/fall     rise/fall    rise/fall    Attributes
+--------------------------------------------------------------------------------
+clk       in     0.00/0.00    0.00/0.00     0.00/0.00    0.00/0.00
+scan_clk  in     0.00/0.00    0.00/0.00     0.00/0.00    0.00/0.00
+
+Port           MaxTrans MaxCap   MinCap
+-------------------------------------------
+clk            0.30     --       --
+scan_clk       0.30     --       --
+
+                      Input Delay
+                    Min             Max       Related Related
+ Input Port     Rise    Fall    Rise    Fall   Clock   Pin
+-----------------------------------------------------------------
+clk             --      --      --      --      --      --
+scan_clk        --      --      --      --      --      --
+
+            Resistance (min/max)
+Input Port  Rise             Fall
+--------------------------------------------------------------------------------
+clk         --               --
+scan_clk    --               --
+
+            Transition (min/max)
+Input Port  Rise             Fall             Related Clock
+--------------------------------------------------------------------------------
+clk         0.30/0.30        0.20/0.20
+scan_clk    0.30/0.30        0.20/0.20
+1

@@ -1,0 +1,21 @@
+ 
+****************************************
+check_design summary:
+Version:     O-2018.06-SP1
+Date:        Sat Dec 20 21:01:04 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      2
+    Unconnected ports (LINT-28)                                     2
+
+Cells                                                               1
+    Connected to power or ground (LINT-32)                          1
+--------------------------------------------------------------------------------
+
+Warning: In design 'DEserializer_test_1', port 'SI' is not connected to any nets. (LINT-28)
+Warning: In design 'slave_ram_test_1', port 'enable_Idle' is not connected to any nets. (LINT-28)
+Warning: In design 'spi_slave_wrapper_test_1', a pin on submodule 'deserializer_inst' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'SI' is connected to logic 0. 
+1

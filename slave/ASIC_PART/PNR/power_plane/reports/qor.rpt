@@ -1,0 +1,96 @@
+****************************************
+Report : qor
+Design : golden_wrapper
+Version: O-2018.06-SP1
+Date   : Sat Dec 20 22:19:57 2025
+****************************************
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   auto
+Signal Integrity Analysis:                 disabled
+Timing Window Analysis:                    disabled
+Advanced Waveform Propagation:             disabled
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     disabled
+Advanced Receiver Model:                   disabled
+************************************************************
+Information: Corner default: no PVT mismatches. (PVT-032)
+Information: The stitching and editing of coupling caps is turned OFF for design 'Slave.dlib:Slave_pp.design'. (TIM-125)
+Information: Design Average RC for design Slave_pp  (NEX-011)
+Information: r = 0.562500 ohm/um, via_r = 0.879583 ohm/cut, c = 0.084342 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 0.532796 ohm/um, via_r = 0.873409 ohm/cut, c = 0.076654 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Information: The RC mode used is VR for design 'golden_wrapper'. (NEX-022)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 201, routed nets = 0, across physical hierarchy nets = 0, parasitics cached nets = 0, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+
+
+Scenario           'default'
+Timing Path Group  'clk'
+----------------------------------------
+Levels of Logic:                      1
+Critical Path Length:              0.70
+Critical Path Slack:               6.15
+Critical Path Clk Period:         20.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'default'
+Timing Path Group  'clk_dft'
+----------------------------------------
+Levels of Logic:                      0
+Critical Path Length:              0.38
+Critical Path Slack:               6.47
+Critical Path Clk Period:         20.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:              6
+Hierarchical Port Count:            101
+Leaf Cell Count:                    157
+Buf/Inv Cell Count:                  56
+Buf Cell Count:                      23
+Inv Cell Count:                      33
+CT Buf/Inv Cell Count:                0
+Combinational Cell Count:           126
+Sequential Cell Count:               31
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:             1118.82
+Noncombinational Area:          1123.43
+Buf/Inv Area:                    453.43
+Total Buffer Area:               270.95
+Total Inverter Area:             182.48
+Macro/Black Box Area:              0.00
+Net Area:                             0
+Net XLength:                       0.00
+Net YLength:                       0.00
+----------------------------------------
+Cell Area (netlist):                           2242.25
+Cell Area (netlist and physical only):         2242.25
+Net Length:                        0.00
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:               204
+Nets with Violations:                 0
+Max Trans Violations:                 0
+Max Cap Violations:                   0
+----------------------------------------
+
+1

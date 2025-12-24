@@ -1,0 +1,33 @@
+****************************************
+Report : constraint
+Design : spi_slave_spR
+Version: O-2018.06-SP1
+Date   : Tue Dec 23 05:33:58 2025
+****************************************
+
+                                                   Weighted
+    Group (max_delay/setup)      Cost     Weight     Cost
+    -----------------------------------------------------
+    clk                          0.00      1.00      0.00
+    -----------------------------------------------------
+    max_delay/setup                                  0.00
+
+                                                   Weighted
+    Group (min_delay/hold)       Cost     Weight     Cost
+    -----------------------------------------------------
+    clk                          0.00      1.00      0.00
+    -----------------------------------------------------
+    min_delay/hold                                   0.00
+
+    Constraint                                       Cost
+    -----------------------------------------------------
+    max_delay/setup                                  0.00  (MET)
+    min_delay/hold                                   0.00  (MET)
+    sequential_clock_pulse_width                     0.00  (MET)
+    clock_tree_pulse_width                           0.00  (MET)
+    max_capacitance                                586.81  (VIOLATED)
+    min_capacitance                                  0.00  (MET)
+    max_transition                                   0.00  (MET)
+    max_fanout                                       0.00  (MET)
+
+1
